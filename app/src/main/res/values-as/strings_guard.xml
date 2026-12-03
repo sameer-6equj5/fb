@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">এপ ব্লকিং</string>
+    <string name="guard_body">সাধ্য সুবিধা নোহোৱাকৈ গোটেই এপ বন্ধ কৰে, যাতে বেংক আৰু UPI এপবোৰে কাম কৰি থাকে। ই Reels বা Shorts লুকুৱাব নোৱাৰে।</string>
+    <string name="guard_step_usage">Usage access-ৰ অনুমতি দিয়ক</string>
+    <string name="guard_step_overlay">Display over other apps-ৰ অনুমতি দিয়ক</string>
+    <string name="guard_on">অন আছে। সাধ্য সুবিধা অফ থাকিলেও ব্লক কৰা এপবোৰ বন্ধ হৈ থাকে।</string>
+    <string name="guard_standby">সাজু। সাধ্য সুবিধা অফ হ\'লেই ই দায়িত্ব লয়।</string>
+    <string name="guard_disclosure_title">Usage access</string>
+    <string name="guard_disclosure_body">আপুনি ব্লক কৰা এপবোৰ বন্ধ কৰিবলৈ FeedBlock Lite-এ এই মুহূৰ্তত কোনটো এপ খোলা আছে চায়। ই আপোনাৰ এপৰ ইতিহাস নাৰাখে, আৰু একোৱেই আপোনাৰ ফোনৰ পৰা বাহিৰলৈ নাযায়।\n\nপিছৰ স্ক্ৰীনত FeedBlock Lite বিচাৰি উলিয়াই অনুমতি দিয়ক।</string>
+    <string name="guard_continue">আগবাঢ়ক</string>
+    <string name="guard_blocked_title">%1$s ব্লক কৰা হৈছে</string>
+    <string name="guard_blocked_body">আপুনি এই এপটো বন্ধ কৰি ৰখাটো বাছি লৈছে।</string>
+    <string name="guard_go_home">হোম স্ক্ৰীনলৈ যাওক</string>
+    <string name="guard_channel">এপ ব্লকিং</string>
+    <string name="guard_notification">ব্লক কৰা এপবোৰ বন্ধ কৰি ৰখা হৈছে</string>
+    <string name="guard_bank_hint">সাধ্য সুবিধা অন থাকোঁতে বেংক বা UPI এপ খোল নাখায়নে? তাৰ সলনি তলৰ এপ ব্লকিং ব্যৱহাৰ কৰক: ই সাধ্য সুবিধা নোহোৱাকৈ গোটেই এপ বন্ধ কৰে।</string>
+    <string name="guard_need_engine">প্ৰথমে সাধ্য সুবিধা বা এপ ব্লকিং অন কৰক।</string>
+</resources>

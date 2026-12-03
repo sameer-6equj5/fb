@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Режим монаха</string>
+    <string name="zen_sub">Только звонки и сообщения. Все остальные приложения закрыты.</string>
+    <string name="zen_how_long">На какое время?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d минута</item>
+        <item quantity="few">%1$d минуты</item>
+        <item quantity="many">%1$d минут</item>
+        <item quantity="other">%1$d минуты</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d час</item>
+        <item quantity="few">%1$d часа</item>
+        <item quantity="many">%1$d часов</item>
+        <item quantity="other">%1$d часа</item>
+    </plurals>
+    <string name="zen_until_off">Пока не выключу</string>
+    <string name="zen_start">Включить режим монаха</string>
+    <string name="zen_left">Режим монаха · осталось %1$s</string>
+    <string name="zen_on">Режим монаха включён</string>
+    <string name="zen_end">Завершить режим монаха</string>
+    <string name="zen_also_allow">Также разрешить</string>
+    <string name="zen_also_allow_hint">Например, Карты, приложение для оплаты или для учёбы.</string>
+    <string name="zen_note">Настройки, главный экран, клавиатура и экстренные вызовы работают всегда.</string>
+    <string name="zen_toast">Режим монаха: сейчас только звонки и сообщения</string>
+</resources>

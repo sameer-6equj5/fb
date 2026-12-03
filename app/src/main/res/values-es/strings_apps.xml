@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Seleccionar todo</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">Bloquear %1$d app</item>
+        <item quantity="many">Bloquear %1$d de apps</item>
+        <item quantity="other">Bloquear %1$d apps</item>
+    </plurals>
+    <string name="custom_block_all">Bloquear todas las apps</string>
+    <string name="custom_block_all_sub">Se cierra todo menos las llamadas y los mensajes</string>
+    <string name="custom_block_all_title">¿Bloquear todas las apps?</string>
+    <string name="custom_block_all_body">Todas las apps se cierran al abrirse. Las llamadas, los mensajes, Ajustes y el teclado siguen funcionando. Puedes deshacerlo aquí cuando quieras.</string>
+    <string name="custom_block_all_confirm">Bloquear todas</string>
+    <string name="custom_unblock_all">Desbloquear todas</string>
+    <string name="custom_unblock_all_title">¿Desbloquear todas las apps?</string>
+    <string name="custom_unblock_all_body">Todas las apps de esta lista volverán a abrirse, y también las que desactivó «Bloquear todas las apps».</string>
+</resources>

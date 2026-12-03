@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tagline">Αναζήτηση, όχι κύλιση.</string>
+    <string name="status_on">Ενεργό</string>
+    <string name="status_off">Ανενεργό</string>
+    <plurals name="blocked_today">
+        <item quantity="one">ροή αποκλείστηκε σήμερα</item>
+        <item quantity="other">ροές αποκλείστηκαν σήμερα</item>
+    </plurals>
+    <string name="setup_title">Ένα βήμα για να ξεκινήσετε</string>
+    <string name="setup_body">Στην επόμενη οθόνη, βρείτε το FeedBlock και ενεργοποιήστε το.</string>
+    <string name="turn_on">Ενεργοποίηση</string>
+    <string name="help_show">Ο διακόπτης είναι γκρι;</string>
+    <string name="help_hide">Απόκρυψη βοήθειας</string>
+    <string name="help_restricted">Το Android το αποκλείει για εφαρμογές που εγκαταστάθηκαν εκτός Google Play. Για να το επιτρέψετε:\n1. Πατήστε Άνοιγμα Πληροφοριών εφαρμογής παρακάτω\n2. Πατήστε ⋮ (πάνω δεξιά) → Να επιτρέπονται οι ρυθμίσεις με περιορισμούς\n3. Επιστρέψτε και πατήστε Ενεργοποίηση</string>
+    <string name="open_app_info">Άνοιγμα Πληροφοριών εφαρμογής</string>
+    <string name="disclosure_title">Πώς λειτουργεί το FeedBlock</string>
+    <string name="agree_continue">Αποδοχή και συνέχεια</string>
+    <string name="not_now">Όχι τώρα</string>
+
+    <string name="section_social">Κοινωνικά δίκτυα και βίντεο</string>
+    <string name="section_short_video">Εφαρμογές σύντομων βίντεο και σειρών</string>
+    <string name="section_streaming">Streaming</string>
+    <string name="section_tips">Ενσωματωμένες ρυθμίσεις που βοηθούν</string>
+    <string name="section_tools">Βελτίωση αποκλεισμού</string>
+    <string name="row_blocked">Αποκλεισμένο</string>
+    <string name="row_whole_app_blocked">Όλη η εφαρμογή αποκλεισμένη</string>
+    <string name="row_nothing_blocked">Κανένας αποκλεισμός</string>
+    <string name="expand">Ανάπτυξη</string>
+    <string name="collapse">Σύμπτυξη</string>
+
+    <string name="tip_youtube_history">Απενεργοποιήστε το ιστορικό παρακολούθησης (Εσείς → Τα δεδομένα σας στο YouTube). Έτσι το YouTube σταματά να προτείνει βίντεο στην Αρχική.</string>
+    <string name="tip_youtube_autoplay">Απενεργοποιήστε την Αυτόματη αναπαραγωγή στο πρόγραμμα αναπαραγωγής, ώστε το επόμενο βίντεο να μην ξεκινά μόνο του.</string>
+    <string name="tip_instagram_following">Πατήστε το λογότυπο του Instagram → Ακολουθείτε για να βλέπετε μόνο λογαριασμούς που ακολουθείτε, χωρίς προτάσεις.</string>
+    <string name="tip_netflix_autoplay">Προφίλ → Ρυθμίσεις αναπαραγωγής: απενεργοποιήστε την αυτόματη αναπαραγωγή των προεπισκοπήσεων και του επόμενου επεισοδίου.</string>
+
+    <string name="capture_title">Κάτι δεν αποκλείστηκε;</string>
+    <string name="capture_body">Αποθηκεύει διατάξεις οθόνης για 3 λεπτά, ώστε να προστεθεί ένας κανόνας. Σύντομες ετικέτες, όπως ονόματα, μπορεί να αποθηκευτούν. Τίποτα δεν φεύγει από το τηλέφωνό σας αν δεν πατήσετε Κοινοποίηση.</string>
+    <string name="capture_running">Καταγραφή · απομένουν %1$d:%2$02d. Ανοίξτε την εφαρμογή και τις οθόνες που πρέπει να αποκλειστούν.</string>
+    <string name="capture_start">Έναρξη καταγραφής 3 λεπτών</string>
+    <string name="capture_stop">Διακοπή</string>
+    <string name="capture_share">Κοινοποίηση %1$d</string>
+    <string name="capture_delete">Διαγραφή καταγραφών</string>
+    <string name="capture_share_title">Κοινοποίηση καταγραφών</string>
+    <string name="capture_subject">Καταγραφές οθόνης FeedBlock</string>
+
+    <string name="cover_title">Κρύφτηκε: %1$s</string>
+    <string name="cover_body">Αναζητήστε αυτό που χρειάζεστε.</string>
+    <string name="cover_leave">Έξοδος από %1$s</string>
+    <string name="toast_blocked">Αποκλείστηκε: %1$s</string>
+    <string name="toast_shortcut_missing">Δεν βρέθηκε: %1$s. Χρησιμοποιήστε το κουμπί της εφαρμογής.</string>
+
+    <string name="shortcut_search_in">Αναζήτηση σε %1$s</string>
+    <string name="shortcut_search">Αναζήτηση</string>
+    <string name="shortcut_subscriptions">Εγγραφές</string>
+    <string name="shortcut_messages">Μηνύματα</string>
+    <string name="shortcut_my_netflix">Το Netflix μου</string>
+
+    <string name="f_whole_app">Αποκλεισμός όλης της εφαρμογής</string>
+    <string name="f_whole_app_sub">Το %1$s δεν θα ανοίγει καθόλου</string>
+    <string name="f_tiktok_whole_sub">Το TikTok είναι μόνο ροή, οπότε αποκλείεται πλήρως</string>
+    <string name="f_shorts">Shorts</string>
+    <string name="f_shorts_sub">Η ατελείωτη ροή κάθετων βίντεο</string>
+    <string name="f_home_suggestions">Προτάσεις στην Αρχική</string>
+    <string name="f_yt_home_sub">Κρύβει τη ροή της Αρχικής. Η αναζήτηση και οι εγγραφές λειτουργούν κανονικά</string>
+    <string name="f_reels">Reels</string>
+    <string name="f_ig_reels_sub">Τα Reels που σας στέλνουν φίλοι σε μηνύματα ανοίγουν κανονικά</string>
+    <string name="f_home_feed">Ροή Αρχικής</string>
+    <string name="f_ig_home_sub">Κρύβει τις προτεινόμενες αναρτήσεις. Τα μηνύματα και η αναζήτηση λειτουργούν κανονικά</string>
+    <string name="f_explore">Εξερεύνηση</string>
+    <string name="f_ig_explore_sub">Κρύβει το πλέγμα. Η αναζήτηση λειτουργεί κανονικά</string>
+    <string name="f_reels_video">Reels και Βίντεο</string>
+    <string name="f_fb_reels_sub">Σύντομα βίντεο και η καρτέλα Βίντεο</string>
+    <string name="f_news_feed">Ροή ειδήσεων</string>
+    <string name="f_fb_home_sub">Κρύβει τη ροή. Η αναζήτηση λειτουργεί κανονικά</string>
+    <string name="f_spotlight">Spotlight</string>
+    <string name="f_spotlight_sub">Οι συνομιλίες και η κάμερα λειτουργούν κανονικά</string>
+    <string name="f_clips">Clips</string>
+    <string name="f_clips_sub">Η καρτέλα με κάθετα σύντομα βίντεο</string>
+    <string name="f_nf_home_sub">Κρύβει τις σειρές τίτλων. Η αναζήτηση και το «Το Netflix μου» λειτουργούν κανονικά</string>
+    <string name="f_sub_short_dramas_videos">Σύντομα βίντεο και σειρές</string>
+    <string name="f_sub_video_feed_live">Ροή βίντεο και live</string>
+    <string name="f_sub_short_drama">Επεισόδια σύντομων σειρών</string>
+    <string name="f_sub_live_calls">Πλέον κυρίως ζωντανές κλήσεις και συνομιλίες</string>
+    <string name="f_sub_audio_rooms">Πλέον κυρίως ζωντανά ηχητικά δωμάτια</string>
+</resources>

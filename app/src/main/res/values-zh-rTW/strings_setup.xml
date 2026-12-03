@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">銀行或 UPI 應用程式無法開啟？</string>
+    <string name="guard_done">完成</string>
+    <string name="keepalive_title">讓 FeedBlock 持續執行</string>
+    <string name="keepalive_battery">允許在背景執行</string>
+    <string name="keepalive_autostart">允許自動啟動</string>
+</resources>

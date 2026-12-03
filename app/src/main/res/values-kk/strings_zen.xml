@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Монах режимі</string>
+    <string name="zen_sub">Тек қоңыраулар мен хабарлар. Қалған қолданбалардың бәрі жабық тұрады.</string>
+    <string name="zen_how_long">Қанша уақытқа?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d минут</item>
+        <item quantity="other">%1$d минут</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d сағат</item>
+        <item quantity="other">%1$d сағат</item>
+    </plurals>
+    <string name="zen_until_off">Өзім өшіргенше</string>
+    <string name="zen_start">Монах режимін бастау</string>
+    <string name="zen_left">Монах режимі · %1$s қалды</string>
+    <string name="zen_on">Монах режимі қосулы</string>
+    <string name="zen_end">Монах режимін аяқтау</string>
+    <string name="zen_also_allow">Мыналарға да рұқсат беру</string>
+    <string name="zen_also_allow_hint">Мысалы, Maps, төлем қолданбасы немесе оқу қолданбасы.</string>
+    <string name="zen_note">Параметрлер, негізгі экран, пернетақта және шұғыл қоңыраулар әрқашан жұмыс істейді.</string>
+    <string name="zen_toast">Монах режимі: қазір тек қоңыраулар мен хабарлар</string>
+</resources>

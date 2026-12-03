@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">ಬ್ಯಾಂಕ್ ಅತ್ತ್ಂಡ UPI ಆ್ಯಪ್ ಓಪನ್ ಆಪುಜಾ?</string>
+    <string name="guard_done">ಆಂಡ್</string>
+    <string name="keepalive_title">FeedBlock ನಡತೊಂದು ಉಪ್ಪಡ್</string>
+    <string name="keepalive_battery">ಬ್ಯಾಕ್‌ಗ್ರೌಂಡ್‌ಡ್ ನಡಪೆರೆ ಅನುಮತಿ ಕೊರ್ಲೆ</string>
+    <string name="keepalive_autostart">ಆಟೋ-ಸ್ಟಾರ್ಟ್‌ಗ್ ಅನುಮತಿ ಕೊರ್ಲೆ</string>
+</resources>

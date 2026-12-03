@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">חסימת אפליקציות</string>
+    <string name="guard_body">סוגר אפליקציות שלמות בלי נגישות, כך שאפליקציות בנק ו-UPI ממשיכות לעבוד. אי אפשר להסתיר כך Reels או Shorts.</string>
+    <string name="guard_step_usage">אישור גישה לנתוני שימוש</string>
+    <string name="guard_step_overlay">אישור הצגה מעל אפליקציות אחרות</string>
+    <string name="guard_on">פועל. אפליקציות חסומות נשארות סגורות, גם כשהנגישות כבויה.</string>
+    <string name="guard_standby">מוכן. נכנס לפעולה בכל פעם שהנגישות כבויה.</string>
+    <string name="guard_disclosure_title">גישה לנתוני שימוש</string>
+    <string name="guard_disclosure_body">FeedBlock Lite בודק איזו אפליקציה פתוחה כרגע, כדי לסגור את אלה שחסמתם. הוא לא שומר את היסטוריית האפליקציות שלכם, ושום דבר לא יוצא מהטלפון שלכם.\n\nבמסך הבא, מצאו את FeedBlock Lite ואשרו לו גישה.</string>
+    <string name="guard_continue">המשך</string>
+    <string name="guard_blocked_title">האפליקציה %1$s חסומה</string>
+    <string name="guard_blocked_body">בחרתם להשאיר את האפליקציה הזו סגורה.</string>
+    <string name="guard_go_home">מעבר למסך הבית</string>
+    <string name="guard_channel">חסימת אפליקציות</string>
+    <string name="guard_notification">אפליקציות חסומות נשארות סגורות</string>
+    <string name="guard_bank_hint">אפליקציות בנק או UPI לא נפתחות כשהנגישות פועלת? השתמשו במקום זה בחסימת אפליקציות למטה: היא סוגרת אפליקציות שלמות בלי נגישות.</string>
+    <string name="guard_need_engine">קודם הפעילו את הנגישות או את חסימת האפליקציות.</string>
+</resources>

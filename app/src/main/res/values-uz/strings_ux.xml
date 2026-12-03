@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="try_open">Sinab koʻrish: %1$s ilovasini ochish</string>
+    <string name="capture_link">Biror narsa bloklanmayaptimi?</string>
+</resources>

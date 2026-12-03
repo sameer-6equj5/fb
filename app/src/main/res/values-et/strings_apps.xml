@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Vali kõik</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">Blokeeri %1$d rakendus</item>
+        <item quantity="other">Blokeeri %1$d rakendust</item>
+    </plurals>
+    <string name="custom_block_all">Blokeeri kõik rakendused</string>
+    <string name="custom_block_all_sub">Kõik sulgub peale kõnede ja sõnumite</string>
+    <string name="custom_block_all_title">Kas blokeerida kõik rakendused?</string>
+    <string name="custom_block_all_body">Iga rakendus sulgub kohe, kui avaneb. Kõned, sõnumid, seaded ja klaviatuur töötavad edasi. Saad selle siin igal ajal tagasi võtta.</string>
+    <string name="custom_block_all_confirm">Blokeeri kõik</string>
+    <string name="custom_unblock_all">Eemalda kõigi blokeering</string>
+    <string name="custom_unblock_all_title">Kas eemaldada kõigi rakenduste blokeering?</string>
+    <string name="custom_unblock_all_body">Kõik selle loendi rakendused avanevad jälle, samuti rakendused, mille „Blokeeri kõik rakendused“ välja lülitas.</string>
+</resources>

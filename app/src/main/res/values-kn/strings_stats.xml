@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">ಕಳೆದ 7 ದಿನಗಳು</string>
+    <plurals name="stats_total">
+        <item quantity="one">%1$d ಬಾರಿ ನಿಲ್ಲಿಸಲಾಗಿದೆ</item>
+        <item quantity="other">%1$d ಬಾರಿ ನಿಲ್ಲಿಸಲಾಗಿದೆ</item>
+    </plurals>
+    <string name="stats_top">ಹೆಚ್ಚು ಬಾರಿ ನಿಲ್ಲಿಸಿದವು</string>
+    <string name="stats_monk">ಮಾಂಕ್ ಮೋಡ್: %1$s</string>
+    <string name="stats_empty">ಕಳೆದ 7 ದಿನಗಳಲ್ಲಿ ಏನನ್ನೂ ನಿಲ್ಲಿಸಿಲ್ಲ.</string>
+    <string name="stats_private">ಈ ಫೋನ್‌ನಲ್ಲಿ ಮಾತ್ರ ಇರುತ್ತದೆ. ಎಂದಿಗೂ ಎಲ್ಲಿಗೂ ಕಳುಹಿಸುವುದಿಲ್ಲ.</string>
+    <string name="stats_hide">ಮರೆಮಾಡಿ</string>
+    <string name="stats_reset">ರೀಸೆಟ್ ಮಾಡಿ</string>
+    <string name="stats_hidden">ಅಂಕಿಅಂಶಗಳನ್ನು ಮರೆಮಾಡಲಾಗಿದೆ</string>
+    <string name="stats_show">ತೋರಿಸಿ</string>
+    <string name="stats_reset_title">ಅಂಕಿಅಂಶಗಳನ್ನು ರೀಸೆಟ್ ಮಾಡಬೇಕೇ?</string>
+    <string name="stats_reset_body">ಇದು ನಿಮ್ಮ ಎಣಿಕೆಗಳು ಮತ್ತು ಮಾಂಕ್ ಮೋಡ್ ಸಮಯವನ್ನು ಅಳಿಸುತ್ತದೆ. ನಿಮ್ಮ ಬ್ಲಾಕ್‌ಗಳು ಇದ್ದಂತೆಯೇ ಇರುತ್ತವೆ.</string>
+    <string name="stats_on_hidden">FeedBlock ಆನ್ ಆಗಿದೆ</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">ವಾರದ ಅಂಕಿಅಂಶಗಳು, ನಿಮ್ಮ ಫೋನ್‌ನಲ್ಲಿ ಮಾತ್ರ</string>
+    <string name="premium_feature_monk">ಮಾಂಕ್ ಮೋಡ್: ಕರೆಗಳು ಮತ್ತು ಮೆಸೇಜ್‌ಗಳು ಮಾತ್ರ, ಉಳಿದ ಎಲ್ಲಾ ಆ್ಯಪ್‌ಗಳು ಮುಚ್ಚಿರುತ್ತವೆ</string>
+</resources>

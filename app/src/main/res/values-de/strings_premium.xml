@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_description_v2">FeedBlock liest den Aufbau der Bildschirme in den Apps, die du auswählst, um Vorschlags-Feeds auszublenden und Shorts und Reels zu schließen. So suchst du, was du brauchst, statt zu scrollen. Was es liest, wird nie gespeichert oder irgendwohin gesendet.</string>
+    <string name="disclosure_body_v2">FeedBlock nutzt den Bedienungshilfen-Dienst von Android, um den Aufbau der Bildschirme in den hier aufgeführten Apps zu lesen, etwa welcher Tab geöffnet ist. So kann es Feeds ausblenden und Shorts und Reels schließen.\n\nWas es auf deinem Bildschirm liest, wird nie gespeichert oder irgendwohin gesendet. Die kostenlose Version zeigt Werbung, die das Internet und die Werbe-ID deines Geräts nutzt. Premium ist werbefrei. Bildschirmaufnahmen werden nur gespeichert, wenn du eine startest, und verlassen dein Smartphone nur, wenn du sie teilst.</string>
+    <string name="footer_v2">Was FeedBlock auf deinem Bildschirm sieht, verlässt nie dein Smartphone.</string>
+    <string name="ad_privacy">Datenschutz bei Werbung</string>
+
+    <string name="section_premium">Premium</string>
+    <string name="section_games">Spiele</string>
+    <string name="section_shopping">Shopping &amp; Essen</string>
+    <string name="f_shop_home_sub">Blendet empfohlene Produkte aus. Suche, Warenkorb und Bestellungen funktionieren weiter</string>
+    <string name="f_food_home_sub">Blendet vorgeschlagene Gerichte und Angebote aus. Suche und Bestellungen funktionieren weiter</string>
+    <string name="premium_title">FeedBlock Premium</string>
+    <string name="premium_pitch">Bleib fokussiert, auch an schwachen Tagen.</string>
+    <string name="premium_feature_strict">Strenger Modus: Sperren lassen sich in schwachen Momenten nicht abschalten</string>
+    <string name="premium_feature_exam">Prüfungsmodus: Lernzeiten mit gesperrten Spielen und Streaming, dazu ein Countdown zur Prüfung</string>
+    <string name="premium_feature_no_ads">Keine Werbung</string>
+    <string name="premium_go">Premium holen</string>
+    <string name="premium_active">Premium ist aktiv</string>
+    <string name="premium_unavailable">Käufe funktionieren, sobald FeedBlock aus Google Play installiert ist.</string>
+    <string name="premium_yearly">Jährlich</string>
+    <string name="premium_monthly">Monatlich</string>
+    <string name="premium_lifetime">Lebenslang</string>
+    <string name="premium_tester">Testversion: Premium freischalten</string>
+    <string name="premium_needed">Teil von Premium</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="ok">OK</string>
+
+    <string name="strict_title">Strenger Modus</string>
+    <string name="strict_sub">Sperren lassen sich hinzufügen, aber nicht entfernen</string>
+    <string name="strict_confirm_title">Strengen Modus aktivieren?</string>
+    <string name="strict_confirm_body">Solange der strenge Modus an ist, kannst du keine Sperren abschalten oder den Prüfungsmodus ändern, und zum Ausschalten musst du 2 Minuten warten.\n\nEr wirkt nur innerhalb von FeedBlock: Die Bedienungshilfen-Einstellungen von Android bleiben in deiner Hand.</string>
+    <string name="strict_turn_on">Aktivieren</string>
+    <string name="strict_request_off">Strengen Modus ausschalten</string>
+    <string name="strict_waiting">Atme kurz durch. Ausschalten geht in %1$d:%2$02d.</string>
+    <string name="strict_ready">Um den strengen Modus auszuschalten, tippe: %1$s</string>
+    <string name="strict_phrase">Ich verliere den Fokus</string>
+    <string name="strict_confirm_off">Ausschalten</string>
+    <string name="strict_keep">Anlassen</string>
+    <string name="strict_locked">Durch strengen Modus gesperrt</string>
+
+    <string name="exam_title">Prüfungsmodus</string>
+    <string name="exam_sub">Lernzeiten mit gesperrten Ablenkungen</string>
+    <string name="exam_name_hint">Name der Prüfung, z. B. SSC CGL</string>
+    <string name="exam_date">Prüfungsdatum</string>
+    <string name="exam_date_pick">Datum wählen</string>
+    <string name="exam_hours">Lernzeiten</string>
+    <string name="exam_days">Tage</string>
+    <string name="exam_block_also">Während der Lernzeiten auch sperren</string>
+    <string name="exam_group_social">Social-Media-Apps</string>
+    <string name="exam_group_short_video">Kurzvideo- &amp; Mini-Serien-Apps</string>
+    <string name="exam_group_streaming">Streaming-Apps</string>
+    <string name="exam_group_games">Spiele</string>
+    <string name="exam_note">Alle Feeds bleiben während der Lernzeiten blockiert. YouTube bleibt für Vorlesungen offen.</string>
+    <string name="exam_study_now">Lernzeit bis %1$s</string>
+    <string name="exam_day">Prüfungstag. Du schaffst das!</string>
+    <plurals name="exam_countdown">
+        <item quantity="one">%2$s in %1$d Tag</item>
+        <item quantity="other">%2$s in %1$d Tagen</item>
+    </plurals>
+    <string name="exam_your_exam">Deine Prüfung</string>
+</resources>

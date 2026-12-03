@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lite-only lines derived from this language's existing translations (no new translation). -->
+<resources>
+    <string name="lite_keepalive_title">FeedBlock Lite चालू दवरात</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite चालू आसा</string>
+    <string name="lite_strict_confirm_body">कडक मोड चालू आसा तेन्ना तुमकां ब्लॉक बंद करूंक वा परिक्षा मोड बदलूंक मेळचें ना, आनी तो बंद करपाक 2 मिनटां वाट पळोवची पडटली.</string>
+</resources>

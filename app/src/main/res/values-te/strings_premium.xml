@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_description_v2">మీరు ఎంచుకున్న యాప్‌లలో సూచనల ఫీడ్‌లను దాచడానికి, Shorts, Reelsను మూసివేయడానికి FeedBlock ఆ స్క్రీన్‌ల లేఅవుట్‌ను చదువుతుంది. దీంతో మీరు స్క్రోల్ చేయకుండా మీకు కావలసినదే సెర్చ్ చేస్తారు. అది చదివేది ఎప్పుడూ ఎక్కడా సేవ్ కాదు, ఎక్కడికీ పంపబడదు.</string>
+    <string name="disclosure_body_v2">ఇక్కడ ఉన్న యాప్‌లలో స్క్రీన్ లేఅవుట్‌ను (ఉదా. ఏ ట్యాబ్ తెరిచి ఉందో) చదవడానికి FeedBlock, Android యాక్సెసిబిలిటీ సర్వీస్‌ను ఉపయోగిస్తుంది. దీంతో అది ఫీడ్‌లను దాచి, Shorts, Reelsను మూసివేయగలదు.\n\nమీ స్క్రీన్‌పై అది చదివేది ఎప్పుడూ ఎక్కడా సేవ్ కాదు, ఎక్కడికీ పంపబడదు. ఉచిత వెర్షన్‌లో యాడ్‌లు కనిపిస్తాయి, అవి ఇంటర్నెట్‌ను, మీ పరికరం అడ్వర్టైజింగ్ IDని ఉపయోగిస్తాయి. Premiumలో యాడ్‌లు ఉండవు. స్క్రీన్ క్యాప్చర్‌లు మీరు ప్రారంభించినప్పుడు మాత్రమే సేవ్ అవుతాయి, మీరు షేర్ చేస్తేనే మీ ఫోన్ బయటకు వెళ్తాయి.</string>
+    <string name="footer_v2">మీ స్క్రీన్‌పై FeedBlock చూసేది ఎప్పుడూ మీ ఫోన్ దాటి వెళ్లదు.</string>
+    <string name="ad_privacy">యాడ్ గోప్యతా ఎంపికలు</string>
+
+    <string name="section_premium">Premium</string>
+    <string name="section_games">గేమ్‌లు</string>
+    <string name="section_shopping">షాపింగ్ &amp; ఫుడ్</string>
+    <string name="f_shop_home_sub">సూచించిన ప్రోడక్ట్‌లను దాచుతుంది. సెర్చ్, కార్ట్, ఆర్డర్‌లు పని చేస్తాయి</string>
+    <string name="f_food_home_sub">సూచించిన వంటకాలు, ఆఫర్‌లను దాచుతుంది. సెర్చ్, ఆర్డర్‌లు పని చేస్తాయి</string>
+    <string name="premium_title">FeedBlock Premium</string>
+    <string name="premium_pitch">మనసు బలహీనంగా ఉన్న రోజుల్లో కూడా ఫోకస్‌గా ఉండండి.</string>
+    <string name="premium_feature_strict">స్ట్రిక్ట్ మోడ్: బలహీన క్షణంలో కూడా బ్లాక్‌లను ఆఫ్ చేయలేరు</string>
+    <string name="premium_feature_exam">పరీక్ష మోడ్: చదువు సమయంలో గేమ్‌లు, స్ట్రీమింగ్ లాక్, దానితో పాటు పరీక్ష కౌంట్‌డౌన్</string>
+    <string name="premium_feature_no_ads">యాడ్‌లు లేవు</string>
+    <string name="premium_go">Premium పొందండి</string>
+    <string name="premium_active">Premium యాక్టివ్‌గా ఉంది</string>
+    <string name="premium_unavailable">FeedBlockను Google Play నుండి ఇన్‌స్టాల్ చేసినప్పుడే కొనుగోళ్లు పని చేస్తాయి.</string>
+    <string name="premium_yearly">సంవత్సరానికి</string>
+    <string name="premium_monthly">నెలకు</string>
+    <string name="premium_lifetime">జీవితకాలం</string>
+    <string name="premium_tester">టెస్టర్ బిల్డ్: Premiumను అన్‌లాక్ చేయండి</string>
+    <string name="premium_needed">Premiumలో భాగం</string>
+    <string name="cancel">రద్దు చేయండి</string>
+    <string name="ok">సరే</string>
+
+    <string name="strict_title">స్ట్రిక్ట్ మోడ్</string>
+    <string name="strict_sub">బ్లాక్‌లను జోడించవచ్చు, కానీ తీసివేయలేరు</string>
+    <string name="strict_confirm_title">స్ట్రిక్ట్ మోడ్‌ను ఆన్ చేయాలా?</string>
+    <string name="strict_confirm_body">స్ట్రిక్ట్ మోడ్ ఆన్‌లో ఉన్నప్పుడు మీరు బ్లాక్‌లను ఆఫ్ చేయలేరు, పరీక్ష మోడ్‌ను మార్చలేరు. దీన్ని ఆఫ్ చేయడానికి 2 నిమిషాలు వేచి ఉండాలి.\n\nఇది FeedBlock లోపల మాత్రమే పని చేస్తుంది: Android సొంత యాక్సెసిబిలిటీ సెట్టింగ్‌లు మీ నియంత్రణలోనే ఉంటాయి.</string>
+    <string name="strict_turn_on">ఆన్ చేయండి</string>
+    <string name="strict_request_off">స్ట్రిక్ట్ మోడ్‌ను ఆఫ్ చేయండి</string>
+    <string name="strict_waiting">ఒక్కసారి ఊపిరి తీసుకోండి. %1$d:%2$02d తర్వాత దీన్ని ఆఫ్ చేయవచ్చు.</string>
+    <string name="strict_ready">స్ట్రిక్ట్ మోడ్‌ను ఆఫ్ చేయడానికి ఇలా టైప్ చేయండి: %1$s</string>
+    <string name="strict_phrase">నా ఫోకస్ పోతుంది</string>
+    <string name="strict_confirm_off">ఆఫ్ చేయండి</string>
+    <string name="strict_keep">ఆన్‌లోనే ఉంచండి</string>
+    <string name="strict_locked">స్ట్రిక్ట్ మోడ్ వల్ల లాక్ అయింది</string>
+
+    <string name="exam_title">పరీక్ష మోడ్</string>
+    <string name="exam_sub">దృష్టి మళ్లించేవి లాక్ అయ్యే చదువు సమయం</string>
+    <string name="exam_name_hint">పరీక్ష పేరు, ఉదా. SSC CGL</string>
+    <string name="exam_date">పరీక్ష తేదీ</string>
+    <string name="exam_date_pick">తేదీని ఎంచుకోండి</string>
+    <string name="exam_hours">చదువు సమయం</string>
+    <string name="exam_days">రోజులు</string>
+    <string name="exam_block_also">చదువు సమయంలో వీటిని కూడా బ్లాక్ చేయండి</string>
+    <string name="exam_group_social">సోషల్ యాప్‌లు</string>
+    <string name="exam_group_short_video">షార్ట్ వీడియో &amp; డ్రామా యాప్‌లు</string>
+    <string name="exam_group_streaming">స్ట్రీమింగ్ యాప్‌లు</string>
+    <string name="exam_group_games">గేమ్‌లు</string>
+    <string name="exam_note">చదువు సమయంలో ప్రతి ఫీడ్ బ్లాక్ అయి ఉంటుంది. లెక్చర్‌ల కోసం YouTube తెరిచే ఉంటుంది.</string>
+    <string name="exam_study_now">%1$s వరకు చదువు సమయం</string>
+    <string name="exam_day">ఈరోజే పరీక్ష. మీరు సాధిస్తారు!</string>
+    <plurals name="exam_countdown">
+        <item quantity="one">%2$s: ఇంకా %1$d రోజు</item>
+        <item quantity="other">%2$s: ఇంకా %1$d రోజులు</item>
+    </plurals>
+    <string name="exam_your_exam">మీ పరీక్ష</string>
+</resources>

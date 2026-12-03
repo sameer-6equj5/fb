@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Zaɓi duka</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">Toshe manhaja %1$d</item>
+        <item quantity="other">Toshe manhajoji %1$d</item>
+    </plurals>
+    <string name="custom_block_all">Toshe duk manhajoji</string>
+    <string name="custom_block_all_sub">Komai yana rufewa sai kira da saƙonnin tes</string>
+    <string name="custom_block_all_title">A toshe duk manhajoji?</string>
+    <string name="custom_block_all_body">Kowace manhaja tana rufewa da zarar an buɗe ta. Kira, saƙonni, Settings da madannai suna aiki har yanzu. Kuna iya soke wannan a nan a kowane lokaci.</string>
+    <string name="custom_block_all_confirm">Toshe duka</string>
+    <string name="custom_unblock_all">Cire toshewar duka</string>
+    <string name="custom_unblock_all_title">A cire toshewar duk manhajoji?</string>
+    <string name="custom_unblock_all_body">Kowace manhaja a wannan jerin za ta sake buɗewa, haka kuma manhajojin da Toshe duk manhajoji ya kashe.</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">Últims 7 dies</string>
+    <plurals name="stats_total">
+        <item quantity="one">Aturat %1$d vegada</item>
+        <item quantity="many">Aturat %1$d de vegades</item>
+        <item quantity="other">Aturat %1$d vegades</item>
+    </plurals>
+    <string name="stats_top">El més aturat</string>
+    <string name="stats_monk">Mode monjo: %1$s</string>
+    <string name="stats_empty">No s\'ha aturat res en els últims 7 dies.</string>
+    <string name="stats_private">Es desa només en aquest telèfon. No s\'envia mai enlloc.</string>
+    <string name="stats_hide">Amaga</string>
+    <string name="stats_reset">Restableix</string>
+    <string name="stats_hidden">Les estadístiques estan amagades</string>
+    <string name="stats_show">Mostra</string>
+    <string name="stats_reset_title">Vols restablir les estadístiques?</string>
+    <string name="stats_reset_body">S\'esborraran els teus recomptes i el temps en mode monjo. Els teus bloquejos es queden com estan.</string>
+    <string name="stats_on_hidden">FeedBlock està activat</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_monk">Mode monjo: només trucades i missatges, totes les altres aplicacions es mantenen tancades</string>
+    <string name="premium_feature_stats">Estadístiques setmanals, que es desen només al teu telèfon</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Tümünü seç</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">%1$d uygulamayı engelle</item>
+        <item quantity="other">%1$d uygulamayı engelle</item>
+    </plurals>
+    <string name="custom_block_all">Tüm uygulamaları engelle</string>
+    <string name="custom_block_all_sub">Aramalar ve mesajlar dışında her şey kapanır</string>
+    <string name="custom_block_all_title">Tüm uygulamalar engellensin mi?</string>
+    <string name="custom_block_all_body">Her uygulama açıldığı anda kapanır. Aramalar, mesajlar, Ayarlar ve klavye çalışmaya devam eder. Bunu istediğiniz zaman buradan geri alabilirsiniz.</string>
+    <string name="custom_block_all_confirm">Tümünü engelle</string>
+    <string name="custom_unblock_all">Tüm engelleri kaldır</string>
+    <string name="custom_unblock_all_title">Tüm uygulamaların engeli kaldırılsın mı?</string>
+    <string name="custom_unblock_all_body">Bu listedeki her uygulama yeniden açılır; “Tüm uygulamaları engelle” ile kapatılan uygulamalar da açılır.</string>
+</resources>

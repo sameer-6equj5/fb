@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">ਬੈਂਕ ਜਾਂ UPI ਐਪ ਨਹੀਂ ਖੁੱਲ੍ਹਦੀ?</string>
+    <string name="guard_done">ਹੋ ਗਿਆ</string>
+    <string name="keepalive_title">FeedBlock ਚਾਲੂ ਰੱਖੋ</string>
+    <string name="keepalive_battery">ਬੈਕਗ੍ਰਾਊਂਡ ਵਿੱਚ ਚੱਲਣ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ</string>
+    <string name="keepalive_autostart">ਆਟੋ-ਸਟਾਰਟ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ</string>
+</resources>

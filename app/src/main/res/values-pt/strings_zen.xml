@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Modo monge</string>
+    <string name="zen_sub">Só ligações e mensagens. Todos os outros apps ficam fechados.</string>
+    <string name="zen_how_long">Por quanto tempo?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d minuto</item>
+        <item quantity="many">%1$d minutos</item>
+        <item quantity="other">%1$d minutos</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d hora</item>
+        <item quantity="many">%1$d horas</item>
+        <item quantity="other">%1$d horas</item>
+    </plurals>
+    <string name="zen_until_off">Até eu desativar</string>
+    <string name="zen_start">Iniciar modo monge</string>
+    <string name="zen_left">Modo monge · termina em %1$s</string>
+    <string name="zen_on">O modo monge está ativado</string>
+    <string name="zen_end">Encerrar modo monge</string>
+    <string name="zen_also_allow">Permitir também</string>
+    <string name="zen_also_allow_hint">Por exemplo, Maps, um app de pagamento ou um app de estudos.</string>
+    <string name="zen_note">Configurações, a tela inicial, o teclado e as chamadas de emergência sempre funcionam.</string>
+    <string name="zen_toast">Modo monge: só ligações e mensagens agora</string>
+</resources>

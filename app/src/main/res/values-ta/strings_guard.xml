@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">ஆப்ஸ் தடுப்பு</string>
+    <string name="guard_body">அணுகல்தன்மை இல்லாமலே முழு ஆப்ஸை மூடும், அதனால் வங்கி, UPI ஆப்ஸ் தொடர்ந்து செயல்படும். இதனால் Reels, Shorts ஆகியவற்றை மறைக்க முடியாது.</string>
+    <string name="guard_step_usage">உபயோக அணுகலை அனுமதி</string>
+    <string name="guard_step_overlay">பிற ஆப்ஸின் மேலே காட்டுவதை அனுமதி</string>
+    <string name="guard_on">ஆன். அணுகல்தன்மை ஆஃபில் இருந்தாலும் தடுத்த ஆப்ஸ் மூடியே இருக்கும்.</string>
+    <string name="guard_standby">தயார். அணுகல்தன்மை ஆஃப் ஆகும்போதெல்லாம் இது பொறுப்பேற்கும்.</string>
+    <string name="guard_disclosure_title">உபயோக அணுகல்</string>
+    <string name="guard_disclosure_body">நீங்கள் தடுத்த ஆப்ஸை மூடுவதற்காக, இப்போது எந்த ஆப்ஸ் திறந்திருக்கிறது என்பதை FeedBlock Lite பார்க்கும். இது உங்கள் ஆப்ஸ் வரலாற்றைச் சேமிக்காது, எதுவும் உங்கள் ஃபோனை விட்டு வெளியே போகாது.\n\nஅடுத்த திரையில் FeedBlock Lite-ஐக் கண்டறிந்து அனுமதியுங்கள்.</string>
+    <string name="guard_continue">தொடர்க</string>
+    <string name="guard_blocked_title">%1$s தடுக்கப்பட்டுள்ளது</string>
+    <string name="guard_blocked_body">இந்த ஆப்ஸை மூடியே வைக்க நீங்கள் தேர்ந்தெடுத்தீர்கள்.</string>
+    <string name="guard_go_home">முகப்புத் திரைக்குச் செல்</string>
+    <string name="guard_channel">ஆப்ஸ் தடுப்பு</string>
+    <string name="guard_notification">தடுத்த ஆப்ஸை மூடியே வைக்கிறது</string>
+    <string name="guard_bank_hint">அணுகல்தன்மை ஆனில் இருக்கும்போது வங்கி அல்லது UPI ஆப்ஸ் திறக்கவில்லையா? அதற்குப் பதிலாகக் கீழே உள்ள ஆப்ஸ் தடுப்பு அம்சத்தைப் பயன்படுத்துங்கள்: இது அணுகல்தன்மை இல்லாமல் முழு ஆப்ஸையும் மூடும்.</string>
+    <string name="guard_need_engine">முதலில் அணுகல்தன்மை அல்லது ஆப்ஸ் தடுப்பு அம்சத்தை ஆன் செய்யுங்கள்.</string>
+</resources>

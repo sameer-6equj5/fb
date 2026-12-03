@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Status &amp; Updates</string>
+    <string name="f_status_sub">အဆက်အသွယ်များ၏ အခြေအနေနှင့် ချန်နယ်များကို ဖျောက်သည်။ ချတ်နှင့် ခေါ်ဆိုမှုများ ဆက်အလုပ်လုပ်သည်</string>
+    <string name="shortcut_chats">Chats</string>
+    <string name="section_custom">သင့်အက်ပ်များ</string>
+    <string name="custom_intro">အခြားအက်ပ် မည်သည့်အက်ပ်ကိုမဆို အပြည့်အဝ ပိတ်ပါ။ ဖွင့်လိုက်သည်နှင့် ချက်ချင်း ပိတ်သွားသည်။</string>
+    <string name="custom_add">အက်ပ် ထည့်ရန်</string>
+    <string name="custom_search">အက်ပ်များ ရှာရန်</string>
+    <string name="custom_blocked_sub">အပြည့်အဝ ပိတ်ထားသည်</string>
+    <string name="custom_remove">ဖယ်ရှားရန်</string>
+    <string name="custom_none_left">ထည့်ရန် အခြားအက်ပ် မရှိတော့ပါ။</string>
+    <string name="custom_note">ဆက်တင်များ၊ ဖုန်းအက်ပ်နှင့် ပင်မစခရင်ကို ပိတ်၍မရပါ၊ ထို့ကြောင့် သင့်ဖုန်းကို အမြဲ သုံးနိုင်ပါသည်။</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- English source for FeedBlock Lite only (whole-app blocker, no Accessibility). Translations: values-xx/strings_lite.xml. -->
+<resources>
+    <!-- Under the app name on the home screen (FeedBlock's is "Search, don't scroll."). -->
+    <string name="lite_tagline">Keep distracting apps closed.</string>
+    <!-- Setup card title: two permissions to give (FeedBlock's is "One step to start"). -->
+    <string name="lite_setup_title">Two steps to start</string>
+    <!-- Under a big number on the home screen, e.g. "3" / "apps stopped today". Counts each time a blocked app was closed. -->
+    <plurals name="lite_blocked_today">
+        <item quantity="one">app stopped today</item>
+        <item quantity="other">apps stopped today</item>
+    </plurals>
+    <!-- Lite's copies of lines that name the app (FeedBlock's: keepalive_title, stats_on_hidden, strict_confirm_body).
+         Translations are derived from each language's existing FeedBlock line; see the note in each file. -->
+    <string name="lite_keepalive_title">Keep FeedBlock Lite running</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite is on</string>
+    <string name="lite_strict_confirm_body">While strict mode is on, you can\'t switch blocks off or change exam mode, and turning it off takes a 2-minute wait.\n\nIt works inside FeedBlock Lite only: your phone\'s Settings stay in your control.</string>
+</resources>

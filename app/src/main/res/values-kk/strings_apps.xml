@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Барлығын таңдау</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">%1$d қолданбаны бұғаттау</item>
+        <item quantity="other">%1$d қолданбаны бұғаттау</item>
+    </plurals>
+    <string name="custom_block_all">Барлық қолданбаны бұғаттау</string>
+    <string name="custom_block_all_sub">Қоңыраулар мен SMS-тен басқасының бәрі жабылады</string>
+    <string name="custom_block_all_title">Барлық қолданба бұғатталсын ба?</string>
+    <string name="custom_block_all_body">Әр қолданба ашылған сәтте жабылады. Қоңыраулар, хабарлар, Параметрлер және пернетақта жұмыс істей береді. Мұны кез келген уақытта осы жерде кері қайтара аласыз.</string>
+    <string name="custom_block_all_confirm">Барлығын бұғаттау</string>
+    <string name="custom_unblock_all">Барлығын бұғаттан шығару</string>
+    <string name="custom_unblock_all_title">Барлық қолданба бұғаттан шығарылсын ба?</string>
+    <string name="custom_unblock_all_body">Осы тізімдегі әр қолданба қайтадан ашылатын болады, сондай-ақ «Барлық қолданбаны бұғаттау» өшірген қолданбалар да ашылады.</string>
+</resources>

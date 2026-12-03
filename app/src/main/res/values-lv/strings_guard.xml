@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">Lietotņu bloķēšana</string>
+    <string name="guard_body">Aizver lietotnes kopumā bez Pieejamības, tāpēc banku un UPI lietotnes turpina darboties. Nevar paslēpt Reels vai Shorts.</string>
+    <string name="guard_step_usage">Atļaut piekļuvi lietojuma datiem</string>
+    <string name="guard_step_overlay">Atļaut rādīšanu pāri citām lietotnēm</string>
+    <string name="guard_on">Ieslēgts. Bloķētās lietotnes paliek aizvērtas arī tad, ja Pieejamība ir izslēgta.</string>
+    <string name="guard_standby">Gatavs. Pārņem darbu ikreiz, kad Pieejamība ir izslēgta.</string>
+    <string name="guard_disclosure_title">Piekļuve lietojuma datiem</string>
+    <string name="guard_disclosure_body">FeedBlock Lite pārbauda, kura lietotne pašlaik ir atvērta, lai aizvērtu tevis bloķētās. Tas neglabā tavu lietotņu vēsturi, un nekas neatstāj tavu tālruni.\n\nNākamajā ekrānā atrodi FeedBlock Lite un atļauj piekļuvi.</string>
+    <string name="guard_continue">Turpināt</string>
+    <string name="guard_blocked_title">Lietotne %1$s ir bloķēta</string>
+    <string name="guard_blocked_body">Tava izvēle ir turēt šo lietotni aizvērtu.</string>
+    <string name="guard_go_home">Doties uz sākuma ekrānu</string>
+    <string name="guard_channel">Lietotņu bloķēšana</string>
+    <string name="guard_notification">Bloķētās lietotnes tiek turētas aizvērtas</string>
+    <string name="guard_bank_hint">Banku vai UPI lietotnes neatveras, kamēr Pieejamība ir ieslēgta? Tās vietā izmanto Lietotņu bloķēšanu zemāk: tā aizver visu lietotni bez Pieejamības.</string>
+    <string name="guard_need_engine">Vispirms ieslēdz Pieejamību vai Lietotņu bloķēšanu.</string>
+</resources>

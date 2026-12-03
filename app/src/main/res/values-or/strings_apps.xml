@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">ସବୁ ବାଛନ୍ତୁ</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">%1$d ଆପ ବ୍ଲକ କରନ୍ତୁ</item>
+        <item quantity="other">%1$d ଆପ ବ୍ଲକ କରନ୍ତୁ</item>
+    </plurals>
+    <string name="custom_block_all">ସବୁ ଆପ ବ୍ଲକ କରନ୍ତୁ</string>
+    <string name="custom_block_all_sub">କଲ ଓ ମେସେଜ ଛଡ଼ା ସବୁକିଛି ବନ୍ଦ ହୋଇଯାଏ</string>
+    <string name="custom_block_all_title">ସବୁ ଆପ ବ୍ଲକ କରିବେ?</string>
+    <string name="custom_block_all_body">ପ୍ରତ୍ୟେକ ଆପ ଖୋଲିବା ମାତ୍ରେ ବନ୍ଦ ହୋଇଯିବ। କଲ, ମେସେଜ, ସେଟିଂସ ଓ କୀବୋର୍ଡ କାମ କରୁଥିବ। ଆପଣ ଯେକୌଣସି ସମୟରେ ଏଠାରେ ଏହାକୁ ପୂର୍ବବତ କରିପାରିବେ।</string>
+    <string name="custom_block_all_confirm">ସବୁ ବ୍ଲକ କରନ୍ତୁ</string>
+    <string name="custom_unblock_all">ସବୁ ଅନବ୍ଲକ କରନ୍ତୁ</string>
+    <string name="custom_unblock_all_title">ସବୁ ଆପ ଅନବ୍ଲକ କରିବେ?</string>
+    <string name="custom_unblock_all_body">ଏହି ତାଲିକାର ପ୍ରତ୍ୟେକ ଆପ ପୁଣି ଖୋଲିବ, ଏବଂ “ସବୁ ଆପ ବ୍ଲକ କରନ୍ତୁ” ବନ୍ଦ କରିଥିବା ଆପଗୁଡ଼ିକ ମଧ୍ୟ ଖୋଲିବ।</string>
+</resources>

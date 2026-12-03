@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">ઍપ બ્લૉકિંગ</string>
+    <string name="guard_body">ઍક્સેસિબિલિટી વિના આખી ઍપ બંધ કરે છે, જેથી બેંક અને UPI ઍપ ચાલતી રહે. તે Reels કે Shorts છુપાવી શકતું નથી.</string>
+    <string name="guard_step_usage">વપરાશના ઍક્સેસની મંજૂરી આપો</string>
+    <string name="guard_step_overlay">અન્ય ઍપ પર બતાવવાની મંજૂરી આપો</string>
+    <string name="guard_on">ચાલુ. ઍક્સેસિબિલિટી બંધ હોય ત્યારે પણ બ્લૉક કરેલી ઍપ બંધ રહે છે.</string>
+    <string name="guard_standby">તૈયાર. ઍક્સેસિબિલિટી બંધ થાય ત્યારે આ કામ સંભાળી લે છે.</string>
+    <string name="guard_disclosure_title">વપરાશનો ઍક્સેસ</string>
+    <string name="guard_disclosure_body">તમે બ્લૉક કરેલી ઍપ બંધ કરવા માટે FeedBlock Lite જુએ છે કે અત્યારે કઈ ઍપ ખુલ્લી છે. તે તમારી ઍપ હિસ્ટ્રી રાખતું નથી, અને કંઈ પણ તમારા ફોનની બહાર જતું નથી.\n\nઆગલી સ્ક્રીન પર FeedBlock Lite શોધો અને તેને મંજૂરી આપો.</string>
+    <string name="guard_continue">આગળ વધો</string>
+    <string name="guard_blocked_title">%1$s બ્લૉક કરેલી છે</string>
+    <string name="guard_blocked_body">તમે આ ઍપ બંધ રાખવાનું પસંદ કર્યું છે.</string>
+    <string name="guard_go_home">હોમ સ્ક્રીન પર જાઓ</string>
+    <string name="guard_channel">ઍપ બ્લૉકિંગ</string>
+    <string name="guard_notification">બ્લૉક કરેલી ઍપ બંધ રાખી રહ્યું છે</string>
+    <string name="guard_bank_hint">ઍક્સેસિબિલિટી ચાલુ હોય ત્યારે બેંક કે UPI ઍપ ખૂલતી નથી? તેના બદલે નીચે ઍપ બ્લૉકિંગ વાપરો: તે ઍક્સેસિબિલિટી વિના આખી ઍપ બંધ કરે છે.</string>
+    <string name="guard_need_engine">પહેલાં ઍક્સેસિબિલિટી અથવા ઍપ બ્લૉકિંગ ચાલુ કરો.</string>
+</resources>

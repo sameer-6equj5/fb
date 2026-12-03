@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">स्टेटस आ अपडेट</string>
+    <string name="f_status_sub">कॉन्टैक्ट के स्टेटस आ चैनल छिपावेला। चैट आ कॉल काम करत रही</string>
+    <string name="shortcut_chats">चैट</string>
+    <string name="section_custom">रउआ के ऐप</string>
+    <string name="custom_intro">कवनो दोसर ऐप पूरा तरह से ब्लॉक करीं। खुलते ऊ बंद हो जाला।</string>
+    <string name="custom_add">ऐप जोड़ीं</string>
+    <string name="custom_search">ऐप खोजीं</string>
+    <string name="custom_blocked_sub">पूरा तरह से ब्लॉक बा</string>
+    <string name="custom_remove">हटाईं</string>
+    <string name="custom_none_left">जोड़े खातिर कवनो अउर ऐप नइखे।</string>
+    <string name="custom_note">सेटिंग, फोन ऐप आ होम स्क्रीन ब्लॉक ना हो सकेला, एह से रउआ के फोन रउआ खातिर कबो बंद ना होई।</string>
+</resources>

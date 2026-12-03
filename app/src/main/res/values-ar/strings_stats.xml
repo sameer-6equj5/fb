@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">آخر 7 أيام</string>
+    <plurals name="stats_total">
+        <item quantity="zero">تم الإيقاف %1$d مرة</item>
+        <item quantity="one">تم الإيقاف %1$d مرة</item>
+        <item quantity="two">تم الإيقاف %1$d مرتين</item>
+        <item quantity="few">تم الإيقاف %1$d مرات</item>
+        <item quantity="many">تم الإيقاف %1$d مرة</item>
+        <item quantity="other">تم الإيقاف %1$d مرة</item>
+    </plurals>
+    <string name="stats_top">الأكثر إيقافًا</string>
+    <string name="stats_monk">وضع الراهب: %1$s</string>
+    <string name="stats_empty">لم يتم إيقاف أي شيء في آخر 7 أيام.</string>
+    <string name="stats_private">محفوظة على هذا الهاتف فقط. لا تُرسَل إلى أي مكان أبدًا.</string>
+    <string name="stats_hide">إخفاء</string>
+    <string name="stats_reset">إعادة ضبط</string>
+    <string name="stats_hidden">الإحصائيات مخفية</string>
+    <string name="stats_show">إظهار</string>
+    <string name="stats_reset_title">إعادة ضبط الإحصائيات؟</string>
+    <string name="stats_reset_body">سيمسح هذا العدّادات ووقت وضع الراهب. يبقى الحظر كما هو.</string>
+    <string name="stats_on_hidden">FeedBlock مفعّل</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">إحصائيات أسبوعية، محفوظة على هاتفك فقط</string>
+    <string name="premium_feature_monk">وضع الراهب: المكالمات والرسائل فقط، وتبقى كل التطبيقات الأخرى مغلقة</string>
+</resources>

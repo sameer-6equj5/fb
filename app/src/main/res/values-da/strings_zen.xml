@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Munketilstand</string>
+    <string name="zen_sub">Kun opkald og beskeder. Alle andre apps forbliver lukket.</string>
+    <string name="zen_how_long">Hvor længe?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d minut</item>
+        <item quantity="other">%1$d minutter</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d time</item>
+        <item quantity="other">%1$d timer</item>
+    </plurals>
+    <string name="zen_until_off">Indtil jeg slår den fra</string>
+    <string name="zen_start">Start munketilstand</string>
+    <string name="zen_left">Munketilstand · %1$s tilbage</string>
+    <string name="zen_on">Munketilstand er slået til</string>
+    <string name="zen_end">Afslut munketilstand</string>
+    <string name="zen_also_allow">Tillad også</string>
+    <string name="zen_also_allow_hint">For eksempel Maps, en betalingsapp eller en studieapp.</string>
+    <string name="zen_note">Indstillinger, startskærmen, tastaturet og nødopkald virker altid.</string>
+    <string name="zen_toast">Munketilstand: kun opkald og beskeder lige nu</string>
+</resources>

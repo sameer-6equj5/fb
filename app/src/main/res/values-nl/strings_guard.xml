@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">App-blokkade</string>
+    <string name="guard_body">Sluit hele apps zonder Toegankelijkheid, zodat bank- en UPI-apps blijven werken. Het kan Reels of Shorts niet verbergen.</string>
+    <string name="guard_step_usage">Gebruikstoegang toestaan</string>
+    <string name="guard_step_overlay">Weergeven vóór andere apps toestaan</string>
+    <string name="guard_on">Aan. Geblokkeerde apps blijven dicht, ook als Toegankelijkheid uit staat.</string>
+    <string name="guard_standby">Klaar. Neemt het over zodra Toegankelijkheid uit staat.</string>
+    <string name="guard_disclosure_title">Gebruikstoegang</string>
+    <string name="guard_disclosure_body">FeedBlock Lite kijkt welke app nu open is, om de apps die je hebt geblokkeerd te sluiten. Het bewaart je app-geschiedenis niet, en er gaat niets van je telefoon af.\n\nZoek op het volgende scherm FeedBlock Lite en sta het toe.</string>
+    <string name="guard_continue">Doorgaan</string>
+    <string name="guard_blocked_title">%1$s is geblokkeerd</string>
+    <string name="guard_blocked_body">Je hebt ervoor gekozen deze app dicht te houden.</string>
+    <string name="guard_go_home">Naar startscherm</string>
+    <string name="guard_channel">App-blokkade</string>
+    <string name="guard_notification">Geblokkeerde apps blijven dicht</string>
+    <string name="guard_bank_hint">Gaan bank- of UPI-apps niet open als Toegankelijkheid aan staat? Gebruik dan hieronder App-blokkade: die sluit hele apps zonder Toegankelijkheid.</string>
+    <string name="guard_need_engine">Zet eerst Toegankelijkheid of App-blokkade aan.</string>
+</resources>

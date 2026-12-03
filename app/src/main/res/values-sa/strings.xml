@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tagline">अन्विष्यतु, मा स्क्रोलयतु।</string>
+    <string name="status_on">सक्रियम्</string>
+    <string name="status_off">निष्क्रियम्</string>
+    <plurals name="blocked_today">
+        <item quantity="one">अद्य अवरुद्ध-फीड्</item>
+        <item quantity="other">अद्य अवरुद्ध-फीड्</item>
+    </plurals>
+    <string name="setup_title">आरम्भाय एकम् एव सोपानम्</string>
+    <string name="setup_body">अग्रिमे पटले FeedBlock अन्विष्य तत् सक्रियं करोतु।</string>
+    <string name="turn_on">सक्रियं करोतु</string>
+    <string name="help_show">स्विच् धूसरः अस्ति वा?</string>
+    <string name="help_hide">साहाय्यं गोपयतु</string>
+    <string name="help_restricted">Play Store-तः बहिः स्थापितानाम् एप्-अनुप्रयोगाणां कृते Android इदं निरुणद्धि। अनुमतिं दातुम्:\n1. अधः “एप्-सूचनाम् उद्घाटयतु” इत्यत्र स्पृशतु\n2. ⋮ (उपरि दक्षिणे) → “Allow restricted settings” इत्यत्र स्पृशतु\n3. प्रत्यागत्य “सक्रियं करोतु” इत्यत्र स्पृशतु</string>
+    <string name="open_app_info">एप्-सूचनाम् उद्घाटयतु</string>
+    <string name="disclosure_title">FeedBlock कथं कार्यं करोति</string>
+    <string name="agree_continue">सम्मतिं दत्त्वा अग्रे गच्छतु</string>
+    <string name="not_now">इदानीं न</string>
+
+    <string name="section_social">सामाजिकं विडियो च</string>
+    <string name="section_short_video">लघु-विडियो नाटक-एप्स् च</string>
+    <string name="section_streaming">स्ट्रीमिङ्ग्</string>
+    <string name="section_tips">अन्तर्निर्मितानि उपयोगि-समायोजनानि</string>
+    <string name="section_tools">अवरोधं सुदृढं करोतु</string>
+    <string name="row_blocked">अवरुद्धम्</string>
+    <string name="row_whole_app_blocked">सम्पूर्णम् एप् अवरुद्धम्</string>
+    <string name="row_nothing_blocked">किमपि न अवरुद्धम्</string>
+    <string name="expand">विस्तारयतु</string>
+    <string name="collapse">संक्षिपतु</string>
+
+    <string name="tip_youtube_history">दर्शन-इतिहासं निष्क्रियं करोतु (YouTube-मध्ये You → Your data)। ततः YouTube Home-पृष्ठे विडियो-अनुशंसनं स्थगयति।</string>
+    <string name="tip_youtube_autoplay">विडियो-प्लेयर्-मध्ये Autoplay निष्क्रियं करोतु, येन अग्रिमः विडियो स्वयं न आरभेत।</string>
+    <string name="tip_instagram_following">Instagram-चिह्नं → Following इत्यत्र स्पृशतु, येन अनुशंसां विना केवलं भवता अनुसृतानि खातानि दृश्येरन्।</string>
+    <string name="tip_netflix_autoplay">Profile → Playback settings: पूर्वावलोकनानाम् अग्रिम-भागस्य च Autoplay निष्क्रियं करोतु।</string>
+
+    <string name="capture_title">किमपि न अवरुद्धं वा?</string>
+    <string name="capture_body">3 निमेषान् यावत् पटल-विन्यासान् रक्षति, येन नियमः योजयितुं शक्यते। नाम-सदृशानि लघु-लेबल्-पदानि रक्षितानि भवेयुः। यावत् भवान् “शेयर्” इत्यत्र न स्पृशति, तावत् किमपि दूरवाणीतः बहिः न गच्छति।</string>
+    <string name="capture_running">ग्रहणं प्रचलति · %1$d:%2$02d शेषम्। एप् तानि पटलानि च उद्घाटयतु यानि अवरोद्धव्यानि।</string>
+    <string name="capture_start">3 निमेषाणां ग्रहणम् आरभताम्</string>
+    <string name="capture_stop">स्थगयतु</string>
+    <string name="capture_share">%1$d शेयर् करोतु</string>
+    <string name="capture_delete">ग्रहणानि मार्जयतु</string>
+    <string name="capture_share_title">ग्रहणानि शेयर् करोतु</string>
+    <string name="capture_subject">FeedBlock पटल-ग्रहणानि</string>
+
+    <string name="cover_title">%1$s गोपितम्</string>
+    <string name="cover_body">यत् भवतः आवश्यकं तत् अन्विष्यतु।</string>
+    <string name="cover_leave">%1$s त्यजतु</string>
+    <string name="toast_blocked">%1$s अवरुद्धम्</string>
+    <string name="toast_shortcut_missing">%1$s न लब्धम्। एप्-अनुप्रयोगस्य स्वकीयं बटनम् उपयुङ्क्ताम्।</string>
+
+    <string name="shortcut_search_in">%1$s-मध्ये अन्विष्यतु</string>
+    <string name="shortcut_search">अन्वेषणम्</string>
+    <string name="shortcut_subscriptions">Subscriptions</string>
+    <string name="shortcut_messages">सन्देशाः</string>
+    <string name="shortcut_my_netflix">My Netflix</string>
+
+    <string name="f_whole_app">सम्पूर्णम् एप् अवरुणद्धु</string>
+    <string name="f_whole_app_sub">%1$s सर्वथा उद्घाटयितुं न शक्यते</string>
+    <string name="f_tiktok_whole_sub">TikTok पूर्णतया फीड् एव, अतः तत् सम्पूर्णतया अवरुद्धम्</string>
+    <string name="f_shorts">Shorts</string>
+    <string name="f_shorts_sub">अनन्तः ऊर्ध्वाधर-विडियो-फीड्</string>
+    <string name="f_home_suggestions">Home-अनुशंसाः</string>
+    <string name="f_yt_home_sub">Home-फीड् गोपयति। अन्वेषणं Subscriptions च इदानीमपि कार्यं कुरुतः</string>
+    <string name="f_reels">Reels</string>
+    <string name="f_ig_reels_sub">मित्रैः DM-द्वारा प्रेषिताः Reels इदानीमपि उद्घाट्यन्ते</string>
+    <string name="f_home_feed">Home-फीड्</string>
+    <string name="f_ig_home_sub">अनुशंसितानि पोस्ट्-पदानि गोपयति। सन्देशाः अन्वेषणं च इदानीमपि कार्यं कुर्वन्ति</string>
+    <string name="f_explore">Explore</string>
+    <string name="f_ig_explore_sub">ग्रिड् गोपयति। अन्वेषणम् इदानीमपि कार्यं करोति</string>
+    <string name="f_reels_video">Reels तथा विडियो</string>
+    <string name="f_fb_reels_sub">लघु-विडियो तथा विडियो-टैब्</string>
+    <string name="f_news_feed">News Feed</string>
+    <string name="f_fb_home_sub">फीड् गोपयति। अन्वेषणम् इदानीमपि कार्यं करोति</string>
+    <string name="f_spotlight">Spotlight</string>
+    <string name="f_spotlight_sub">चैट् तथा कैमरा इदानीमपि कार्यं कुरुतः</string>
+    <string name="f_clips">Clips</string>
+    <string name="f_clips_sub">ऊर्ध्वाधर-लघु-विडियो-टैब्</string>
+    <string name="f_nf_home_sub">पङ्क्तीः गोपयति। अन्वेषणं My Netflix च इदानीमपि कार्यं कुरुतः</string>
+    <string name="f_sub_short_dramas_videos">लघु-विडियो नाटकानि च</string>
+    <string name="f_sub_video_feed_live">विडियो-फीड् तथा लाइव्</string>
+    <string name="f_sub_short_drama">लघु-नाटकस्य भागाः</string>
+    <string name="f_sub_live_calls">इदानीं प्रायः लाइव्-कॉल् तथा चैट्</string>
+    <string name="f_sub_audio_rooms">इदानीं प्रायः लाइव्-ऑडियो-कक्षाः</string>
+</resources>

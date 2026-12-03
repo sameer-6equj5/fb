@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">Últimos 7 dias</string>
+    <plurals name="stats_total">
+        <item quantity="one">Interrompido %1$d vez</item>
+        <item quantity="many">Interrompido %1$d de vezes</item>
+        <item quantity="other">Interrompido %1$d vezes</item>
+    </plurals>
+    <string name="stats_top">Mais interrompidos</string>
+    <string name="stats_monk">Modo monge: %1$s</string>
+    <string name="stats_empty">Nada foi interrompido nos últimos 7 dias.</string>
+    <string name="stats_private">Fica só neste celular. Nunca é enviado para lugar nenhum.</string>
+    <string name="stats_hide">Ocultar</string>
+    <string name="stats_reset">Redefinir</string>
+    <string name="stats_hidden">As estatísticas estão ocultas</string>
+    <string name="stats_show">Mostrar</string>
+    <string name="stats_reset_title">Redefinir estatísticas?</string>
+    <string name="stats_reset_body">Isso apaga suas contagens e o tempo no modo monge. Seus bloqueios continuam como estão.</string>
+    <string name="stats_on_hidden">O FeedBlock está ativado</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">Estatísticas semanais, guardadas só no seu celular</string>
+    <string name="premium_feature_monk">Modo monge: só ligações e mensagens, todos os outros apps ficam fechados</string>
+</resources>

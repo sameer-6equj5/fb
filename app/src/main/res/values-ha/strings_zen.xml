@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Yanayin zuhudu</string>
+    <string name="zen_sub">Kira da saƙonni kawai. Kowace manhaja kuma tana rufe.</string>
+    <string name="zen_how_long">Na tsawon wane lokaci?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">Minti %1$d</item>
+        <item quantity="other">Minti %1$d</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">Awa %1$d</item>
+        <item quantity="other">Awa %1$d</item>
+    </plurals>
+    <string name="zen_until_off">Sai na kashe shi</string>
+    <string name="zen_start">Fara Yanayin zuhudu</string>
+    <string name="zen_left">Yanayin zuhudu · saura %1$s</string>
+    <string name="zen_on">Yanayin zuhudu yana kunne</string>
+    <string name="zen_end">Gama Yanayin zuhudu</string>
+    <string name="zen_also_allow">A ba da izini kuma ga</string>
+    <string name="zen_also_allow_hint">Misali Maps, manhajar biyan kuɗi ko manhajar karatu.</string>
+    <string name="zen_note">Settings, allon gida, madannai da kiran gaggawa suna aiki koyaushe.</string>
+    <string name="zen_toast">Yanayin zuhudu: kira da saƙonni kawai a yanzu</string>
+</resources>

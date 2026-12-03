@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Status &amp; Updates</string>
+    <string name="f_status_sub">លាក់ស្ថានភាពរបស់ទំនាក់ទំនង និងប៉ុស្តិ៍។ ការជជែក និងការហៅនៅតែដំណើរការ</string>
+    <string name="shortcut_chats">Chats</string>
+    <string name="section_custom">កម្មវិធីរបស់អ្នក</string>
+    <string name="custom_intro">ទប់ស្កាត់កម្មវិធីផ្សេងទៀតណាមួយទាំងស្រុង។ វាបិទភ្លាមៗពេលបើក។</string>
+    <string name="custom_add">បន្ថែមកម្មវិធី</string>
+    <string name="custom_search">ស្វែងរកកម្មវិធី</string>
+    <string name="custom_blocked_sub">បានទប់ស្កាត់ទាំងស្រុង</string>
+    <string name="custom_remove">ដកចេញ</string>
+    <string name="custom_none_left">គ្មានកម្មវិធីផ្សេងទៀតសម្រាប់បន្ថែមទេ។</string>
+    <string name="custom_note">មិនអាចទប់ស្កាត់ការកំណត់ កម្មវិធីទូរសព្ទ និងអេក្រង់ដើមបានទេ ដូច្នេះអ្នកអាចប្រើទូរសព្ទរបស់អ្នកបានជានិច្ច។</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">पाछू के 7 दिन</string>
+    <plurals name="stats_total">
+    <item quantity="one">%1$d बेर रोके गिस</item>
+    <item quantity="other">%1$d बेर रोके गिस</item>
+    </plurals>
+    <string name="stats_top">सबले जादा रोके गिस</string>
+    <string name="stats_monk">मॉन्क मोड: %1$s</string>
+    <string name="stats_empty">पाछू के 7 दिन म कुछु नइ रोके गिस।</string>
+    <string name="stats_private">बस इही फोन म रहिथे। कभू कहूं नइ भेजे जावय।</string>
+    <string name="stats_hide">लुकावव</string>
+    <string name="stats_reset">रीसेट करव</string>
+    <string name="stats_hidden">आंकड़ा लुकाए हे</string>
+    <string name="stats_show">देखावव</string>
+    <string name="stats_reset_title">आंकड़ा रीसेट करव?</string>
+    <string name="stats_reset_body">एकर ले तुंहर गिनती अउ मॉन्क मोड के बेरा मिट जाही। तुंहर ब्लॉक जइसे हे वइसनेच रइही।</string>
+    <string name="stats_on_hidden">FeedBlock चालू हे</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_monk">मॉन्क मोड: बस कॉल अउ मैसेज, बाकी हर ऐप बंद रहिथे</string>
+    <string name="premium_feature_stats">हफ्ता के आंकड़ा, बस तुंहर फोन म</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Статус және жаңартулар</string>
+    <string name="f_status_sub">Контактілердің статустары мен арналарды жасырады. Чаттар мен қоңыраулар жұмыс істей береді</string>
+    <string name="shortcut_chats">Чаттар</string>
+    <string name="section_custom">Қолданбаларыңыз</string>
+    <string name="custom_intro">Кез келген басқа қолданбаны толық бұғаттаңыз. Ол ашылған сәтте жабылады.</string>
+    <string name="custom_add">Қолданба қосу</string>
+    <string name="custom_search">Қолданбаларды іздеу</string>
+    <string name="custom_blocked_sub">Толық бұғатталған</string>
+    <string name="custom_remove">Алып тастау</string>
+    <string name="custom_none_left">Қосатын басқа қолданба жоқ.</string>
+    <string name="custom_note">Параметрлерді, телефон қолданбасын және негізгі экранды бұғаттау мүмкін емес, сондықтан телефоныңызға кіре алмай қалмайсыз.</string>
+</resources>

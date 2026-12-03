@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">កម្មវិធីធនាគារ ឬ UPI មិនបើកមែនទេ?</string>
+    <string name="guard_done">រួចរាល់</string>
+    <string name="keepalive_title">ឱ្យ FeedBlock ដំណើរការជានិច្ច</string>
+    <string name="keepalive_battery">អនុញ្ញាតឱ្យដំណើរការនៅផ្ទៃខាងក្រោយ</string>
+    <string name="keepalive_autostart">អនុញ្ញាតការចាប់ផ្ដើមដោយស្វ័យប្រវត្តិ</string>
+</resources>

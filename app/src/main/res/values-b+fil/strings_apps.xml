@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Piliin lahat</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">I-block ang %1$d app</item>
+        <item quantity="other">I-block ang %1$d app</item>
+    </plurals>
+    <string name="custom_block_all">I-block lahat ng app</string>
+    <string name="custom_block_all_sub">Sarado lahat maliban sa tawag at text</string>
+    <string name="custom_block_all_title">I-block lahat ng app?</string>
+    <string name="custom_block_all_body">Nagsasara ang bawat app kapag binuksan. Gumagana pa rin ang mga tawag, mensahe, Settings at keyboard. Puwede mo itong i-undo dito anumang oras.</string>
+    <string name="custom_block_all_confirm">I-block lahat</string>
+    <string name="custom_unblock_all">I-unblock lahat</string>
+    <string name="custom_unblock_all_title">I-unblock lahat ng app?</string>
+    <string name="custom_unblock_all_body">Mabubuksan ulit ang bawat app sa listahang ito, pati ang mga app na in-off ng “I-block lahat ng app”.</string>
+</resources>

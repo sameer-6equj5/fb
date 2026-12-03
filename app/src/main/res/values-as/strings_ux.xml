@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="try_open">চেষ্টা কৰি চাওক: %1$s খোলক</string>
+    <string name="capture_link">কিবা ব্লক হোৱা নাই নেকি?</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="try_open">សាកល្បង៖ បើក %1$s</string>
+    <string name="capture_link">មានអ្វីមិនត្រូវបានទប់ស្កាត់ឬ?</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">Bloqueio de apps</string>
+    <string name="guard_body">Fecha apps inteiros sem a Acessibilidade, para que apps de banco e UPI continuem funcionando. Ele não consegue esconder Reels nem Shorts.</string>
+    <string name="guard_step_usage">Permitir acesso aos dados de uso</string>
+    <string name="guard_step_overlay">Permitir sobrepor a outros apps</string>
+    <string name="guard_on">Ativado. Os apps bloqueados continuam fechados, mesmo com a Acessibilidade desativada.</string>
+    <string name="guard_standby">Pronto. Assume sempre que a Acessibilidade estiver desativada.</string>
+    <string name="guard_disclosure_title">Acesso aos dados de uso</string>
+    <string name="guard_disclosure_body">O FeedBlock Lite verifica qual app está aberto agora, para fechar os que você bloqueou. Ele não guarda seu histórico de apps, e nada sai do seu celular.\n\nNa próxima tela, encontre o FeedBlock Lite e permita o acesso.</string>
+    <string name="guard_continue">Continuar</string>
+    <string name="guard_blocked_title">Bloqueado: %1$s</string>
+    <string name="guard_blocked_body">Você escolheu manter este app fechado.</string>
+    <string name="guard_go_home">Ir para a tela inicial</string>
+    <string name="guard_channel">Bloqueio de apps</string>
+    <string name="guard_notification">Mantendo os apps bloqueados fechados</string>
+    <string name="guard_bank_hint">Apps de banco ou UPI não abrem com a Acessibilidade ativada? Use o Bloqueio de apps abaixo: ele fecha apps inteiros sem a Acessibilidade.</string>
+    <string name="guard_need_engine">Ative primeiro a Acessibilidade ou o Bloqueio de apps.</string>
+</resources>

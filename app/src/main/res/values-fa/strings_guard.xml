@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">مسدودسازی برنامه‌ها</string>
+    <string name="guard_body">کل برنامه را بدون دسترس‌پذیری می‌بندد تا برنامه‌های بانکی و UPI همچنان کار کنند. نمی‌تواند Reels یا Shorts را پنهان کند.</string>
+    <string name="guard_step_usage">مجاز کردن دسترسی به داده‌های استفاده</string>
+    <string name="guard_step_overlay">مجاز کردن نمایش روی برنامه‌های دیگر</string>
+    <string name="guard_on">روشن. برنامه‌های مسدودشده بسته می‌مانند، حتی وقتی دسترس‌پذیری خاموش است.</string>
+    <string name="guard_standby">آماده. هر وقت دسترس‌پذیری خاموش باشد، کار را به دست می‌گیرد.</string>
+    <string name="guard_disclosure_title">دسترسی به داده‌های استفاده</string>
+    <string name="guard_disclosure_body">FeedBlock Lite بررسی می‌کند الان کدام برنامه باز است تا برنامه‌هایی را که مسدود کرده‌اید ببندد. سابقهٔ برنامه‌های شما را نگه نمی‌دارد و هیچ چیزی از تلفنتان خارج نمی‌شود.\n\nدر صفحهٔ بعد، FeedBlock Lite را پیدا کنید و به آن اجازه دهید.</string>
+    <string name="guard_continue">ادامه</string>
+    <string name="guard_blocked_title">%1$s مسدود است</string>
+    <string name="guard_blocked_body">خودتان انتخاب کردید این برنامه بسته بماند.</string>
+    <string name="guard_go_home">رفتن به صفحهٔ اصلی</string>
+    <string name="guard_channel">مسدودسازی برنامه‌ها</string>
+    <string name="guard_notification">برنامه‌های مسدودشده بسته می‌مانند</string>
+    <string name="guard_bank_hint">برنامه‌های بانکی یا UPI وقتی دسترس‌پذیری روشن است باز نمی‌شوند؟ به‌جای آن از «مسدودسازی برنامه‌ها» در پایین استفاده کنید: کل برنامه را بدون دسترس‌پذیری می‌بندد.</string>
+    <string name="guard_need_engine">اول دسترس‌پذیری یا «مسدودسازی برنامه‌ها» را روشن کنید.</string>
+</resources>

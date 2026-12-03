@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">وروستۍ ۷ ورځې</string>
+    <plurals name="stats_total">
+        <item quantity="one">%1$d ځل ودرول شو</item>
+        <item quantity="other">%1$d ځله ودرول شو</item>
+    </plurals>
+    <string name="stats_top">تر ټولو ډېر ودرول شوي</string>
+    <string name="stats_monk">د راهب حالت: %1$s</string>
+    <string name="stats_empty">په وروستیو ۷ ورځو کې هېڅ نه دي درول شوي.</string>
+    <string name="stats_private">یوازې په دې تلیفون کې ساتل کېږي. هېڅکله چېرته نه لېږل کېږي.</string>
+    <string name="stats_hide">پټ کړئ</string>
+    <string name="stats_reset">صفر کړئ</string>
+    <string name="stats_hidden">احصایې پټې دي</string>
+    <string name="stats_show">وښیئ</string>
+    <string name="stats_reset_title">احصایې صفر کړئ؟</string>
+    <string name="stats_reset_body">دا ستاسو شمېرې او د راهب حالت وخت پاکوي. ستاسو بلاکونه هماغسې پاتې کېږي.</string>
+    <string name="stats_on_hidden">FeedBlock چالان دی</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_monk">د راهب حالت: یوازې زنګونه او پیغامونه، نور ټول اپونه تړلي پاتې کېږي</string>
+    <string name="premium_feature_stats">اوونیزې احصایې، چې یوازې ستاسو په تلیفون کې ساتل کېږي</string>
+</resources>

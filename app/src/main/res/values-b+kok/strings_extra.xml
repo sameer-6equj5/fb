@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Status &amp; Updates</string>
+    <string name="f_status_sub">संपर्कांचे Status आनी Channels लिपयता. चॅट आनी कॉल अजून चलतात</string>
+    <string name="shortcut_chats">Chats</string>
+    <string name="section_custom">तुमचीं ॲपां</string>
+    <string name="custom_intro">खंयचेंय हेर ॲप पुरायपणान ब्लॉक करात. तें उगडटकच बंद जाता.</string>
+    <string name="custom_add">ॲप जोडात</string>
+    <string name="custom_search">ॲप सोदात</string>
+    <string name="custom_blocked_sub">पुरायपणान ब्लॉक केलां</string>
+    <string name="custom_remove">काडात</string>
+    <string name="custom_none_left">जोडूंक हेर ॲपां नात.</string>
+    <string name="custom_note">सेटिंग्स, फोन ॲप आनी होम स्क्रीन ब्लॉक करूंक मेळना, देखून तुमकां सदांच तुमचो फोन वापरूंक मेळटा.</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">የመነኩሴ ሁነታ</string>
+    <string name="zen_sub">ጥሪዎች እና መልዕክቶች ብቻ። ሌሎች መተግበሪያዎች ሁሉ እንደተዘጉ ይቆያሉ።</string>
+    <string name="zen_how_long">ለምን ያህል ጊዜ?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d ደቂቃ</item>
+        <item quantity="other">%1$d ደቂቃዎች</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d ሰዓት</item>
+        <item quantity="other">%1$d ሰዓቶች</item>
+    </plurals>
+    <string name="zen_until_off">እኔ እስካጠፋው ድረስ</string>
+    <string name="zen_start">የመነኩሴ ሁነታን ጀምር</string>
+    <string name="zen_left">የመነኩሴ ሁነታ · %1$s ቀርቷል</string>
+    <string name="zen_on">የመነኩሴ ሁነታ በርቷል</string>
+    <string name="zen_end">የመነኩሴ ሁነታን ጨርስ</string>
+    <string name="zen_also_allow">እነዚህንም ፍቀድ</string>
+    <string name="zen_also_allow_hint">ለምሳሌ ካርታዎች፣ የክፍያ መተግበሪያ ወይም የጥናት መተግበሪያ።</string>
+    <string name="zen_note">ቅንብሮች፣ የመነሻ ማያ ገጹ፣ የቁልፍ ሰሌዳው እና የአደጋ ጊዜ ጥሪዎች ሁልጊዜ ይሰራሉ።</string>
+    <string name="zen_toast">የመነኩሴ ሁነታ፦ አሁን ጥሪዎች እና መልዕክቶች ብቻ</string>
+</resources>

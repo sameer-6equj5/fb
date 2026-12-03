@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Status och uppdateringar</string>
+    <string name="f_status_sub">Döljer kontakters status och kanaler. Chattar och samtal fungerar fortfarande</string>
+    <string name="shortcut_chats">Chattar</string>
+    <string name="section_custom">Dina appar</string>
+    <string name="custom_intro">Blockera vilken annan app som helst helt. Den stängs så fort den öppnas.</string>
+    <string name="custom_add">Lägg till en app</string>
+    <string name="custom_search">Sök appar</string>
+    <string name="custom_blocked_sub">Helt blockerad</string>
+    <string name="custom_remove">Ta bort</string>
+    <string name="custom_none_left">Inga fler appar att lägga till.</string>
+    <string name="custom_note">Inställningar, Telefon-appen och hemskärmen kan inte blockeras, så du blir aldrig utelåst från telefonen.</string>
+</resources>

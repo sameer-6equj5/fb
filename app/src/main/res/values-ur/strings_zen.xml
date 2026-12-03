@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">مونک موڈ</string>
+    <string name="zen_sub">صرف کالز اور پیغامات۔ باقی سب ایپس بند رہتی ہیں۔</string>
+    <string name="zen_how_long">کتنی دیر کے لیے؟</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d منٹ</item>
+        <item quantity="other">%1$d منٹ</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d گھنٹہ</item>
+        <item quantity="other">%1$d گھنٹے</item>
+    </plurals>
+    <string name="zen_until_off">جب تک میں بند نہ کروں</string>
+    <string name="zen_start">مونک موڈ شروع کریں</string>
+    <string name="zen_left">مونک موڈ · %1$s باقی</string>
+    <string name="zen_on">مونک موڈ آن ہے</string>
+    <string name="zen_end">مونک موڈ ختم کریں</string>
+    <string name="zen_also_allow">انہیں بھی اجازت دیں</string>
+    <string name="zen_also_allow_hint">مثلاً Maps، کوئی پیمنٹ ایپ یا پڑھائی کی ایپ۔</string>
+    <string name="zen_note">سیٹنگز، ہوم اسکرین، کی بورڈ اور ایمرجنسی کالز ہمیشہ کام کرتی ہیں۔</string>
+    <string name="zen_toast">مونک موڈ: ابھی صرف کالز اور پیغامات</string>
+</resources>

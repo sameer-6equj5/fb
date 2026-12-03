@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">যোৱা 7 দিন</string>
+    <plurals name="stats_total">
+        <item quantity="one">%1$d বাৰ ৰখোৱা হ\'ল</item>
+        <item quantity="other">%1$d বাৰ ৰখোৱা হ\'ল</item>
+    </plurals>
+    <string name="stats_top">আটাইতকৈ বেছি ৰখোৱা</string>
+    <string name="stats_monk">মংক ম\'ড: %1$s</string>
+    <string name="stats_empty">যোৱা 7 দিনত একো ৰখোৱা হোৱা নাই।</string>
+    <string name="stats_private">কেৱল এই ফোনতে থাকে। কতো পঠোৱা নহয়।</string>
+    <string name="stats_hide">লুকুৱাওক</string>
+    <string name="stats_reset">ৰিছেট কৰক</string>
+    <string name="stats_hidden">পৰিসংখ্যা লুকুওৱা আছে</string>
+    <string name="stats_show">দেখুৱাওক</string>
+    <string name="stats_reset_title">পৰিসংখ্যা ৰিছেট কৰিবনে?</string>
+    <string name="stats_reset_body">ইয়াৰ ফলত আপোনাৰ গণনা আৰু মংক ম\'ডৰ সময় মচি যাব। আপোনাৰ ব্লকসমূহ যেনেকৈ আছে তেনেকৈয়ে থাকিব।</string>
+    <string name="stats_on_hidden">FeedBlock অন আছে</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">সাপ্তাহিক পৰিসংখ্যা, কেৱল আপোনাৰ ফোনতে থাকে</string>
+    <string name="premium_feature_monk">মংক ম\'ড: কেৱল কল আৰু বাৰ্তা, আন সকলো এপ বন্ধ হৈ থাকে</string>
+</resources>

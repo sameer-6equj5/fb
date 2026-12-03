@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">سارٕ ژارِو</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">%1$d ایپ بلاک کٔرِو</item>
+        <item quantity="other">%1$d ایپ بلاک کٔرِو</item>
+    </plurals>
+    <string name="custom_block_all">سارٕ ایپ بلاک کٔرِو</string>
+    <string name="custom_block_all_sub">کال تہٕ میسج ترٲوِتھ گژھِ سورُے بند</string>
+    <string name="custom_block_all_title">سارٕ ایپ بلاک کرَو؟</string>
+    <string name="custom_block_all_body">پرٛتھ ایپ گژھِ مُژرنہٕ سٟتۍ بند۔ کال، میسج، سیٹنگز تہٕ کی بورڈ روزن کٲم کران۔ تۄہۍ ہیٚکِو یہِ ییٚتہِ کُنہِ تہِ وِزِ ہٹٲوِتھ۔</string>
+    <string name="custom_block_all_confirm">سارٕ بلاک کٔرِو</string>
+    <string name="custom_unblock_all">سارٕ اَن بلاک کٔرِو</string>
+    <string name="custom_unblock_all_title">سارٕ ایپ اَن بلاک کرَو؟</string>
+    <string name="custom_unblock_all_body">یتھ لِسٹہِ منٛز پرٛتھ ایپ مُژرِ دوبارٕ، تہٕ تِم ایپ تہِ یِم “سارٕ ایپ بلاک کٔرِو” بند اوس کوٚرمُت۔</string>
+</resources>

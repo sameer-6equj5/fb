@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tagline">用搜尋，別再滑。</string>
+    <string name="status_on">已開啟</string>
+    <string name="status_off">已關閉</string>
+    <plurals name="blocked_today">
+        <item quantity="other">今天已封鎖的動態</item>
+    </plurals>
+    <string name="setup_title">只要一個步驟就能開始</string>
+    <string name="setup_body">請在下一個畫面找到 FeedBlock 並開啟。</string>
+    <string name="turn_on">開啟</string>
+    <string name="help_show">開關呈現灰色？</string>
+    <string name="help_hide">隱藏說明</string>
+    <string name="help_restricted">如果應用程式不是從 Play Store 安裝，Android 會封鎖這項設定。如要允許：\n1. 輕觸下方的「開啟應用程式資訊」\n2. 輕觸 ⋮ (右上角) →「允許受限制的設定」\n3. 返回並輕觸「開啟」</string>
+    <string name="open_app_info">開啟應用程式資訊</string>
+    <string name="disclosure_title">FeedBlock 的運作方式</string>
+    <string name="agree_continue">同意並繼續</string>
+    <string name="not_now">暫時不要</string>
+
+    <string name="section_social">社群與影片</string>
+    <string name="section_short_video">短影音與短劇應用程式</string>
+    <string name="section_streaming">串流</string>
+    <string name="section_tips">實用的內建設定</string>
+    <string name="section_tools">改善封鎖效果</string>
+    <string name="row_blocked">已封鎖</string>
+    <string name="row_whole_app_blocked">已封鎖整個應用程式</string>
+    <string name="row_nothing_blocked">未封鎖任何項目</string>
+    <string name="expand">展開</string>
+    <string name="collapse">收合</string>
+
+    <string name="tip_youtube_history">關閉觀看記錄 (「你」→「你在 YouTube 中的資料」)，YouTube 就不會再於「首頁」推薦影片。</string>
+    <string name="tip_youtube_autoplay">在影片播放器中關閉自動播放，下一部影片就不會自行開始播放。</string>
+    <string name="tip_instagram_following">輕觸 Instagram 標誌 →「追蹤中」，就只會看到你追蹤的帳號，不會出現推薦內容。</string>
+    <string name="tip_netflix_autoplay">個人資料 → 播放設定：關閉預告片和下一集的自動播放。</string>
+
+    <string name="capture_title">有內容沒被封鎖？</string>
+    <string name="capture_body">在 3 分鐘內儲存畫面版面配置，以便新增規則。名稱等簡短標籤可能會儲存。除非你輕觸「分享」，否則任何資料都不會離開手機。</string>
+    <string name="capture_running">擷取中 · 剩餘 %1$d:%2$02d。請開啟應用程式和應封鎖的畫面。</string>
+    <string name="capture_start">開始 3 分鐘擷取</string>
+    <string name="capture_stop">停止</string>
+    <string name="capture_share">分享 %1$d</string>
+    <string name="capture_delete">刪除擷取內容</string>
+    <string name="capture_share_title">分享擷取內容</string>
+    <string name="capture_subject">FeedBlock 畫面擷取內容</string>
+
+    <string name="cover_title">已隱藏 %1$s</string>
+    <string name="cover_body">搜尋你需要的內容。</string>
+    <string name="cover_leave">離開 %1$s</string>
+    <string name="toast_blocked">已封鎖 %1$s</string>
+    <string name="toast_shortcut_missing">找不到「%1$s」。請使用應用程式內的按鈕。</string>
+
+    <string name="shortcut_search_in">在 %1$s 中搜尋</string>
+    <string name="shortcut_search">搜尋</string>
+    <string name="shortcut_subscriptions">訂閱內容</string>
+    <string name="shortcut_messages">訊息</string>
+    <string name="shortcut_my_netflix">我的 Netflix</string>
+
+    <string name="f_whole_app">封鎖整個應用程式</string>
+    <string name="f_whole_app_sub">完全無法開啟 %1$s</string>
+    <string name="f_tiktok_whole_sub">TikTok 全是動態內容，因此會完全封鎖</string>
+    <string name="f_shorts">Shorts</string>
+    <string name="f_shorts_sub">無止盡的直式影片動態</string>
+    <string name="f_home_suggestions">首頁推薦</string>
+    <string name="f_yt_home_sub">隱藏首頁動態。仍可使用搜尋和訂閱內容</string>
+    <string name="f_reels">Reels</string>
+    <string name="f_ig_reels_sub">朋友透過私訊傳來的 Reels 仍可開啟</string>
+    <string name="f_home_feed">首頁動態</string>
+    <string name="f_ig_home_sub">隱藏推薦貼文。仍可使用訊息和搜尋</string>
+    <string name="f_explore">探索</string>
+    <string name="f_ig_explore_sub">隱藏格狀內容。仍可使用搜尋</string>
+    <string name="f_reels_video">Reels 和影片</string>
+    <string name="f_fb_reels_sub">短影音和「影片」分頁</string>
+    <string name="f_news_feed">動態消息</string>
+    <string name="f_fb_home_sub">隱藏動態。仍可使用搜尋</string>
+    <string name="f_spotlight">Spotlight</string>
+    <string name="f_spotlight_sub">仍可使用聊天和相機</string>
+    <string name="f_clips">Clips</string>
+    <string name="f_clips_sub">直式短影音分頁</string>
+    <string name="f_nf_home_sub">隱藏內容列。仍可使用搜尋和「我的 Netflix」</string>
+    <string name="f_sub_short_dramas_videos">短影音和短劇</string>
+    <string name="f_sub_video_feed_live">影片動態和直播</string>
+    <string name="f_sub_short_drama">短劇單集</string>
+    <string name="f_sub_live_calls">現在主要是即時通話和聊天</string>
+    <string name="f_sub_audio_rooms">現在主要是語音直播間</string>
+</resources>

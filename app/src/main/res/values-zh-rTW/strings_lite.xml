@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">讓人分心的應用程式，保持關閉。</string>
+    <string name="lite_setup_title">只要兩個步驟就能開始</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="other">今天已關閉的應用程式</item>
+    </plurals>
+    <string name="lite_keepalive_title">讓 FeedBlock Lite 持續執行</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite 已開啟</string>
+    <string name="lite_strict_confirm_body">嚴格模式開啟期間，你無法關閉封鎖或變更考試模式，而且必須等待 2 分鐘才能關閉嚴格模式。\n\n此限制僅適用於 FeedBlock Lite 內部，Android 本身的設定仍由你掌控。</string>
+</resources>

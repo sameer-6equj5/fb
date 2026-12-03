@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="try_open">试一试：打开 %1$s</string>
+    <string name="capture_link">有内容没被拦截？</string>
+</resources>

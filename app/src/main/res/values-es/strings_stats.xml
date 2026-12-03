@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">Últimos 7 días</string>
+    <plurals name="stats_total">
+        <item quantity="one">Detenido %1$d vez</item>
+        <item quantity="many">Detenido %1$d de veces</item>
+        <item quantity="other">Detenido %1$d veces</item>
+    </plurals>
+    <string name="stats_top">Detenido más veces</string>
+    <string name="stats_monk">Modo monje: %1$s</string>
+    <string name="stats_empty">No se detuvo nada en los últimos 7 días.</string>
+    <string name="stats_private">Solo se guarda en este teléfono. Nunca se envía a ningún sitio.</string>
+    <string name="stats_hide">Ocultar</string>
+    <string name="stats_reset">Restablecer</string>
+    <string name="stats_hidden">Las estadísticas están ocultas</string>
+    <string name="stats_show">Mostrar</string>
+    <string name="stats_reset_title">¿Restablecer estadísticas?</string>
+    <string name="stats_reset_body">Esto borra tus recuentos y el tiempo en modo monje. Tus bloqueos se quedan como están.</string>
+    <string name="stats_on_hidden">FeedBlock está activado</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">Estadísticas semanales, guardadas solo en tu teléfono</string>
+    <string name="premium_feature_monk">Modo monje: solo llamadas y mensajes, las demás apps se quedan cerradas</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Vienuolio režimas</string>
+    <string name="zen_sub">Tik skambučiai ir žinutės. Visos kitos programėlės lieka uždarytos.</string>
+    <string name="zen_how_long">Kiek laiko?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d minutė</item>
+        <item quantity="few">%1$d minutės</item>
+        <item quantity="many">%1$d minutės</item>
+        <item quantity="other">%1$d minučių</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d valanda</item>
+        <item quantity="few">%1$d valandos</item>
+        <item quantity="many">%1$d valandos</item>
+        <item quantity="other">%1$d valandų</item>
+    </plurals>
+    <string name="zen_until_off">Kol išjungsiu</string>
+    <string name="zen_start">Pradėti vienuolio režimą</string>
+    <string name="zen_left">Vienuolio režimas · liko %1$s</string>
+    <string name="zen_on">Vienuolio režimas įjungtas</string>
+    <string name="zen_end">Baigti vienuolio režimą</string>
+    <string name="zen_also_allow">Taip pat leisti</string>
+    <string name="zen_also_allow_hint">Pavyzdžiui, žemėlapius, mokėjimų ar mokymosi programėlę.</string>
+    <string name="zen_note">Nustatymai, pagrindinis ekranas, klaviatūra ir skambučiai pagalbos numeriais veikia visada.</string>
+    <string name="zen_toast">Vienuolio režimas: dabar tik skambučiai ir žinutės</string>
+</resources>

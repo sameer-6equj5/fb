@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Hammasini tanlash</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">%1$d ta ilovani bloklash</item>
+        <item quantity="other">%1$d ta ilovani bloklash</item>
+    </plurals>
+    <string name="custom_block_all">Barcha ilovalarni bloklash</string>
+    <string name="custom_block_all_sub">Qoʻngʻiroqlar va SMS’dan boshqa hammasi yopiladi</string>
+    <string name="custom_block_all_title">Barcha ilovalar bloklansinmi?</string>
+    <string name="custom_block_all_body">Har bir ilova ochilgan zahoti yopiladi. Qoʻngʻiroqlar, xabarlar, Sozlamalar va klaviatura ishlayveradi. Buni istalgan vaqtda shu yerda bekor qilishingiz mumkin.</string>
+    <string name="custom_block_all_confirm">Hammasini bloklash</string>
+    <string name="custom_unblock_all">Hammasini blokdan chiqarish</string>
+    <string name="custom_unblock_all_title">Barcha ilovalar blokdan chiqarilsinmi?</string>
+    <string name="custom_unblock_all_body">Bu roʻyxatdagi har bir ilova yana ochiladigan boʻladi, “Barcha ilovalarni bloklash” oʻchirib qoʻygan ilovalar ham ochiladi.</string>
+</resources>

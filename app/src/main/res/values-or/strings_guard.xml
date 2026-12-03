@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">ଆପ ବ୍ଲକିଂ</string>
+    <string name="guard_body">ଆକ୍ସେସିବିଲିଟୀ ବିନା ପୂରା ଆପ ବନ୍ଦ କରେ, ଯାହାଦ୍ୱାରା ବ୍ୟାଙ୍କ ଓ UPI ଆପ କାମ କରିବା ଜାରି ରଖେ। ଏହା Reels କିମ୍ବା Shorts ଲୁଚାଇପାରିବ ନାହିଁ।</string>
+    <string name="guard_step_usage">ବ୍ୟବହାର ଆକ୍ସେସ ଅନୁମତି ଦିଅନ୍ତୁ</string>
+    <string name="guard_step_overlay">ଅନ୍ୟ ଆପ ଉପରେ ଦେଖାଇବାକୁ ଅନୁମତି ଦିଅନ୍ତୁ</string>
+    <string name="guard_on">ଚାଲୁ ଅଛି। ଆକ୍ସେସିବିଲିଟୀ ବନ୍ଦ ଥିଲେ ମଧ୍ୟ ବ୍ଲକ କରାଯାଇଥିବା ଆପ ବନ୍ଦ ରହେ।</string>
+    <string name="guard_standby">ପ୍ରସ୍ତୁତ। ଆକ୍ସେସିବିଲିଟୀ ବନ୍ଦ ହେଲେ ଏହା ଦାୟିତ୍ୱ ନିଏ।</string>
+    <string name="guard_disclosure_title">ବ୍ୟବହାର ଆକ୍ସେସ</string>
+    <string name="guard_disclosure_body">ଆପଣ ବ୍ଲକ କରିଥିବା ଆପଗୁଡ଼ିକୁ ବନ୍ଦ କରିବା ପାଇଁ FeedBlock Lite ଦେଖେ ଯେ ଏବେ କେଉଁ ଆପ ଖୋଲା ଅଛି। ଏହା ଆପଣଙ୍କ ଆପ ଇତିହାସ ରଖେ ନାହିଁ, ଏବଂ କିଛି ବି ଆପଣଙ୍କ ଫୋନରୁ ବାହାରକୁ ଯାଏ ନାହିଁ।\n\nପରବର୍ତ୍ତୀ ସ୍କ୍ରିନରେ FeedBlock Lite ଖୋଜି ଅନୁମତି ଦିଅନ୍ତୁ।</string>
+    <string name="guard_continue">ଜାରି ରଖନ୍ତୁ</string>
+    <string name="guard_blocked_title">%1$s ବ୍ଲକ କରାଯାଇଛି</string>
+    <string name="guard_blocked_body">ଆପଣ ଏହି ଆପକୁ ବନ୍ଦ ରଖିବା ବାଛିଛନ୍ତି।</string>
+    <string name="guard_go_home">ହୋମ ସ୍କ୍ରିନକୁ ଯାଆନ୍ତୁ</string>
+    <string name="guard_channel">ଆପ ବ୍ଲକିଂ</string>
+    <string name="guard_notification">ବ୍ଲକ କରାଯାଇଥିବା ଆପ ବନ୍ଦ ରଖାଯାଉଛି</string>
+    <string name="guard_bank_hint">ଆକ୍ସେସିବିଲିଟୀ ଚାଲୁ ଥିବା ବେଳେ ବ୍ୟାଙ୍କ କିମ୍ବା UPI ଆପ ଖୋଲୁନାହିଁ? ଏହା ବଦଳରେ ତଳେ ଥିବା ଆପ ବ୍ଲକିଂ ବ୍ୟବହାର କରନ୍ତୁ: ଏହା ଆକ୍ସେସିବିଲିଟୀ ବିନା ପୂରା ଆପ ବନ୍ଦ କରେ।</string>
+    <string name="guard_need_engine">ପ୍ରଥମେ ଆକ୍ସେସିବିଲିଟୀ କିମ୍ବା ଆପ ବ୍ଲକିଂ ଚାଲୁ କରନ୍ତୁ।</string>
+</resources>

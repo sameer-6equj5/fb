@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="try_open">Пробај: отвори %1$s</string>
+    <string name="capture_link">Нешто није блокирано?</string>
+</resources>

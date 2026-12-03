@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">Håll appar som distraherar stängda.</string>
+    <string name="lite_setup_title">Två steg för att komma igång</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="one">app stoppad i dag</item>
+        <item quantity="other">appar stoppade i dag</item>
+    </plurals>
+    <string name="lite_keepalive_title">Håll FeedBlock Lite igång</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite är på</string>
+    <string name="lite_strict_confirm_body">När strikt läge är på kan du inte stänga av blockeringar eller ändra provläget, och för att stänga av det måste du vänta i 2 minuter.\n\nDet gäller bara i FeedBlock Lite: Androids egna inställningar styr du fortfarande själv.</string>
+</resources>

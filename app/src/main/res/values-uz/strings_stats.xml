@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">Oxirgi 7 kun</string>
+    <plurals name="stats_total">
+        <item quantity="one">%1$d marta toʻxtatildi</item>
+        <item quantity="other">%1$d marta toʻxtatildi</item>
+    </plurals>
+    <string name="stats_top">Eng koʻp toʻxtatilganlar</string>
+    <string name="stats_monk">Rohib rejimi: %1$s</string>
+    <string name="stats_empty">Oxirgi 7 kunda hech narsa toʻxtatilmadi.</string>
+    <string name="stats_private">Faqat shu telefonda saqlanadi. Hech qachon hech qayerga yuborilmaydi.</string>
+    <string name="stats_hide">Yashirish</string>
+    <string name="stats_reset">Nollash</string>
+    <string name="stats_hidden">Statistika yashirilgan</string>
+    <string name="stats_show">Koʻrsatish</string>
+    <string name="stats_reset_title">Statistika nollansinmi?</string>
+    <string name="stats_reset_body">Bu hisoblaringizni va Rohib rejimi vaqtini oʻchiradi. Bloklaringiz qanday boʻlsa, shunday qoladi.</string>
+    <string name="stats_on_hidden">FeedBlock yoniq</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_monk">Rohib rejimi: faqat qoʻngʻiroqlar va xabarlar, qolgan barcha ilovalar yopiq turadi</string>
+    <string name="premium_feature_stats">Faqat telefoningizda saqlanadigan haftalik statistika</string>
+</resources>

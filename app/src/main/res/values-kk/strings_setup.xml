@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">Банк немесе UPI қолданбасы ашылмай ма?</string>
+    <string name="guard_done">Дайын</string>
+    <string name="keepalive_title">FeedBlock тоқтамай жұмыс істесін</string>
+    <string name="keepalive_battery">Фондық режимде жұмыс істеуге рұқсат беру</string>
+    <string name="keepalive_autostart">Автоматты іске қосуға рұқсат беру</string>
+</resources>

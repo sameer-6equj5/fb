@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">ആപ്പ് ബ്ലോക്കിംഗ്</string>
+    <string name="guard_body">ഉപയോഗസഹായി ഇല്ലാതെ തന്നെ ആപ്പുകൾ മുഴുവനായി അടയ്ക്കുന്നു, അതിനാൽ ബാങ്ക്, UPI ആപ്പുകൾ പ്രവർത്തിച്ചുകൊണ്ടിരിക്കും. ഇതിന് Reels, Shorts എന്നിവ മറയ്ക്കാനാകില്ല.</string>
+    <string name="guard_step_usage">ഉപയോഗ ആക്‌സസ് അനുവദിക്കുക</string>
+    <string name="guard_step_overlay">മറ്റ് ആപ്പുകൾക്ക് മുകളിൽ പ്രദർശിപ്പിക്കാൻ അനുവദിക്കുക</string>
+    <string name="guard_on">ഓണാണ്. ഉപയോഗസഹായി ഓഫായിരിക്കുമ്പോഴും ബ്ലോക്ക് ചെയ്ത ആപ്പുകൾ അടഞ്ഞുതന്നെ ഇരിക്കും.</string>
+    <string name="guard_standby">തയ്യാർ. ഉപയോഗസഹായി ഓഫാകുമ്പോഴെല്ലാം ഇത് ചുമതലയേൽക്കും.</string>
+    <string name="guard_disclosure_title">ഉപയോഗ ആക്‌സസ്</string>
+    <string name="guard_disclosure_body">നിങ്ങൾ ബ്ലോക്ക് ചെയ്ത ആപ്പുകൾ അടയ്ക്കാൻ, ഇപ്പോൾ ഏത് ആപ്പാണ് തുറന്നിരിക്കുന്നതെന്ന് FeedBlock Lite പരിശോധിക്കുന്നു. ഇത് നിങ്ങളുടെ ആപ്പ് ചരിത്രം സൂക്ഷിക്കുന്നില്ല, ഒന്നും നിങ്ങളുടെ ഫോണിൽ നിന്ന് പുറത്തുപോകുന്നുമില്ല.\n\nഅടുത്ത സ്ക്രീനിൽ FeedBlock Lite കണ്ടെത്തി അനുവദിക്കുക.</string>
+    <string name="guard_continue">തുടരുക</string>
+    <string name="guard_blocked_title">%1$s ബ്ലോക്ക് ചെയ്തിരിക്കുന്നു</string>
+    <string name="guard_blocked_body">ഈ ആപ്പ് അടച്ചുവയ്ക്കാൻ നിങ്ങൾ തിരഞ്ഞെടുത്തു.</string>
+    <string name="guard_go_home">ഹോം സ്ക്രീനിലേക്ക് പോകുക</string>
+    <string name="guard_channel">ആപ്പ് ബ്ലോക്കിംഗ്</string>
+    <string name="guard_notification">ബ്ലോക്ക് ചെയ്ത ആപ്പുകൾ അടച്ചുവയ്ക്കുന്നു</string>
+    <string name="guard_bank_hint">ഉപയോഗസഹായി ഓണായിരിക്കുമ്പോൾ ബാങ്ക് അല്ലെങ്കിൽ UPI ആപ്പുകൾ തുറക്കുന്നില്ലേ? പകരം താഴെയുള്ള ആപ്പ് ബ്ലോക്കിംഗ് ഉപയോഗിക്കുക: ഇത് ഉപയോഗസഹായി ഇല്ലാതെ ആപ്പുകൾ മുഴുവനായി അടയ്ക്കും.</string>
+    <string name="guard_need_engine">ആദ്യം ഉപയോഗസഹായി അല്ലെങ്കിൽ ആപ്പ് ബ്ലോക്കിംഗ് ഓണാക്കുക.</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Režim mnicha</string>
+    <string name="zen_sub">Jen hovory a zprávy. Všechny ostatní aplikace zůstanou zavřené.</string>
+    <string name="zen_how_long">Na jak dlouho?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d minuta</item>
+        <item quantity="few">%1$d minuty</item>
+        <item quantity="many">%1$d minuty</item>
+        <item quantity="other">%1$d minut</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d hodina</item>
+        <item quantity="few">%1$d hodiny</item>
+        <item quantity="many">%1$d hodiny</item>
+        <item quantity="other">%1$d hodin</item>
+    </plurals>
+    <string name="zen_until_off">Dokud ho nevypnu</string>
+    <string name="zen_start">Spustit režim mnicha</string>
+    <string name="zen_left">Režim mnicha · zbývá %1$s</string>
+    <string name="zen_on">Režim mnicha je zapnutý</string>
+    <string name="zen_end">Ukončit režim mnicha</string>
+    <string name="zen_also_allow">Povolit také</string>
+    <string name="zen_also_allow_hint">Například Mapy, platební aplikace nebo aplikace na učení.</string>
+    <string name="zen_note">Nastavení, domovská obrazovka, klávesnice a tísňová volání fungují vždy.</string>
+    <string name="zen_toast">Režim mnicha: teď jen hovory a zprávy</string>
+</resources>

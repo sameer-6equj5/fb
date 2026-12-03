@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  packageNames limits the service to the target apps, so it sleeps everywhere else
+  (no battery or RAM cost while you use other apps). Keep in sync with Rules.kt;
+  FeedMatcherTest checks this. Screen capture lifts the filter for a few minutes only.
+  flagRetrieveInteractiveWindows lets the cover's shortcuts tap the app's own buttons.
+  typeViewClicked: a tap on the app's toolbar or tabs while the cover is up is re-checked at once.
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged|typeWindowContentChanged|typeViewClicked"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagReportViewIds|flagIncludeNotImportantViews|flagRetrieveInteractiveWindows"
+    android:canRetrieveWindowContent="true"
+    android:description="@string/a11y_description_v2"
+    android:notificationTimeout="100"
+    android:packageNames="app.morphe.android.youtube,app.revanced.android.youtube,com.amazon.avod.thirdpartyclient,com.amazon.mShop.android.shopping,com.application.zomato,com.cbs.app,com.dd.doordash,com.disney.disneyplus,com.dts.freefiremax,com.dts.freefireth,com.einnovation.temu,com.eterno.shortvideos,com.facebook.katana,com.flipkart.android,com.google.android.youtube,com.grofers.customerapp,com.hulu.plus,com.instagram.android,com.king.candycrushsaga,com.ludo.king,com.meesho.supply,com.mobile.legends,com.mxtech.videoplayer.ad,com.myntra.android,com.netflix.mediaclient,com.newleaf.app.android.victor,com.peacocktv.peacockandroid,com.pubg.imobile,com.roblox.client,com.snapchat.android,com.ss.android.ugc.aweme,com.ss.android.ugc.trill,com.tencent.ig,com.ubercab.eats,com.vlv.aravali.reels,com.wbd.stream,com.whatsapp,com.whatsapp.w4b,com.zeptoconsumerapp,com.zhiliaoapp.musically,in.amazon.mShop.android.shopping,in.mohalla.sharechat,in.mohalla.video,in.startv.hotstar,in.swiggy.android,io.chingari.app" />

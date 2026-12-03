@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">Paskutinės 7 dienos</string>
+    <plurals name="stats_total">
+        <item quantity="one">Sustabdyta %1$d kartą</item>
+        <item quantity="few">Sustabdyta %1$d kartus</item>
+        <item quantity="many">Sustabdyta %1$d karto</item>
+        <item quantity="other">Sustabdyta %1$d kartų</item>
+    </plurals>
+    <string name="stats_top">Dažniausiai sustabdyta</string>
+    <string name="stats_monk">Vienuolio režimas: %1$s</string>
+    <string name="stats_empty">Per paskutines 7 dienas niekas nesustabdyta.</string>
+    <string name="stats_private">Saugoma tik šiame telefone. Niekada niekur nesiunčiama.</string>
+    <string name="stats_hide">Slėpti</string>
+    <string name="stats_reset">Nustatyti iš naujo</string>
+    <string name="stats_hidden">Statistika paslėpta</string>
+    <string name="stats_show">Rodyti</string>
+    <string name="stats_reset_title">Nustatyti statistiką iš naujo?</string>
+    <string name="stats_reset_body">Tai ištrins tavo skaitiklius ir vienuolio režimo laiką. Tavo blokavimai liks tokie, kokie yra.</string>
+    <string name="stats_on_hidden">FeedBlock įjungtas</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_monk">Vienuolio režimas: tik skambučiai ir žinutės, visos kitos programėlės lieka uždarytos</string>
+    <string name="premium_feature_stats">Savaitės statistika, saugoma tik tavo telefone</string>
+</resources>

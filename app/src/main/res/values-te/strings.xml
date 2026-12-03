@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tagline">సెర్చ్ చేయండి, స్క్రోల్ కాదు.</string>
+    <string name="status_on">ఆన్</string>
+    <string name="status_off">ఆఫ్</string>
+    <plurals name="blocked_today">
+        <item quantity="one">ఫీడ్ ఈరోజు బ్లాక్ అయింది</item>
+        <item quantity="other">ఫీడ్‌లు ఈరోజు బ్లాక్ అయ్యాయి</item>
+    </plurals>
+    <string name="setup_title">మొదలుపెట్టడానికి ఒక్క అడుగు</string>
+    <string name="setup_body">తర్వాతి స్క్రీన్‌లో FeedBlockను కనుగొని, ఆన్ చేయండి.</string>
+    <string name="turn_on">ఆన్ చేయండి</string>
+    <string name="help_show">స్విచ్ బూడిద రంగులో ఉందా?</string>
+    <string name="help_hide">సహాయాన్ని దాచండి</string>
+    <string name="help_restricted">Play Store కాకుండా బయటి నుండి ఇన్‌స్టాల్ చేసిన యాప్‌లకు Android దీన్ని బ్లాక్ చేస్తుంది. అనుమతించడానికి:\n1. కింద ఉన్న యాప్ సమాచారాన్ని తెరవండి పై ట్యాప్ చేయండి\n2. ⋮ (పైన కుడివైపు) → పరిమితం చేయబడిన సెట్టింగ్‌లను అనుమతించండి పై ట్యాప్ చేయండి\n3. తిరిగి వచ్చి ఆన్ చేయండి పై ట్యాప్ చేయండి</string>
+    <string name="open_app_info">యాప్ సమాచారాన్ని తెరవండి</string>
+    <string name="disclosure_title">FeedBlock ఎలా పని చేస్తుంది</string>
+    <string name="agree_continue">అంగీకరించి కొనసాగండి</string>
+    <string name="not_now">ఇప్పుడు కాదు</string>
+
+    <string name="section_social">సోషల్ &amp; వీడియో</string>
+    <string name="section_short_video">షార్ట్ వీడియో &amp; డ్రామా యాప్‌లు</string>
+    <string name="section_streaming">స్ట్రీమింగ్</string>
+    <string name="section_tips">ఉపయోగపడే బిల్ట్-ఇన్ సెట్టింగ్‌లు</string>
+    <string name="section_tools">బ్లాకింగ్‌ను మెరుగుపరచండి</string>
+    <string name="row_blocked">బ్లాక్ చేయబడింది</string>
+    <string name="row_whole_app_blocked">మొత్తం యాప్ బ్లాక్ చేయబడింది</string>
+    <string name="row_nothing_blocked">ఏదీ బ్లాక్ చేయలేదు</string>
+    <string name="expand">విస్తరించండి</string>
+    <string name="collapse">కుదించండి</string>
+
+    <string name="tip_youtube_history">వాచ్ హిస్టరీని ఆఫ్ చేయండి (YouTubeలో మీరు → YouTubeలో మీ డేటా). ఆ తర్వాత YouTube హోమ్‌లో వీడియోలను సూచించడం ఆపేస్తుంది.</string>
+    <string name="tip_youtube_autoplay">వీడియో ప్లేయర్‌లో ఆటోప్లేను ఆఫ్ చేయండి, అప్పుడు తర్వాతి వీడియో దానంతట అదే మొదలవదు.</string>
+    <string name="tip_instagram_following">Instagram లోగో → ఫాలో అవుతున్నవి పై ట్యాప్ చేయండి. మీరు ఫాలో అయ్యే ఖాతాలు మాత్రమే కనిపిస్తాయి, సూచనలు ఉండవు.</string>
+    <string name="tip_netflix_autoplay">ప్రొఫైల్ → ప్లేబ్యాక్ సెట్టింగ్‌లు: ప్రివ్యూలు, తర్వాతి ఎపిసోడ్ ఆటోప్లేను ఆఫ్ చేయండి.</string>
+
+    <string name="capture_title">ఏదైనా బ్లాక్ కాలేదా?</string>
+    <string name="capture_body">నియమాన్ని జోడించడానికి వీలుగా 3 నిమిషాల పాటు స్క్రీన్ లేఅవుట్‌లను సేవ్ చేస్తుంది. పేర్ల వంటి చిన్న లేబుల్‌లు సేవ్ కావచ్చు. మీరు షేర్ చేయండి పై ట్యాప్ చేస్తే తప్ప ఏదీ మీ ఫోన్ బయటకు వెళ్లదు.</string>
+    <string name="capture_running">క్యాప్చర్ జరుగుతోంది · %1$d:%2$02d మిగిలి ఉంది. యాప్‌ను, బ్లాక్ చేయాల్సిన స్క్రీన్‌లను తెరవండి.</string>
+    <string name="capture_start">3 నిమిషాల క్యాప్చర్ ప్రారంభించండి</string>
+    <string name="capture_stop">ఆపండి</string>
+    <string name="capture_share">%1$d షేర్ చేయండి</string>
+    <string name="capture_delete">క్యాప్చర్‌లను తొలగించండి</string>
+    <string name="capture_share_title">క్యాప్చర్‌లను షేర్ చేయండి</string>
+    <string name="capture_subject">FeedBlock స్క్రీన్ క్యాప్చర్‌లు</string>
+
+    <string name="cover_title">%1$s దాచబడింది</string>
+    <string name="cover_body">మీకు కావలసినది సెర్చ్ చేయండి.</string>
+    <string name="cover_leave">%1$s నుండి బయటకు వెళ్లండి</string>
+    <string name="toast_blocked">%1$s బ్లాక్ చేయబడింది</string>
+    <string name="toast_shortcut_missing">%1$s కనుగొనబడలేదు. యాప్‌లోని బటన్‌నే ఉపయోగించండి.</string>
+
+    <string name="shortcut_search_in">%1$sలో సెర్చ్ చేయండి</string>
+    <string name="shortcut_search">సెర్చ్</string>
+    <string name="shortcut_subscriptions">సబ్‌స్క్రిప్షన్‌లు</string>
+    <string name="shortcut_messages">మెసేజ్‌లు</string>
+    <string name="shortcut_my_netflix">My Netflix</string>
+
+    <string name="f_whole_app">మొత్తం యాప్‌ను బ్లాక్ చేయండి</string>
+    <string name="f_whole_app_sub">%1$sను అసలు తెరవలేరు</string>
+    <string name="f_tiktok_whole_sub">TikTok మొత్తం ఫీడే, కాబట్టి ఇది పూర్తిగా బ్లాక్ అవుతుంది</string>
+    <string name="f_shorts">Shorts</string>
+    <string name="f_shorts_sub">అంతులేని నిలువు వీడియో ఫీడ్</string>
+    <string name="f_home_suggestions">హోమ్ సూచనలు</string>
+    <string name="f_yt_home_sub">హోమ్ ఫీడ్‌ను దాచుతుంది. సెర్చ్, సబ్‌స్క్రిప్షన్‌లు పని చేస్తాయి</string>
+    <string name="f_reels">Reels</string>
+    <string name="f_ig_reels_sub">స్నేహితులు DMలో పంపే Reels తెరుచుకుంటాయి</string>
+    <string name="f_home_feed">హోమ్ ఫీడ్</string>
+    <string name="f_ig_home_sub">సూచించిన పోస్ట్‌లను దాచుతుంది. మెసేజ్‌లు, సెర్చ్ పని చేస్తాయి</string>
+    <string name="f_explore">Explore</string>
+    <string name="f_ig_explore_sub">గ్రిడ్‌ను దాచుతుంది. సెర్చ్ పని చేస్తుంది</string>
+    <string name="f_reels_video">Reels &amp; వీడియో</string>
+    <string name="f_fb_reels_sub">షార్ట్ వీడియోలు, వీడియో ట్యాబ్</string>
+    <string name="f_news_feed">News Feed</string>
+    <string name="f_fb_home_sub">ఫీడ్‌ను దాచుతుంది. సెర్చ్ పని చేస్తుంది</string>
+    <string name="f_spotlight">Spotlight</string>
+    <string name="f_spotlight_sub">చాట్‌లు, కెమెరా పని చేస్తాయి</string>
+    <string name="f_clips">Clips</string>
+    <string name="f_clips_sub">నిలువు షార్ట్ వీడియో ట్యాబ్</string>
+    <string name="f_nf_home_sub">వరుసలను దాచుతుంది. సెర్చ్, My Netflix పని చేస్తాయి</string>
+    <string name="f_sub_short_dramas_videos">షార్ట్ వీడియోలు, డ్రామాలు</string>
+    <string name="f_sub_video_feed_live">వీడియో ఫీడ్, లైవ్</string>
+    <string name="f_sub_short_drama">షార్ట్ డ్రామా ఎపిసోడ్‌లు</string>
+    <string name="f_sub_live_calls">ఇప్పుడు ఎక్కువగా లైవ్ కాల్స్, చాట్</string>
+    <string name="f_sub_audio_rooms">ఇప్పుడు ఎక్కువగా లైవ్ ఆడియో రూమ్‌లు</string>
+</resources>

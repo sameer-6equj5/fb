@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">മോങ്ക് മോഡ്</string>
+    <string name="zen_sub">കോളുകളും സന്ദേശങ്ങളും മാത്രം. മറ്റെല്ലാ ആപ്പുകളും അടഞ്ഞിരിക്കും.</string>
+    <string name="zen_how_long">എത്ര സമയത്തേക്ക്?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d മിനിറ്റ്</item>
+        <item quantity="other">%1$d മിനിറ്റ്</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d മണിക്കൂർ</item>
+        <item quantity="other">%1$d മണിക്കൂർ</item>
+    </plurals>
+    <string name="zen_until_off">ഞാൻ ഓഫാക്കുന്നത് വരെ</string>
+    <string name="zen_start">മോങ്ക് മോഡ് ആരംഭിക്കുക</string>
+    <string name="zen_left">മോങ്ക് മോഡ് · %1$s ബാക്കി</string>
+    <string name="zen_on">മോങ്ക് മോഡ് ഓണാണ്</string>
+    <string name="zen_end">മോങ്ക് മോഡ് അവസാനിപ്പിക്കുക</string>
+    <string name="zen_also_allow">ഇവയും അനുവദിക്കുക</string>
+    <string name="zen_also_allow_hint">ഉദാഹരണത്തിന് Maps, ഒരു പേയ്‌മെന്റ് ആപ്പ് അല്ലെങ്കിൽ പഠന ആപ്പ്.</string>
+    <string name="zen_note">ക്രമീകരണം, ഹോം സ്ക്രീൻ, കീബോർഡ്, അടിയന്തര കോളുകൾ എന്നിവ എപ്പോഴും പ്രവർത്തിക്കും.</string>
+    <string name="zen_toast">മോങ്ക് മോഡ്: ഇപ്പോൾ കോളുകളും സന്ദേശങ്ങളും മാത്രം</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">Apl bank atau UPI tidak mahu dibuka?</string>
+    <string name="guard_done">Selesai</string>
+    <string name="keepalive_title">Pastikan FeedBlock terus berjalan</string>
+    <string name="keepalive_battery">Benarkan berjalan di latar belakang</string>
+    <string name="keepalive_autostart">Benarkan mula automatik</string>
+</resources>

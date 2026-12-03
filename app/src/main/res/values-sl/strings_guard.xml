@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">Blokiranje aplikacij</string>
+    <string name="guard_body">Zapira celotne aplikacije brez Dostopnosti, zato bančne aplikacije in aplikacije UPI delujejo naprej. Ne more skriti Reels ali Shorts.</string>
+    <string name="guard_step_usage">Dovoli dostop do podatkov o uporabi</string>
+    <string name="guard_step_overlay">Dovoli prekrivanje drugih aplikacij</string>
+    <string name="guard_on">Vklopljeno. Blokirane aplikacije ostanejo zaprte, tudi ko je Dostopnost izklopljena.</string>
+    <string name="guard_standby">Pripravljeno. Prevzame vedno, ko je Dostopnost izklopljena.</string>
+    <string name="guard_disclosure_title">Dostop do podatkov o uporabi</string>
+    <string name="guard_disclosure_body">FeedBlock Lite preverja, katera aplikacija je trenutno odprta, da zapre tiste, ki jih blokiraš. Ne hrani tvoje zgodovine aplikacij in nič ne zapusti tvojega telefona.\n\nNa naslednjem zaslonu poišči FeedBlock Lite in mu dovoli dostop.</string>
+    <string name="guard_continue">Nadaljuj</string>
+    <string name="guard_blocked_title">Aplikacija %1$s je blokirana</string>
+    <string name="guard_blocked_body">Tvoja izbira je, da ta aplikacija ostane zaprta.</string>
+    <string name="guard_go_home">Pojdi na začetni zaslon</string>
+    <string name="guard_channel">Blokiranje aplikacij</string>
+    <string name="guard_notification">Blokirane aplikacije ostajajo zaprte</string>
+    <string name="guard_bank_hint">Se bančne aplikacije ali aplikacije UPI ne odprejo, ko je Dostopnost vklopljena? Uporabi raje Blokiranje aplikacij spodaj: celotne aplikacije zapira brez nje.</string>
+    <string name="guard_need_engine">Najprej vklopi Dostopnost ali Blokiranje aplikacij.</string>
+</resources>

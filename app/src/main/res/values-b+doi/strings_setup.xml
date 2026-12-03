@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">बैंक जां UPI ऐप्प नेईं खुलदा?</string>
+    <string name="guard_done">होई गेआ</string>
+    <string name="keepalive_title">FeedBlock चलदा रक्खो</string>
+    <string name="keepalive_battery">बैकग्राउंड च चलने दी इजाजत देओ</string>
+    <string name="keepalive_autostart">Auto-start दी इजाजत देओ</string>
+</resources>

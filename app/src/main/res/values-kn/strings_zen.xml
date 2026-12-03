@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">ಮಾಂಕ್ ಮೋಡ್</string>
+    <string name="zen_sub">ಕರೆಗಳು ಮತ್ತು ಮೆಸೇಜ್‌ಗಳು ಮಾತ್ರ. ಉಳಿದ ಎಲ್ಲಾ ಆ್ಯಪ್‌ಗಳು ಮುಚ್ಚಿರುತ್ತವೆ.</string>
+    <string name="zen_how_long">ಎಷ್ಟು ಸಮಯ?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d ನಿಮಿಷ</item>
+        <item quantity="other">%1$d ನಿಮಿಷಗಳು</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d ಗಂಟೆ</item>
+        <item quantity="other">%1$d ಗಂಟೆಗಳು</item>
+    </plurals>
+    <string name="zen_until_off">ನಾನು ಆಫ್ ಮಾಡುವವರೆಗೆ</string>
+    <string name="zen_start">ಮಾಂಕ್ ಮೋಡ್ ಆರಂಭಿಸಿ</string>
+    <string name="zen_left">ಮಾಂಕ್ ಮೋಡ್ · %1$s ಬಾಕಿ</string>
+    <string name="zen_on">ಮಾಂಕ್ ಮೋಡ್ ಆನ್ ಆಗಿದೆ</string>
+    <string name="zen_end">ಮಾಂಕ್ ಮೋಡ್ ಕೊನೆಗೊಳಿಸಿ</string>
+    <string name="zen_also_allow">ಇವುಗಳನ್ನೂ ಅನುಮತಿಸಿ</string>
+    <string name="zen_also_allow_hint">ಉದಾಹರಣೆಗೆ Maps, ಪೇಮೆಂಟ್ ಆ್ಯಪ್ ಅಥವಾ ಓದುವ ಆ್ಯಪ್.</string>
+    <string name="zen_note">ಸೆಟ್ಟಿಂಗ್‌ಗಳು, ಹೋಮ್ ಸ್ಕ್ರೀನ್, ಕೀಬೋರ್ಡ್ ಮತ್ತು ತುರ್ತು ಕರೆಗಳು ಯಾವಾಗಲೂ ಕೆಲಸ ಮಾಡುತ್ತವೆ.</string>
+    <string name="zen_toast">ಮಾಂಕ್ ಮೋಡ್: ಈಗ ಕರೆಗಳು ಮತ್ತು ಮೆಸೇಜ್‌ಗಳು ಮಾತ್ರ</string>
+</resources>

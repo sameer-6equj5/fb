@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">בחירת הכול</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">חסימת אפליקציה אחת</item>
+        <item quantity="two">חסימת שתי אפליקציות</item>
+        <item quantity="other">חסימת %1$d אפליקציות</item>
+    </plurals>
+    <string name="custom_block_all">חסימת כל האפליקציות</string>
+    <string name="custom_block_all_sub">הכול נסגר חוץ משיחות והודעות</string>
+    <string name="custom_block_all_title">לחסום את כל האפליקציות?</string>
+    <string name="custom_block_all_body">כל אפליקציה נסגרת ברגע שהיא נפתחת. השיחות, ההודעות, ההגדרות והמקלדת ממשיכים לעבוד. אפשר לבטל את זה כאן בכל רגע.</string>
+    <string name="custom_block_all_confirm">חסימת הכול</string>
+    <string name="custom_unblock_all">ביטול כל החסימות</string>
+    <string name="custom_unblock_all_title">לבטל את החסימה של כל האפליקציות?</string>
+    <string name="custom_unblock_all_body">כל האפליקציות ברשימה הזו ייפתחו שוב, וגם האפליקציות שהאפשרות חסימת כל האפליקציות כיבתה.</string>
+</resources>

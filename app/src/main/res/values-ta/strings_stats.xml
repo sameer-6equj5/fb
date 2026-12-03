@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">கடந்த 7 நாட்கள்</string>
+    <plurals name="stats_total">
+        <item quantity="one">%1$d முறை நிறுத்தப்பட்டது</item>
+        <item quantity="other">%1$d முறை நிறுத்தப்பட்டது</item>
+    </plurals>
+    <string name="stats_top">அதிகம் நிறுத்தப்பட்டவை</string>
+    <string name="stats_monk">மாங்க் மோடு: %1$s</string>
+    <string name="stats_empty">கடந்த 7 நாட்களில் எதுவும் நிறுத்தப்படவில்லை.</string>
+    <string name="stats_private">இந்த ஃபோனில் மட்டுமே இருக்கும். ஒருபோதும் எங்கும் அனுப்பப்படாது.</string>
+    <string name="stats_hide">மறை</string>
+    <string name="stats_reset">மீட்டமை</string>
+    <string name="stats_hidden">புள்ளிவிவரங்கள் மறைக்கப்பட்டுள்ளன</string>
+    <string name="stats_show">காட்டு</string>
+    <string name="stats_reset_title">புள்ளிவிவரங்களை மீட்டமைக்கவா?</string>
+    <string name="stats_reset_body">இது உங்கள் எண்ணிக்கைகளையும் மாங்க் மோடு நேரத்தையும் அழிக்கும். உங்கள் தடுப்புகள் அப்படியே இருக்கும்.</string>
+    <string name="stats_on_hidden">FeedBlock ஆனில் உள்ளது</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">வாராந்திர புள்ளிவிவரங்கள், உங்கள் ஃபோனில் மட்டும்</string>
+    <string name="premium_feature_monk">மாங்க் மோடு: அழைப்புகளும் மெசேஜ்களும் மட்டும், மற்ற எல்லா ஆப்ஸும் மூடியே இருக்கும்</string>
+</resources>

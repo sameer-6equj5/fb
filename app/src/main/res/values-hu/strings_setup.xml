@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">Nem nyílik meg a banki vagy UPI-alkalmazás?</string>
+    <string name="guard_done">Kész</string>
+    <string name="keepalive_title">A FeedBlock futásban tartása</string>
+    <string name="keepalive_battery">Háttérben futás engedélyezése</string>
+    <string name="keepalive_autostart">Automatikus indítás engedélyezése</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Status &amp; Updates</string>
+    <string name="f_status_sub">কণ্টেক্টৰ Status আৰু Channels লুকুৱায়। চেট আৰু কল এতিয়াও চলে</string>
+    <string name="shortcut_chats">Chats</string>
+    <string name="section_custom">আপোনাৰ এপ</string>
+    <string name="custom_intro">আন যিকোনো এপ সম্পূৰ্ণকৈ ব্লক কৰক। খোলাৰ লগে লগে ই বন্ধ হৈ যায়।</string>
+    <string name="custom_add">এটা এপ যোগ কৰক</string>
+    <string name="custom_search">এপ সন্ধান কৰক</string>
+    <string name="custom_blocked_sub">সম্পূৰ্ণকৈ ব্লক কৰা হৈছে</string>
+    <string name="custom_remove">আঁতৰাওক</string>
+    <string name="custom_none_left">যোগ কৰিবলৈ আৰু কোনো এপ নাই।</string>
+    <string name="custom_note">ছেটিং, ফোন এপ আৰু হোম স্ক্ৰীন ব্লক কৰিব নোৱাৰি, সেয়েহে আপুনি সদায় ফোনটো ব্যৱহাৰ কৰিব পাৰিব।</string>
+</resources>

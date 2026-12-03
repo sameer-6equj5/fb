@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_description_v2">நீங்கள் தேர்ந்தெடுக்கும் ஆப்ஸின் திரை அமைப்பை FeedBlock படிக்கிறது. இதன் மூலம் பரிந்துரை ஃபீடுகளை மறைத்து, Shorts, Reels-ஐ மூடுகிறது. அதனால் ஸ்க்ரோல் செய்வதற்குப் பதிலாக உங்களுக்குத் தேவையானதைத் தேடுவீர்கள். அது படிப்பது ஒருபோதும் சேமிக்கப்படுவதோ எங்கும் அனுப்பப்படுவதோ இல்லை.</string>
+    <string name="disclosure_body_v2">இங்கே உள்ள ஆப்ஸின் திரை அமைப்பைப் (எந்த டேப் திறந்துள்ளது என்பது போன்றவை) படிக்க, FeedBlock Android-இன் அணுகல்தன்மைச் சேவையைப் பயன்படுத்துகிறது. இதன் மூலம் ஃபீடுகளை மறைத்து, Shorts, Reels-ஐ மூட முடிகிறது.\n\nஉங்கள் திரையில் அது படிப்பது ஒருபோதும் சேமிக்கப்படுவதோ எங்கும் அனுப்பப்படுவதோ இல்லை. இலவசப் பதிப்பில் விளம்பரங்கள் காட்டப்படும். அவை இணையத்தையும் உங்கள் சாதனத்தின் விளம்பர ID-யையும் பயன்படுத்துகின்றன. Premium-இல் விளம்பரங்கள் இல்லை. நீங்களாகத் தொடங்கும்போது மட்டுமே ஸ்கிரீன் கேப்சர்கள் சேமிக்கப்படும், நீங்கள் பகிர்ந்தால் மட்டுமே அவை உங்கள் ஃபோனை விட்டு வெளியே செல்லும்.</string>
+    <string name="footer_v2">உங்கள் திரையில் FeedBlock பார்ப்பது ஒருபோதும் உங்கள் ஃபோனை விட்டு வெளியே செல்லாது.</string>
+    <string name="ad_privacy">விளம்பரத் தனியுரிமைத் தேர்வுகள்</string>
+
+    <string name="section_premium">Premium</string>
+    <string name="section_games">கேம்கள்</string>
+    <string name="section_shopping">ஷாப்பிங் &amp; உணவு</string>
+    <string name="f_shop_home_sub">பரிந்துரைக்கப்பட்ட பொருட்களை மறைக்கும். தேடல், கார்ட், ஆர்டர்கள் வழக்கம்போல் செயல்படும்</string>
+    <string name="f_food_home_sub">பரிந்துரைக்கப்பட்ட உணவுகளையும் ஆஃபர்களையும் மறைக்கும். தேடலும் ஆர்டர்களும் வழக்கம்போல் செயல்படும்</string>
+    <string name="premium_title">FeedBlock Premium</string>
+    <string name="premium_pitch">மனம் தளரும் நாட்களிலும் கவனம் சிதறாமல் இருங்கள்.</string>
+    <string name="premium_feature_strict">ஸ்ட்ரிக்ட் மோடு: மனம் தளரும் நேரத்திலும் தடுப்புகளை ஆஃப் செய்ய முடியாது</string>
+    <string name="premium_feature_exam">தேர்வு மோடு: படிப்பு நேரத்தில் கேம்களும் ஸ்ட்ரீமிங்கும் லாக், கூடவே தேர்வு கவுண்ட்டவுன்</string>
+    <string name="premium_feature_no_ads">விளம்பரங்கள் இல்லை</string>
+    <string name="premium_go">Premium பெறு</string>
+    <string name="premium_active">Premium செயலில் உள்ளது</string>
+    <string name="premium_unavailable">Google Play-இலிருந்து FeedBlock நிறுவப்பட்டால் மட்டுமே வாங்க முடியும்.</string>
+    <string name="premium_yearly">வருடாந்திரம்</string>
+    <string name="premium_monthly">மாதாந்திரம்</string>
+    <string name="premium_lifetime">வாழ்நாள்</string>
+    <string name="premium_tester">டெஸ்டர் பில்டு: Premium-ஐ அன்லாக் செய்</string>
+    <string name="premium_needed">Premium-இல் உள்ளது</string>
+    <string name="cancel">ரத்துசெய்</string>
+    <string name="ok">சரி</string>
+
+    <string name="strict_title">ஸ்ட்ரிக்ட் மோடு</string>
+    <string name="strict_sub">தடுப்புகளைச் சேர்க்கலாம், ஆனால் நீக்க முடியாது</string>
+    <string name="strict_confirm_title">ஸ்ட்ரிக்ட் மோடை ஆன் செய்யவா?</string>
+    <string name="strict_confirm_body">ஸ்ட்ரிக்ட் மோடு ஆனில் இருக்கும்போது தடுப்புகளை ஆஃப் செய்யவோ தேர்வு மோடை மாற்றவோ முடியாது. அதை ஆஃப் செய்ய 2 நிமிடம் காத்திருக்க வேண்டும்.\n\nஇது FeedBlock-க்குள் மட்டுமே செயல்படும்: Android-இன் சொந்த அணுகல்தன்மை அமைப்புகள் உங்கள் கட்டுப்பாட்டிலேயே இருக்கும்.</string>
+    <string name="strict_turn_on">ஆன் செய்</string>
+    <string name="strict_request_off">ஸ்ட்ரிக்ட் மோடை ஆஃப் செய்</string>
+    <string name="strict_waiting">சற்று மூச்சு விடுங்கள். இன்னும் %1$d:%2$02d நேரத்தில் இதை ஆஃப் செய்யலாம்.</string>
+    <string name="strict_ready">ஸ்ட்ரிக்ட் மோடை ஆஃப் செய்ய, இதை டைப் செய்யுங்கள்: %1$s</string>
+    <string name="strict_phrase">என் கவனம் சிதறும்</string>
+    <string name="strict_confirm_off">ஆஃப் செய்</string>
+    <string name="strict_keep">ஆனிலேயே வை</string>
+    <string name="strict_locked">ஸ்ட்ரிக்ட் மோடால் லாக் செய்யப்பட்டது</string>
+
+    <string name="exam_title">தேர்வு மோடு</string>
+    <string name="exam_sub">கவனச்சிதறல்கள் லாக் செய்யப்பட்ட படிப்பு நேரம்</string>
+    <string name="exam_name_hint">தேர்வின் பெயர், எ.கா. SSC CGL</string>
+    <string name="exam_date">தேர்வு தேதி</string>
+    <string name="exam_date_pick">தேதியைத் தேர்ந்தெடு</string>
+    <string name="exam_hours">படிப்பு நேரம்</string>
+    <string name="exam_days">நாட்கள்</string>
+    <string name="exam_block_also">படிப்பு நேரத்தில் இவற்றையும் தடு</string>
+    <string name="exam_group_social">சமூக ஊடக ஆப்ஸ்</string>
+    <string name="exam_group_short_video">குறு வீடியோ &amp; டிராமா ஆப்ஸ்</string>
+    <string name="exam_group_streaming">ஸ்ட்ரீமிங் ஆப்ஸ்</string>
+    <string name="exam_group_games">கேம்கள்</string>
+    <string name="exam_note">படிப்பு நேரத்தில் எல்லா ஃபீடுகளும் தடுக்கப்பட்டிருக்கும். பாடங்களுக்காக YouTube திறந்தே இருக்கும்.</string>
+    <string name="exam_study_now">%1$s வரை படிப்பு நேரம்</string>
+    <string name="exam_day">இன்று தேர்வு நாள். உங்களால் முடியும்!</string>
+    <plurals name="exam_countdown">
+        <item quantity="one">%2$s: இன்னும் %1$d நாள்</item>
+        <item quantity="other">%2$s: இன்னும் %1$d நாட்கள்</item>
+    </plurals>
+    <string name="exam_your_exam">உங்கள் தேர்வு</string>
+</resources>

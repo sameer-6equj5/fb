@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">Blocarea aplicațiilor</string>
+    <string name="guard_body">Închide aplicații întregi fără Accesibilitate, ca aplicațiile bancare și UPI să funcționeze în continuare. Nu poate ascunde Reels sau Shorts.</string>
+    <string name="guard_step_usage">Permite accesul la datele de utilizare</string>
+    <string name="guard_step_overlay">Permite afișarea peste alte aplicații</string>
+    <string name="guard_on">Activată. Aplicațiile blocate rămân închise, chiar și cu Accesibilitatea dezactivată.</string>
+    <string name="guard_standby">Pregătită. Preia blocarea oricând Accesibilitatea e dezactivată.</string>
+    <string name="guard_disclosure_title">Acces la datele de utilizare</string>
+    <string name="guard_disclosure_body">FeedBlock Lite verifică ce aplicație e deschisă acum, ca să le închidă pe cele pe care le-ai blocat. Nu păstrează istoricul aplicațiilor și nimic nu pleacă de pe telefonul tău.\n\nPe ecranul următor, găsește FeedBlock Lite și permite-i accesul.</string>
+    <string name="guard_continue">Continuă</string>
+    <string name="guard_blocked_title">Blocat: %1$s</string>
+    <string name="guard_blocked_body">Ai ales să ții această aplicație închisă.</string>
+    <string name="guard_go_home">Mergi la ecranul de pornire</string>
+    <string name="guard_channel">Blocarea aplicațiilor</string>
+    <string name="guard_notification">Aplicațiile blocate rămân închise</string>
+    <string name="guard_bank_hint">Aplicațiile bancare sau UPI nu se deschid cât timp Accesibilitatea e activă? Folosește mai jos Blocarea aplicațiilor: închide aplicații întregi fără Accesibilitate.</string>
+    <string name="guard_need_engine">Activează mai întâi Accesibilitatea sau Blocarea aplicațiilor.</string>
+</resources>

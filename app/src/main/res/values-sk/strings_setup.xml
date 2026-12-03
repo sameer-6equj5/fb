@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">Banková alebo UPI aplikácia sa neotvorí?</string>
+    <string name="guard_done">Hotovo</string>
+    <string name="keepalive_title">Nechaj FeedBlock bežať</string>
+    <string name="keepalive_battery">Povoliť beh na pozadí</string>
+    <string name="keepalive_autostart">Povoliť automatické spustenie</string>
+</resources>

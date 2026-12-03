@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">सभी चुनें</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">%1$d ऐप ब्लॉक करें</item>
+        <item quantity="other">%1$d ऐप ब्लॉक करें</item>
+    </plurals>
+    <string name="custom_block_all">सभी ऐप ब्लॉक करें</string>
+    <string name="custom_block_all_sub">कॉल और मैसेज को छोड़कर सब कुछ बंद हो जाता है</string>
+    <string name="custom_block_all_title">सभी ऐप ब्लॉक करें?</string>
+    <string name="custom_block_all_body">हर ऐप खुलते ही बंद हो जाता है। कॉल, मैसेज, सेटिंग और कीबोर्ड काम करते रहेंगे। आप यहां से कभी भी इसे पहले जैसा कर सकते हैं।</string>
+    <string name="custom_block_all_confirm">सभी ब्लॉक करें</string>
+    <string name="custom_unblock_all">सभी अनब्लॉक करें</string>
+    <string name="custom_unblock_all_title">सभी ऐप अनब्लॉक करें?</string>
+    <string name="custom_unblock_all_body">इस सूची का हर ऐप फिर से खुलेगा, और वे ऐप भी जिन्हें “सभी ऐप ब्लॉक करें” ने बंद किया था।</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">අවධානය බිඳින යෙදුම් වසා තබන්න.</string>
+    <string name="lite_setup_title">පටන් ගන්න පියවර දෙකයි</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="one">යෙදුමක් අද නැවැත්තුවා</item>
+        <item quantity="other">යෙදුම් අද නැවැත්තුවා</item>
+    </plurals>
+    <string name="lite_keepalive_title">FeedBlock Lite දිගටම ක්‍රියාත්මකව තබන්න</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite සක්‍රියයි</string>
+    <string name="lite_strict_confirm_body">දැඩි ප්‍රකාරය සක්‍රියව තිබෙන අතරතුර, ඔබට අවහිර කිරීම් අක්‍රිය කිරීමට හෝ විභාග ප්‍රකාරය වෙනස් කිරීමට නොහැක; එය අක්‍රිය කිරීමට මිනිත්තු 2ක් රැඳී සිටිය යුතුය.\n\nඑය ක්‍රියා කරන්නේ FeedBlock Lite තුළ පමණි: Android හි සැකසීම් ඔබේ පාලනයේම පවතී.</string>
+</resources>

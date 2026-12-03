@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Mode monjo</string>
+    <string name="zen_sub">Només trucades i missatges. Totes les altres aplicacions es mantenen tancades.</string>
+    <string name="zen_how_long">Durant quant de temps?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d minut</item>
+        <item quantity="many">%1$d de minuts</item>
+        <item quantity="other">%1$d minuts</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d hora</item>
+        <item quantity="many">%1$d d\'hores</item>
+        <item quantity="other">%1$d hores</item>
+    </plurals>
+    <string name="zen_until_off">Fins que el desactivi</string>
+    <string name="zen_start">Inicia el mode monjo</string>
+    <string name="zen_left">Mode monjo · queden %1$s</string>
+    <string name="zen_on">El mode monjo està activat</string>
+    <string name="zen_end">Acaba el mode monjo</string>
+    <string name="zen_also_allow">Permet també</string>
+    <string name="zen_also_allow_hint">Per exemple Maps, una aplicació de pagaments o una aplicació per estudiar.</string>
+    <string name="zen_note">Configuració, la pantalla d\'inici, el teclat i les trucades d\'emergència funcionen sempre.</string>
+    <string name="zen_toast">Mode monjo: ara mateix només trucades i missatges</string>
+</resources>

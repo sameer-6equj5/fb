@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Status a novinky</string>
+    <string name="f_status_sub">Skryje statusy kontaktů a kanály. Chaty a hovory dál fungují</string>
+    <string name="shortcut_chats">Chaty</string>
+    <string name="section_custom">Vaše aplikace</string>
+    <string name="custom_intro">Zablokujte úplně jakoukoli jinou aplikaci. Zavře se hned, jak se otevře.</string>
+    <string name="custom_add">Přidat aplikaci</string>
+    <string name="custom_search">Hledat aplikace</string>
+    <string name="custom_blocked_sub">Blokováno úplně</string>
+    <string name="custom_remove">Odebrat</string>
+    <string name="custom_none_left">Žádné další aplikace k přidání.</string>
+    <string name="custom_note">Nastavení, aplikaci Telefon a domovskou obrazovku nelze zablokovat, takže telefon můžete vždy používat.</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">കഴിഞ്ഞ 7 ദിവസം</string>
+    <plurals name="stats_total">
+        <item quantity="one">%1$d തവണ നിർത്തി</item>
+        <item quantity="other">%1$d തവണ നിർത്തി</item>
+    </plurals>
+    <string name="stats_top">ഏറ്റവും കൂടുതൽ നിർത്തിയത്</string>
+    <string name="stats_monk">മോങ്ക് മോഡ്: %1$s</string>
+    <string name="stats_empty">കഴിഞ്ഞ 7 ദിവസത്തിനിടെ ഒന്നും നിർത്തിയിട്ടില്ല.</string>
+    <string name="stats_private">ഈ ഫോണിൽ മാത്രം സൂക്ഷിക്കുന്നു. ഒരിക്കലും എവിടേക്കും അയയ്ക്കില്ല.</string>
+    <string name="stats_hide">മറയ്ക്കുക</string>
+    <string name="stats_reset">റീസെറ്റ് ചെയ്യുക</string>
+    <string name="stats_hidden">സ്ഥിതിവിവരങ്ങൾ മറച്ചിരിക്കുന്നു</string>
+    <string name="stats_show">കാണിക്കുക</string>
+    <string name="stats_reset_title">സ്ഥിതിവിവരങ്ങൾ റീസെറ്റ് ചെയ്യണോ?</string>
+    <string name="stats_reset_body">ഇത് നിങ്ങളുടെ എണ്ണങ്ങളും മോങ്ക് മോഡ് സമയവും മായ്ക്കും. നിങ്ങളുടെ ബ്ലോക്കുകൾ അതുപോലെ തുടരും.</string>
+    <string name="stats_on_hidden">FeedBlock ഓണാണ്</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">ആഴ്ചതോറുമുള്ള സ്ഥിതിവിവരങ്ങൾ, നിങ്ങളുടെ ഫോണിൽ മാത്രം</string>
+    <string name="premium_feature_monk">മോങ്ക് മോഡ്: കോളുകളും സന്ദേശങ്ങളും മാത്രം, മറ്റെല്ലാ ആപ്പുകളും അടഞ്ഞിരിക്കും</string>
+</resources>

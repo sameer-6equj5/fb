@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Jotto select khwlaidi</string>
+    <plurals name="custom_block_n">
+    <item quantity="one">%1$d app block khwlaidi</item>
+    <item quantity="other">%1$d app block khwlaidi</item>
+    </plurals>
+    <string name="custom_block_all">App jotto block khwlaidi</string>
+    <string name="custom_block_all_sub">Call tei message kario, kubun jotto close ongo</string>
+    <string name="custom_block_all_title">App jotto block khwlainai?</string>
+    <string name="custom_block_all_body">App jotto open ongphuru-no close ongo. Call, message, Settings tei keyboard samung tangwi tongo. Nwng oro buphuru-bo abono undo khwlaina mano.</string>
+    <string name="custom_block_all_confirm">Jotto block khwlaidi</string>
+    <string name="custom_unblock_all">Jotto unblock khwlaidi</string>
+    <string name="custom_unblock_all_title">App jotto unblock khwlainai?</string>
+    <string name="custom_unblock_all_body">O list-ni app jotto tei open ongnai, tei “App jotto block khwlaidi” off khwlaimani app-rok-bo open ongnai.</string>
+</resources>

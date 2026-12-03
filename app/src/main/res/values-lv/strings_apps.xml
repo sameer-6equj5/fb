@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Atlasīt visas</string>
+    <plurals name="custom_block_n">
+        <item quantity="zero">Bloķēt %1$d lietotņu</item>
+        <item quantity="one">Bloķēt %1$d lietotni</item>
+        <item quantity="other">Bloķēt %1$d lietotnes</item>
+    </plurals>
+    <string name="custom_block_all">Bloķēt visas lietotnes</string>
+    <string name="custom_block_all_sub">Aizveras viss, izņemot zvanus un īsziņas</string>
+    <string name="custom_block_all_title">Vai bloķēt visas lietotnes?</string>
+    <string name="custom_block_all_body">Katra lietotne aizvērsies, tiklīdz tiks atvērta. Zvani, ziņas, iestatījumi un tastatūra turpina darboties. To šeit vari atsaukt jebkurā laikā.</string>
+    <string name="custom_block_all_confirm">Bloķēt visas</string>
+    <string name="custom_unblock_all">Atbloķēt visas</string>
+    <string name="custom_unblock_all_title">Vai atbloķēt visas lietotnes?</string>
+    <string name="custom_unblock_all_body">Visas šī saraksta lietotnes atkal varēs atvērt, tāpat arī lietotnes, ko izslēdza „Bloķēt visas lietotnes”.</string>
+</resources>

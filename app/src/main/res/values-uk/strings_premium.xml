@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_description_v2">FeedBlock зчитує структуру екранів у вибраних вами додатках, щоб приховувати стрічки рекомендацій і закривати Shorts і Reels. Так ви шукаєте потрібне, а не гортаєте. Зчитане ніколи не зберігається й нікуди не надсилається.</string>
+    <string name="disclosure_body_v2">FeedBlock використовує службу спеціальних можливостей Android, щоб зчитувати структуру екранів у додатках зі списку, наприклад яку вкладку відкрито. Так він може приховувати стрічки й закривати Shorts і Reels.\n\nТе, що він зчитує з екрана, ніколи не зберігається й нікуди не надсилається. Безкоштовна версія показує рекламу, яка використовує інтернет і рекламний ідентифікатор пристрою. У Premium реклами немає. Записи екрана зберігаються, лише коли ви самі запускаєте запис, і залишають телефон, лише якщо ви ними поділитеся.</string>
+    <string name="footer_v2">Те, що FeedBlock бачить на екрані, ніколи не залишає ваш телефон.</string>
+    <string name="ad_privacy">Конфіденційність реклами</string>
+
+    <string name="section_premium">Premium</string>
+    <string name="section_games">Ігри</string>
+    <string name="section_shopping">Покупки та їжа</string>
+    <string name="f_shop_home_sub">Приховує рекомендовані товари. Пошук, кошик і замовлення працюють</string>
+    <string name="f_food_home_sub">Приховує запропоновані страви й акції. Пошук і замовлення працюють</string>
+    <string name="premium_title">FeedBlock Premium</string>
+    <string name="premium_pitch">Тримайте фокус навіть у важкі дні.</string>
+    <string name="premium_feature_strict">Суворий режим: блокування не вимкнути в хвилину слабкості</string>
+    <string name="premium_feature_exam">Режим іспиту: години навчання із заблокованими іграми й стримінгом і зворотний відлік до іспиту</string>
+    <string name="premium_feature_no_ads">Без реклами</string>
+    <string name="premium_go">Перейти на Premium</string>
+    <string name="premium_active">Premium активний</string>
+    <string name="premium_unavailable">Покупки працюють, якщо FeedBlock установлено з Google Play.</string>
+    <string name="premium_yearly">На рік</string>
+    <string name="premium_monthly">На місяць</string>
+    <string name="premium_lifetime">Назавжди</string>
+    <string name="premium_tester">Тестова збірка: відкрити Premium</string>
+    <string name="premium_needed">Доступно в Premium</string>
+    <string name="cancel">Скасувати</string>
+    <string name="ok">OK</string>
+
+    <string name="strict_title">Суворий режим</string>
+    <string name="strict_sub">Блокування можна додавати, але не видаляти</string>
+    <string name="strict_confirm_title">Увімкнути суворий режим?</string>
+    <string name="strict_confirm_body">Поки суворий режим увімкнено, не можна вимикати блокування чи змінювати режим іспиту, а щоб вимкнути його, треба зачекати 2 хвилини.\n\nВін діє лише всередині FeedBlock: налаштування спеціальних можливостей Android залишаються під вашим контролем.</string>
+    <string name="strict_turn_on">Увімкнути</string>
+    <string name="strict_request_off">Вимкнути суворий режим</string>
+    <string name="strict_waiting">Зробіть вдих. Вимкнути можна через %1$d:%2$02d.</string>
+    <string name="strict_ready">Щоб вимкнути суворий режим, введіть: %1$s</string>
+    <string name="strict_phrase">Я втрачу фокус</string>
+    <string name="strict_confirm_off">Вимкнути</string>
+    <string name="strict_keep">Залишити ввімкненим</string>
+    <string name="strict_locked">Заблоковано суворим режимом</string>
+
+    <string name="exam_title">Режим іспиту</string>
+    <string name="exam_sub">Години навчання без відволікань</string>
+    <string name="exam_name_hint">Назва іспиту, напр. SSC CGL</string>
+    <string name="exam_date">Дата іспиту</string>
+    <string name="exam_date_pick">Вибрати дату</string>
+    <string name="exam_hours">Години навчання</string>
+    <string name="exam_days">Дні</string>
+    <string name="exam_block_also">У години навчання також блокувати</string>
+    <string name="exam_group_social">Соцмережі</string>
+    <string name="exam_group_short_video">Додатки коротких відео й мінісеріалів</string>
+    <string name="exam_group_streaming">Стримінгові додатки</string>
+    <string name="exam_group_games">Ігри</string>
+    <string name="exam_note">У години навчання всі стрічки залишаються заблокованими. YouTube лишається відкритим для лекцій.</string>
+    <string name="exam_study_now">Навчання до %1$s</string>
+    <string name="exam_day">День іспиту. У вас усе вийде!</string>
+    <plurals name="exam_countdown">
+        <item quantity="one">%2$s через %1$d день</item>
+        <item quantity="few">%2$s через %1$d дні</item>
+        <item quantity="many">%2$s через %1$d днів</item>
+        <item quantity="other">%2$s через %1$d дня</item>
+    </plurals>
+    <string name="exam_your_exam">Іспит</string>
+</resources>

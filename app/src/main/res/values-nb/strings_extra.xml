@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Status og oppdateringer</string>
+    <string name="f_status_sub">Skjuler kontaktenes statuser og kanaler. Chatter og anrop fungerer fortsatt</string>
+    <string name="shortcut_chats">Chatter</string>
+    <string name="section_custom">Appene dine</string>
+    <string name="custom_intro">Blokker en hvilken som helst annen app helt. Den lukkes i det øyeblikket den åpnes.</string>
+    <string name="custom_add">Legg til en app</string>
+    <string name="custom_search">Søk i apper</string>
+    <string name="custom_blocked_sub">Helt blokkert</string>
+    <string name="custom_remove">Fjern</string>
+    <string name="custom_none_left">Ingen flere apper å legge til.</string>
+    <string name="custom_note">Innstillinger, telefonappen og startskjermen kan ikke blokkeres, så du blir aldri låst ute.</string>
+</resources>

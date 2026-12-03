@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">មុខងារ Monk</string>
+    <string name="zen_sub">តែការហៅ និងសារប៉ុណ្ណោះ។ កម្មវិធីផ្សេងទៀតទាំងអស់នៅតែបិទ។</string>
+    <string name="zen_how_long">រយៈពេលប៉ុន្មាន?</string>
+    <plurals name="zen_minutes">
+        <item quantity="other">%1$d នាទី</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="other">%1$d ម៉ោង</item>
+    </plurals>
+    <string name="zen_until_off">រហូតដល់ខ្ញុំបិទវា</string>
+    <string name="zen_start">ចាប់ផ្ដើមមុខងារ Monk</string>
+    <string name="zen_left">មុខងារ Monk · នៅសល់ %1$s</string>
+    <string name="zen_on">មុខងារ Monk កំពុងបើក</string>
+    <string name="zen_end">បញ្ចប់មុខងារ Monk</string>
+    <string name="zen_also_allow">អនុញ្ញាតផងដែរ</string>
+    <string name="zen_also_allow_hint">ឧទាហរណ៍ ផែនទី កម្មវិធីបង់ប្រាក់ ឬកម្មវិធីសិក្សា។</string>
+    <string name="zen_note">ការកំណត់ អេក្រង់ដើម ក្ដារចុច និងការហៅបន្ទាន់ ដំណើរការជានិច្ច។</string>
+    <string name="zen_toast">មុខងារ Monk៖ ឥឡូវនេះមានតែការហៅ និងសារប៉ុណ្ណោះ</string>
+</resources>

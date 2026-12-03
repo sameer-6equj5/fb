@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Estats i novetats</string>
+    <string name="f_status_sub">Amaga els estats dels contactes i els canals. Els xats i les trucades continuen funcionant</string>
+    <string name="shortcut_chats">Xats</string>
+    <string name="section_custom">Les teves aplicacions</string>
+    <string name="custom_intro">Bloqueja del tot qualsevol altra aplicació. Es tanca tan bon punt s\'obre.</string>
+    <string name="custom_add">Afegeix una aplicació</string>
+    <string name="custom_search">Cerca aplicacions</string>
+    <string name="custom_blocked_sub">Bloquejada del tot</string>
+    <string name="custom_remove">Treu</string>
+    <string name="custom_none_left">No hi ha més aplicacions per afegir.</string>
+    <string name="custom_note">Configuració, l\'aplicació del telèfon i la pantalla d\'inici no es poden bloquejar, així que mai et quedaràs sense accés.</string>
+</resources>

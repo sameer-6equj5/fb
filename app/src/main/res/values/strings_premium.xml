@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  English source text for Premium, exam mode, strict mode, ads and the updated privacy
+  wording. Translations live in values-xx/strings_premium.xml with the same names.
+  Placeholders like %1$s, %1$d, %2$02d must be kept exactly.
+-->
+<resources>
+    <!-- Privacy wording (replaces the earlier "no internet access" wording) -->
+    <string name="a11y_description_v2">FeedBlock reads the layout of screens in the apps you choose to hide suggestion feeds and close Shorts and Reels, so you search for what you need instead of scrolling. What it reads is never stored or sent anywhere.</string>
+    <string name="disclosure_body_v2">FeedBlock uses Android\'s Accessibility service to read the layout of screens in the apps listed here, such as which tab is open, so it can hide feeds and close Shorts and Reels.\n\nWhat it reads on your screen is never stored or sent anywhere. The free version shows ads, which use the internet and your device\'s advertising ID. Premium has no ads. Screen captures are saved only when you start one, and leave your phone only if you share them.</string>
+    <string name="footer_v2">What FeedBlock sees on your screen never leaves your phone.</string>
+    <string name="ad_privacy">Ad privacy choices</string>
+
+    <!-- Premium -->
+    <string name="section_premium">Premium</string>
+    <string name="section_games">Games</string>
+    <string name="section_shopping">Shopping &amp; food</string>
+    <string name="f_shop_home_sub">Hides recommended products. Search, cart and orders still work</string>
+    <string name="f_food_home_sub">Hides suggested dishes and offers. Search and orders still work</string>
+    <string name="premium_title">FeedBlock Premium</string>
+    <string name="premium_pitch">Stay focused even on weak days.</string>
+    <string name="premium_feature_strict">Strict mode: blocks can\'t be switched off in a weak moment</string>
+    <string name="premium_feature_exam">Exam mode: study hours with games and streaming locked, and an exam countdown</string>
+    <string name="premium_feature_no_ads">No ads</string>
+    <string name="premium_go">Go Premium</string>
+    <string name="premium_active">Premium is active</string>
+    <string name="premium_unavailable">Purchases work once FeedBlock is installed from Google Play.</string>
+    <string name="premium_yearly">Yearly</string>
+    <string name="premium_monthly">Monthly</string>
+    <string name="premium_lifetime">Lifetime</string>
+    <string name="premium_tester">Tester build: unlock Premium</string>
+    <string name="premium_needed">Part of Premium</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+
+    <!-- Strict mode -->
+    <string name="strict_title">Strict mode</string>
+    <string name="strict_sub">Blocks can be added but not removed</string>
+    <string name="strict_confirm_title">Turn on strict mode?</string>
+    <string name="strict_confirm_body">While strict mode is on, you can\'t switch blocks off or change exam mode, and turning it off takes a 2-minute wait.\n\nIt works inside FeedBlock only: Android\'s own Accessibility settings stay in your control.</string>
+    <string name="strict_turn_on">Turn on</string>
+    <string name="strict_request_off">Turn off strict mode</string>
+    <string name="strict_waiting">Take a breath. You can turn it off in %1$d:%2$02d.</string>
+    <string name="strict_ready">To turn strict mode off, type: %1$s</string>
+    <string name="strict_phrase">I will lose focus</string>
+    <string name="strict_confirm_off">Turn off</string>
+    <string name="strict_keep">Keep it on</string>
+    <string name="strict_locked">Locked by strict mode</string>
+
+    <!-- Exam mode -->
+    <string name="exam_title">Exam mode</string>
+    <string name="exam_sub">Study hours with distractions locked</string>
+    <string name="exam_name_hint">Exam name, e.g. SSC CGL</string>
+    <string name="exam_date">Exam date</string>
+    <string name="exam_date_pick">Pick a date</string>
+    <string name="exam_hours">Study hours</string>
+    <string name="exam_days">Days</string>
+    <string name="exam_block_also">During study hours, also block</string>
+    <string name="exam_group_social">Social apps</string>
+    <string name="exam_group_short_video">Short video &amp; drama apps</string>
+    <string name="exam_group_streaming">Streaming apps</string>
+    <string name="exam_group_games">Games</string>
+    <string name="exam_note">Every feed stays blocked during study hours. YouTube stays open for lectures.</string>
+    <string name="exam_study_now">Study time until %1$s</string>
+    <string name="exam_day">Exam day. You\'ve got this!</string>
+    <plurals name="exam_countdown">
+        <item quantity="one">%1$d day to %2$s</item>
+        <item quantity="other">%1$d days to %2$s</item>
+    </plurals>
+    <string name="exam_your_exam">your exam</string>
+</resources>

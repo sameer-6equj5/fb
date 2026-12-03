@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">Dídènà áàpù</string>
+    <string name="guard_body">Ó ń pa odindi áàpù dé láìsí Accessibility, kí àwọn áàpù báǹkì àti UPI lè máa ṣiṣẹ́. Kò lè fi Reels tàbí Shorts pamọ́.</string>
+    <string name="guard_step_usage">Gba Usage access láàyè</string>
+    <string name="guard_step_overlay">Gba Display over other apps láàyè</string>
+    <string name="guard_on">Ó wà ní títàn. Àwọn áàpù tí a dènà wà ní pípadé, kódà tí Accessibility bá wà ní pípa.</string>
+    <string name="guard_standby">Ó ti ṣe tán. Yóò gba iṣẹ́ nígbàkigbà tí Accessibility bá wà ní pípa.</string>
+    <string name="guard_disclosure_title">Usage access</string>
+    <string name="guard_disclosure_body">FeedBlock Lite máa ń ṣàyẹ̀wò áàpù tó wà ní ṣíṣí báyìí, láti pa àwọn tí o dènà dé. Kì í tọ́jú ìtàn áàpù rẹ, kò sì sí nǹkan tó ń kúrò lórí fóònù rẹ.\n\nLórí ojú ìbòjú tó kàn, wá FeedBlock Lite kí o sì gbà á láàyè.</string>
+    <string name="guard_continue">Tẹ̀síwájú</string>
+    <string name="guard_blocked_title">A ti dènà %1$s</string>
+    <string name="guard_blocked_body">O yàn pé kí áàpù yìí wà ní pípadé.</string>
+    <string name="guard_go_home">Lọ sí ojú ìbòjú ilé</string>
+    <string name="guard_channel">Dídènà áàpù</string>
+    <string name="guard_notification">Ó ń mú kí àwọn áàpù tí a dènà wà ní pípadé</string>
+    <string name="guard_bank_hint">Ṣé àwọn áàpù báǹkì tàbí UPI kò ṣí nígbà tí Accessibility wà ní títàn? Lo Dídènà áàpù nísàlẹ̀ dípò rẹ̀: ó ń pa odindi áàpù dé láìsí Accessibility.</string>
+    <string name="guard_need_engine">Kọ́kọ́ tan Accessibility tàbí Dídènà áàpù.</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">ऐप ब्लॉकिंग</string>
+    <string name="guard_body">सुलभता (Accessibility) के बिना पूरे ऐप बंद कर देता है, ताकि बैंक और UPI ऐप चलते रहें। यह Reels या Shorts नहीं छिपा सकता।</string>
+    <string name="guard_step_usage">उपयोग ऐक्सेस (Usage access) की अनुमति दें</string>
+    <string name="guard_step_overlay">दूसरे ऐप के ऊपर दिखाने (Display over other apps) की अनुमति दें</string>
+    <string name="guard_on">चालू है। सुलभता (Accessibility) बंद होने पर भी ब्लॉक किए गए ऐप बंद रहते हैं।</string>
+    <string name="guard_standby">तैयार है। जब भी सुलभता (Accessibility) बंद हो, यह काम संभाल लेता है।</string>
+    <string name="guard_disclosure_title">उपयोग ऐक्सेस (Usage access)</string>
+    <string name="guard_disclosure_body">FeedBlock Lite देखता है कि अभी कौन-सा ऐप खुला है, ताकि आपके ब्लॉक किए गए ऐप बंद कर सके। यह आपकी ऐप हिस्ट्री नहीं रखता, और कुछ भी आपके फ़ोन से बाहर नहीं जाता।\n\nअगली स्क्रीन पर FeedBlock Lite ढूंढें और उसे अनुमति दें।</string>
+    <string name="guard_continue">जारी रखें</string>
+    <string name="guard_blocked_title">%1$s ब्लॉक है</string>
+    <string name="guard_blocked_body">आपने यह ऐप बंद रखना चुना है।</string>
+    <string name="guard_go_home">होम स्क्रीन पर जाएं</string>
+    <string name="guard_channel">ऐप ब्लॉकिंग</string>
+    <string name="guard_notification">ब्लॉक किए गए ऐप बंद रखे जा रहे हैं</string>
+    <string name="guard_bank_hint">सुलभता (Accessibility) चालू होने पर बैंक या UPI ऐप नहीं खुलते? इसकी जगह नीचे ऐप ब्लॉकिंग इस्तेमाल करें: यह सुलभता के बिना पूरे ऐप बंद कर देता है।</string>
+    <string name="guard_need_engine">पहले सुलभता (Accessibility) या ऐप ब्लॉकिंग चालू करें।</string>
+</resources>

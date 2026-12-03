@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Būsena ir naujienos</string>
+    <string name="f_status_sub">Paslepia kontaktų būsenas ir kanalus. Pokalbiai ir skambučiai toliau veikia</string>
+    <string name="shortcut_chats">Pokalbiai</string>
+    <string name="section_custom">Tavo programėlės</string>
+    <string name="custom_intro">Visiškai užblokuok bet kurią kitą programėlę. Ji užsidaro vos atidaryta.</string>
+    <string name="custom_add">Pridėti programėlę</string>
+    <string name="custom_search">Ieškoti programėlių</string>
+    <string name="custom_blocked_sub">Visiškai užblokuota</string>
+    <string name="custom_remove">Pašalinti</string>
+    <string name="custom_none_left">Daugiau programėlių pridėti nėra.</string>
+    <string name="custom_note">Nustatymų, telefono programėlės ir pagrindinio ekrano blokuoti negalima, todėl telefonu visada galėsi naudotis.</string>
+</resources>

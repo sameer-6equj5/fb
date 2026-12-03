@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="try_open">करून पळयात: %1$s उगडात</string>
+    <string name="capture_link">कितें तरी ब्लॉक जावंक ना?</string>
+</resources>

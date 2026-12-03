@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Mönchsmodus</string>
+    <string name="zen_sub">Nur Anrufe und Nachrichten. Alle anderen Apps bleiben geschlossen.</string>
+    <string name="zen_how_long">Wie lange?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d Minute</item>
+        <item quantity="other">%1$d Minuten</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d Stunde</item>
+        <item quantity="other">%1$d Stunden</item>
+    </plurals>
+    <string name="zen_until_off">Bis ich ihn ausschalte</string>
+    <string name="zen_start">Mönchsmodus starten</string>
+    <string name="zen_left">Mönchsmodus · noch %1$s</string>
+    <string name="zen_on">Mönchsmodus ist an</string>
+    <string name="zen_end">Mönchsmodus beenden</string>
+    <string name="zen_also_allow">Außerdem erlauben</string>
+    <string name="zen_also_allow_hint">Zum Beispiel Maps, eine Bezahl-App oder eine Lern-App.</string>
+    <string name="zen_note">Einstellungen, Startbildschirm, Tastatur und Notrufe funktionieren immer.</string>
+    <string name="zen_toast">Mönchsmodus: gerade nur Anrufe und Nachrichten</string>
+</resources>

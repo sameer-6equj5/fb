@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Chọn tất cả</string>
+    <plurals name="custom_block_n">
+        <item quantity="other">Chặn %1$d ứng dụng</item>
+    </plurals>
+    <string name="custom_block_all">Chặn tất cả ứng dụng</string>
+    <string name="custom_block_all_sub">Mọi thứ đều đóng, trừ cuộc gọi và tin nhắn</string>
+    <string name="custom_block_all_title">Chặn tất cả ứng dụng?</string>
+    <string name="custom_block_all_body">Mọi ứng dụng sẽ đóng ngay khi mở. Cuộc gọi, tin nhắn, Cài đặt và bàn phím vẫn hoạt động. Bạn có thể hoàn tác tại đây bất cứ lúc nào.</string>
+    <string name="custom_block_all_confirm">Chặn tất cả</string>
+    <string name="custom_unblock_all">Bỏ chặn tất cả</string>
+    <string name="custom_unblock_all_title">Bỏ chặn tất cả ứng dụng?</string>
+    <string name="custom_unblock_all_body">Mọi ứng dụng trong danh sách này sẽ mở lại được, cả những ứng dụng đã bị tắt bởi “Chặn tất cả ứng dụng”.</string>
+</resources>

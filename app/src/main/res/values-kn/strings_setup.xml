@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">ಬ್ಯಾಂಕ್ ಅಥವಾ UPI ಆ್ಯಪ್ ತೆರೆಯುತ್ತಿಲ್ಲವೇ?</string>
+    <string name="guard_done">ಮುಗಿದಿದೆ</string>
+    <string name="keepalive_title">FeedBlock ಚಾಲನೆಯಲ್ಲಿರಿಸಿ</string>
+    <string name="keepalive_battery">ಹಿನ್ನೆಲೆಯಲ್ಲಿ ರನ್ ಆಗಲು ಅನುಮತಿಸಿ</string>
+    <string name="keepalive_autostart">ಸ್ವಯಂ-ಪ್ರಾರಂಭವನ್ನು ಅನುಮತಿಸಿ</string>
+</resources>

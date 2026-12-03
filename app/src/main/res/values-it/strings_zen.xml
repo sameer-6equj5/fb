@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Modalità monaco</string>
+    <string name="zen_sub">Solo chiamate e messaggi. Tutte le altre app restano chiuse.</string>
+    <string name="zen_how_long">Per quanto tempo?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d minuto</item>
+        <item quantity="many">%1$d minuti</item>
+        <item quantity="other">%1$d minuti</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d ora</item>
+        <item quantity="many">%1$d ore</item>
+        <item quantity="other">%1$d ore</item>
+    </plurals>
+    <string name="zen_until_off">Finché non la disattivo</string>
+    <string name="zen_start">Avvia modalità monaco</string>
+    <string name="zen_left">Modalità monaco · ancora %1$s</string>
+    <string name="zen_on">Modalità monaco attiva</string>
+    <string name="zen_end">Termina modalità monaco</string>
+    <string name="zen_also_allow">Consenti anche</string>
+    <string name="zen_also_allow_hint">Per esempio Maps, un\'app di pagamento o un\'app per studiare.</string>
+    <string name="zen_note">Impostazioni, schermata Home, tastiera e chiamate di emergenza funzionano sempre.</string>
+    <string name="zen_toast">Modalità monaco: per ora solo chiamate e messaggi</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">Moteče aplikacije imej zaprte.</string>
+    <string name="lite_setup_title">Dva koraka do začetka</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="one">aplikacija ustavljena danes</item>
+        <item quantity="two">aplikaciji ustavljeni danes</item>
+        <item quantity="few">aplikacije ustavljene danes</item>
+        <item quantity="other">aplikacij ustavljenih danes</item>
+    </plurals>
+    <string name="lite_keepalive_title">Naj FeedBlock Lite deluje naprej</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite je vklopljen</string>
+    <string name="lite_strict_confirm_body">Dokler je strogi način vklopljen, ne moreš izklapljati blokad ali spreminjati izpitnega načina, za izklop pa je treba počakati 2 minuti.\n\nDeluje samo znotraj aplikacije FeedBlock Lite: Androidove nastavitve ostanejo pod tvojim nadzorom.</string>
+</resources>

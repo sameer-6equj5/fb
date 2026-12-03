@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">سڀ چونڊيو</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">%1$d ايپ بلاڪ ڪريو</item>
+        <item quantity="other">%1$d ايپس بلاڪ ڪريو</item>
+    </plurals>
+    <string name="custom_block_all">سڀ ايپس بلاڪ ڪريو</string>
+    <string name="custom_block_all_sub">ڪالن ۽ پيغامن کان سواءِ سڀ ڪجهه بند ٿي وڃي ٿو</string>
+    <string name="custom_block_all_title">سڀ ايپس بلاڪ ڪجن؟</string>
+    <string name="custom_block_all_body">هر ايپ کلندي ئي بند ٿي ويندي. ڪالون، پيغام، سيٽنگون ۽ ڪي بورڊ ڪم ڪندا رهندا. توهان ڪنهن به وقت هتان ان کي ختم ڪري سگهو ٿا.</string>
+    <string name="custom_block_all_confirm">سڀ بلاڪ ڪريو</string>
+    <string name="custom_unblock_all">سڀ ان بلاڪ ڪريو</string>
+    <string name="custom_unblock_all_title">سڀ ايپس ان بلاڪ ڪجن؟</string>
+    <string name="custom_unblock_all_body">هن لسٽ جي هر ايپ ٻيهر کلندي، ۽ اهي ايپس به جيڪي “سڀ ايپس بلاڪ ڪريو” بند ڪيون هيون.</string>
+</resources>

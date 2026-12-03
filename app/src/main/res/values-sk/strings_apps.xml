@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Vybrať všetky</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">Zablokovať %1$d aplikáciu</item>
+        <item quantity="few">Zablokovať %1$d aplikácie</item>
+        <item quantity="many">Zablokovať %1$d aplikácie</item>
+        <item quantity="other">Zablokovať %1$d aplikácií</item>
+    </plurals>
+    <string name="custom_block_all">Zablokovať všetky aplikácie</string>
+    <string name="custom_block_all_sub">Zavrie sa všetko okrem hovorov a SMS</string>
+    <string name="custom_block_all_title">Zablokovať všetky aplikácie?</string>
+    <string name="custom_block_all_body">Každá aplikácia sa zavrie hneď, ako sa otvorí. Hovory, správy, Nastavenia a klávesnica fungujú ďalej. Kedykoľvek to tu môžeš vrátiť späť.</string>
+    <string name="custom_block_all_confirm">Zablokovať všetky</string>
+    <string name="custom_unblock_all">Odblokovať všetky</string>
+    <string name="custom_unblock_all_title">Odblokovať všetky aplikácie?</string>
+    <string name="custom_unblock_all_body">Všetky aplikácie v tomto zozname sa budú dať znova otvoriť, rovnako ako aplikácie, ktoré vypla možnosť Zablokovať všetky aplikácie.</string>
+</resources>

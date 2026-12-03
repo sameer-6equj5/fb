@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">የባንክ ወይም የUPI መተግበሪያ አይከፈትም?</string>
+    <string name="guard_done">ተከናውኗል</string>
+    <string name="keepalive_title">FeedBlock መስራቱን እንዲቀጥል ያድርጉ</string>
+    <string name="keepalive_battery">በጀርባ እንዲሰራ ፍቀድ</string>
+    <string name="keepalive_autostart">በራስ-ሰር መጀመርን ፍቀድ</string>
+</resources>

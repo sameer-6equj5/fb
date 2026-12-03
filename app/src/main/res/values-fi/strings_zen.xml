@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Munkkitila</string>
+    <string name="zen_sub">Vain puhelut ja viestit. Kaikki muut sovellukset pysyvät kiinni.</string>
+    <string name="zen_how_long">Kuinka pitkäksi aikaa?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d minuutti</item>
+        <item quantity="other">%1$d minuuttia</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d tunti</item>
+        <item quantity="other">%1$d tuntia</item>
+    </plurals>
+    <string name="zen_until_off">Kunnes lopetan sen itse</string>
+    <string name="zen_start">Aloita munkkitila</string>
+    <string name="zen_left">Munkkitila · %1$s jäljellä</string>
+    <string name="zen_on">Munkkitila on päällä</string>
+    <string name="zen_end">Lopeta munkkitila</string>
+    <string name="zen_also_allow">Salli myös</string>
+    <string name="zen_also_allow_hint">Esimerkiksi Maps, maksusovellus tai opiskelusovellus.</string>
+    <string name="zen_note">Asetukset, aloitusnäyttö, näppäimistö ja hätäpuhelut toimivat aina.</string>
+    <string name="zen_toast">Munkkitila: juuri nyt vain puhelut ja viestit</string>
+</resources>

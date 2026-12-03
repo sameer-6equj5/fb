@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">Programėlių blokavimas</string>
+    <string name="guard_body">Uždaro visą programėlę be „Pritaikomumo“, todėl banko ir UPI programėlės veikia toliau. Negali paslėpti Reels ar Shorts.</string>
+    <string name="guard_step_usage">Leisti naudojimo prieigą</string>
+    <string name="guard_step_overlay">Leisti rodyti virš kitų programų</string>
+    <string name="guard_on">Įjungta. Užblokuotos programėlės lieka uždarytos, net kai „Pritaikomumas“ išjungtas.</string>
+    <string name="guard_standby">Paruošta. Perima darbą, kai tik „Pritaikomumas“ išjungtas.</string>
+    <string name="guard_disclosure_title">Naudojimo prieiga</string>
+    <string name="guard_disclosure_body">FeedBlock Lite tikrina, kuri programėlė atidaryta šiuo metu, kad uždarytų tas, kurias užblokavai. Jis nesaugo tavo programėlių istorijos, ir niekas nepalieka tavo telefono.\n\nKitame ekrane surask FeedBlock Lite ir suteik leidimą.</string>
+    <string name="guard_continue">Tęsti</string>
+    <string name="guard_blocked_title">%1$s užblokuota</string>
+    <string name="guard_blocked_body">Pasirinkai šią programėlę laikyti uždarytą.</string>
+    <string name="guard_go_home">Eiti į pagrindinį ekraną</string>
+    <string name="guard_channel">Programėlių blokavimas</string>
+    <string name="guard_notification">Užblokuotos programėlės laikomos uždarytos</string>
+    <string name="guard_bank_hint">Banko ar UPI programėlės neatsidaro, kai „Pritaikomumas“ įjungtas? Vietoj jo naudok žemiau esantį „Programėlių blokavimą“: jis uždaro visą programėlę be „Pritaikomumo“.</string>
+    <string name="guard_need_engine">Pirmiausia įjunk „Pritaikomumą“ arba „Programėlių blokavimą“.</string>
+</resources>

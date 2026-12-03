@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">Appblockering</string>
+    <string name="guard_body">Stänger hela appar utan Tillgänglighet, så att bank- och UPI-appar fortsätter att fungera. Den kan inte dölja Reels eller Shorts.</string>
+    <string name="guard_step_usage">Tillåt åtkomst till användningsdata</string>
+    <string name="guard_step_overlay">Tillåt visning ovanpå andra appar</string>
+    <string name="guard_on">På. Blockerade appar förblir stängda, även när Tillgänglighet är av.</string>
+    <string name="guard_standby">Redo. Tar över så fort Tillgänglighet är av.</string>
+    <string name="guard_disclosure_title">Åtkomst till användningsdata</string>
+    <string name="guard_disclosure_body">FeedBlock Lite kollar vilken app som är öppen just nu, för att stänga de appar du har blockerat. Den sparar inte din apphistorik, och inget lämnar din telefon.\n\nHitta FeedBlock Lite på nästa skärm och tillåt den.</string>
+    <string name="guard_continue">Fortsätt</string>
+    <string name="guard_blocked_title">%1$s är blockerad</string>
+    <string name="guard_blocked_body">Du har valt att hålla den här appen stängd.</string>
+    <string name="guard_go_home">Till hemskärmen</string>
+    <string name="guard_channel">Appblockering</string>
+    <string name="guard_notification">Håller blockerade appar stängda</string>
+    <string name="guard_bank_hint">Öppnas inte bank- eller UPI-appar när Tillgänglighet är på? Använd Appblockering nedan i stället: den stänger hela appar utan Tillgänglighet.</string>
+    <string name="guard_need_engine">Aktivera Tillgänglighet eller Appblockering först.</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">銀行アプリや UPI アプリが開かない場合</string>
+    <string name="guard_done">完了</string>
+    <string name="keepalive_title">FeedBlock を動かし続ける</string>
+    <string name="keepalive_battery">バックグラウンドでの実行を許可</string>
+    <string name="keepalive_autostart">自動起動を許可</string>
+</resources>

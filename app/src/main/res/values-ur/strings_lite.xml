@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">توجہ ہٹانے والی ایپس بند رکھیں۔</string>
+    <string name="lite_setup_title">شروع کرنے کے لیے بس دو قدم</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="one">ایپ آج روکی گئی</item>
+        <item quantity="other">ایپس آج روکی گئیں</item>
+    </plurals>
+    <string name="lite_keepalive_title">FeedBlock Lite چلتا رکھیں</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite آن ہے</string>
+    <string name="lite_strict_confirm_body">جب تک سخت موڈ آن ہے، آپ نہ بلاکس بند کر سکتے ہیں اور نہ امتحان موڈ بدل سکتے ہیں، اور اسے بند کرنے کے لیے 2 منٹ انتظار کرنا ہوگا۔\n\nیہ صرف FeedBlock Lite کے اندر کام کرتا ہے: Android کی اپنی سیٹنگز آپ کے اختیار میں رہتی ہیں۔</string>
+</resources>

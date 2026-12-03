@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lite-only lines derived from this language's existing translations (no new translation). -->
+<resources>
+    <string name="lite_keepalive_title">FeedBlock Lite चलदा रक्खो</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite चालू ऐ</string>
+    <string name="lite_strict_confirm_body">जिन्ना चिर सख्त मोड चालू ऐ, तुस नां ब्लॉक बंद करी सकदे ओ ते नां गै परीक्षा मोड बदली सकदे ओ, ते इसगी बंद करने आस्तै 2 मिंट इंतजार करना पौंदा ऐ।</string>
+</resources>

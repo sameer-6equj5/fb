@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">အာရုံပျက်စေသည့် အက်ပ်များကို ပိတ်ထားပါ။</string>
+    <string name="lite_setup_title">စတင်ရန် နှစ်ဆင့်သာ</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="other">ယနေ့ ပိတ်လိုက်သော အက်ပ်</item>
+    </plurals>
+    <string name="lite_keepalive_title">FeedBlock Lite ကို ဆက်ဖွင့်ထားရန်</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite ဖွင့်ထားသည်</string>
+    <string name="lite_strict_confirm_body">တင်းကျပ်မုဒ် ဖွင့်ထားစဉ် ပိတ်ဆို့မှုများကို ဖြုတ်ခြင်း သို့မဟုတ် စာမေးပွဲမုဒ်ကို ပြောင်းခြင်း မပြုနိုင်ပါ။ ၎င်းကို ပိတ်ရန် ၂ မိနစ် စောင့်ရပါမည်။\n\n၎င်းသည် FeedBlock Lite အတွင်း၌သာ အလုပ်လုပ်ပါသည်- Android ၏ ဆက်တင်များကို သင်ကိုယ်တိုင် ထိန်းချုပ်နိုင်ဆဲ ဖြစ်ပါသည်။</string>
+</resources>

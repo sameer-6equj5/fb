@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Κατάσταση και Ενημερώσεις</string>
+    <string name="f_status_sub">Κρύβει τις καταστάσεις των επαφών και τα κανάλια. Οι συνομιλίες και οι κλήσεις λειτουργούν κανονικά</string>
+    <string name="shortcut_chats">Συνομιλίες</string>
+    <string name="section_custom">Οι εφαρμογές σας</string>
+    <string name="custom_intro">Αποκλείστε πλήρως οποιαδήποτε άλλη εφαρμογή. Κλείνει μόλις ανοίξει.</string>
+    <string name="custom_add">Προσθήκη εφαρμογής</string>
+    <string name="custom_search">Αναζήτηση εφαρμογών</string>
+    <string name="custom_blocked_sub">Αποκλεισμένη πλήρως</string>
+    <string name="custom_remove">Αφαίρεση</string>
+    <string name="custom_none_left">Δεν υπάρχουν άλλες εφαρμογές για προσθήκη.</string>
+    <string name="custom_note">Οι Ρυθμίσεις, η εφαρμογή Τηλέφωνο και η αρχική οθόνη δεν μπορούν να αποκλειστούν, ώστε να έχετε πάντα πρόσβαση στο τηλέφωνό σας.</string>
+</resources>

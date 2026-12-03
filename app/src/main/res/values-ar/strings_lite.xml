@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">أبقِ التطبيقات المُلهية مغلقة.</string>
+    <string name="lite_setup_title">خطوتان للبدء</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="zero">تطبيق أُغلق اليوم</item>
+        <item quantity="one">تطبيق أُغلق اليوم</item>
+        <item quantity="two">تطبيقان أُغلقا اليوم</item>
+        <item quantity="few">تطبيقات أُغلقت اليوم</item>
+        <item quantity="many">تطبيق أُغلق اليوم</item>
+        <item quantity="other">تطبيق أُغلق اليوم</item>
+    </plurals>
+    <string name="lite_keepalive_title">إبقاء FeedBlock Lite قيد التشغيل</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite مفعّل</string>
+    <string name="lite_strict_confirm_body">أثناء تفعيل الوضع الصارم، لا يمكنك إيقاف الحظر أو تغيير وضع الامتحان، ويتطلب إيقافه الانتظار دقيقتين.\n\nيعمل داخل FeedBlock Lite فقط: تظل إعدادات Android تحت سيطرتك.</string>
+</resources>

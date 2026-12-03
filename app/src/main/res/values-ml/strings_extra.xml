@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">സ്റ്റാറ്റസും അപ്‌ഡേറ്റുകളും</string>
+    <string name="f_status_sub">കോൺടാക്റ്റുകളുടെ സ്റ്റാറ്റസുകളും ചാനലുകളും മറയ്ക്കുന്നു. ചാറ്റുകളും കോളുകളും പ്രവർത്തിക്കും</string>
+    <string name="shortcut_chats">ചാറ്റുകൾ</string>
+    <string name="section_custom">നിങ്ങളുടെ ആപ്പുകൾ</string>
+    <string name="custom_intro">മറ്റേത് ആപ്പും പൂർണ്ണമായി ബ്ലോക്ക് ചെയ്യുക. തുറന്നാലുടൻ അത് അടയും.</string>
+    <string name="custom_add">ആപ്പ് ചേർക്കുക</string>
+    <string name="custom_search">ആപ്പുകൾ തിരയുക</string>
+    <string name="custom_blocked_sub">പൂർണ്ണമായി ബ്ലോക്ക് ചെയ്തു</string>
+    <string name="custom_remove">നീക്കം ചെയ്യുക</string>
+    <string name="custom_none_left">ചേർക്കാൻ മറ്റ് ആപ്പുകളൊന്നുമില്ല.</string>
+    <string name="custom_note">ക്രമീകരണം, ഫോൺ ആപ്പ്, ഹോം സ്ക്രീൻ എന്നിവ ബ്ലോക്ക് ചെയ്യാനാകില്ല, അതിനാൽ നിങ്ങൾക്ക് എപ്പോഴും ഫോൺ ഉപയോഗിക്കാം.</string>
+</resources>

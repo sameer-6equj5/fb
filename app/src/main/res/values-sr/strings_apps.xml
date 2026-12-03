@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Изабери све</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">Блокирај %1$d апликацију</item>
+        <item quantity="few">Блокирај %1$d апликације</item>
+        <item quantity="other">Блокирај %1$d апликација</item>
+    </plurals>
+    <string name="custom_block_all">Блокирај све апликације</string>
+    <string name="custom_block_all_sub">Све се затвара осим позива и порука</string>
+    <string name="custom_block_all_title">Блокирати све апликације?</string>
+    <string name="custom_block_all_body">Свака апликација се затвара чим се отвори. Позиви, поруке, Подешавања и тастатура настављају да раде. Ово можеш да опозовеш овде у било ком тренутку.</string>
+    <string name="custom_block_all_confirm">Блокирај све</string>
+    <string name="custom_unblock_all">Одблокирај све</string>
+    <string name="custom_unblock_all_title">Одблокирати све апликације?</string>
+    <string name="custom_unblock_all_body">Свака апликација са ове листе ће се поново отварати, као и апликације које је искључила опција „Блокирај све апликације“.</string>
+</resources>

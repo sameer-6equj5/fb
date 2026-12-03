@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">L\'aplicació del banc o d\'UPI no s\'obre?</string>
+    <string name="guard_done">Fet</string>
+    <string name="keepalive_title">Mantén FeedBlock en marxa</string>
+    <string name="keepalive_battery">Permet que funcioni en segon pla</string>
+    <string name="keepalive_autostart">Permet l\'inici automàtic</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="try_open">नाजानानै नाय: %1$s खेव</string>
+    <string name="capture_link">माबा ब्लक जायाखै?</string>
+</resources>

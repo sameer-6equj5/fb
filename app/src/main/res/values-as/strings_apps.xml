@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">সকলো বাছক</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">%1$dটা এপ ব্লক কৰক</item>
+        <item quantity="other">%1$dটা এপ ব্লক কৰক</item>
+    </plurals>
+    <string name="custom_block_all">সকলো এপ ব্লক কৰক</string>
+    <string name="custom_block_all_sub">কল আৰু বাৰ্তাৰ বাহিৰে সকলো বন্ধ হয়</string>
+    <string name="custom_block_all_title">সকলো এপ ব্লক কৰিবনে?</string>
+    <string name="custom_block_all_body">প্ৰতিটো এপ খোলাৰ লগে লগে বন্ধ হয়। কল, বাৰ্তা, ছেটিং আৰু কীবৰ্ড এতিয়াও চলে। আপুনি যিকোনো সময়তে ইয়াৰ পৰা এইটো বাতিল কৰিব পাৰে।</string>
+    <string name="custom_block_all_confirm">সকলো ব্লক কৰক</string>
+    <string name="custom_unblock_all">সকলো আনব্লক কৰক</string>
+    <string name="custom_unblock_all_title">সকলো এপ আনব্লক কৰিবনে?</string>
+    <string name="custom_unblock_all_body">এই তালিকাৰ প্ৰতিটো এপ আকৌ খুলিব, আৰু “সকলো এপ ব্লক কৰক”-এ বন্ধ কৰা এপসমূহো খুলিব।</string>
+</resources>

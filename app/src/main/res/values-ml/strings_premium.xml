@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_description_v2">നിങ്ങൾ തിരഞ്ഞെടുക്കുന്ന ആപ്പുകളിലെ നിർദ്ദേശ ഫീഡുകൾ മറയ്ക്കാനും Shorts, Reels എന്നിവ അടയ്ക്കാനും FeedBlock ആ സ്ക്രീനുകളുടെ ലേഔട്ട് വായിക്കുന്നു. അതുവഴി സ്ക്രോൾ ചെയ്യുന്നതിന് പകരം നിങ്ങൾക്ക് വേണ്ടത് തിരയാം. അത് വായിക്കുന്നതൊന്നും ഒരിക്കലും സൂക്ഷിക്കുകയോ എവിടേക്കും അയയ്ക്കുകയോ ചെയ്യില്ല.</string>
+    <string name="disclosure_body_v2">ഇവിടെ കാണിച്ചിരിക്കുന്ന ആപ്പുകളിലെ സ്ക്രീൻ ലേഔട്ട് (ഉദാ. ഏത് ടാബാണ് തുറന്നിരിക്കുന്നത്) വായിക്കാൻ FeedBlock, Android-ന്റെ ഉപയോഗസഹായി സേവനം ഉപയോഗിക്കുന്നു. അതുവഴി ഫീഡുകൾ മറയ്ക്കാനും Shorts, Reels എന്നിവ അടയ്ക്കാനും കഴിയുന്നു.\n\nനിങ്ങളുടെ സ്ക്രീനിൽ അത് വായിക്കുന്നതൊന്നും ഒരിക്കലും സൂക്ഷിക്കുകയോ എവിടേക്കും അയയ്ക്കുകയോ ചെയ്യില്ല. സൗജന്യ പതിപ്പിൽ പരസ്യങ്ങൾ കാണിക്കും, അവ ഇന്റർനെറ്റും നിങ്ങളുടെ ഉപകരണത്തിന്റെ പരസ്യ ID-യും ഉപയോഗിക്കുന്നു. Premium-ൽ പരസ്യങ്ങളില്ല. നിങ്ങൾ തുടങ്ങുമ്പോൾ മാത്രമേ സ്ക്രീൻ ക്യാപ്ചറുകൾ സേവ് ചെയ്യൂ, നിങ്ങൾ പങ്കിട്ടാൽ മാത്രമേ അവ ഫോണിന് പുറത്തുപോകൂ.</string>
+    <string name="footer_v2">നിങ്ങളുടെ സ്ക്രീനിൽ FeedBlock കാണുന്നതൊന്നും ഒരിക്കലും ഫോണിന് പുറത്തുപോകില്ല.</string>
+    <string name="ad_privacy">പരസ്യ സ്വകാര്യതാ ഓപ്ഷനുകൾ</string>
+
+    <string name="section_premium">Premium</string>
+    <string name="section_games">ഗെയിമുകൾ</string>
+    <string name="section_shopping">ഷോപ്പിംഗ് &amp; ഭക്ഷണം</string>
+    <string name="f_shop_home_sub">നിർദ്ദേശിച്ച ഉൽപ്പന്നങ്ങൾ മറയ്ക്കുന്നു. തിരയൽ, കാർട്ട്, ഓർഡറുകൾ എന്നിവ പ്രവർത്തിക്കും</string>
+    <string name="f_food_home_sub">നിർദ്ദേശിച്ച വിഭവങ്ങളും ഓഫറുകളും മറയ്ക്കുന്നു. തിരയലും ഓർഡറുകളും പ്രവർത്തിക്കും</string>
+    <string name="premium_title">FeedBlock Premium</string>
+    <string name="premium_pitch">മനസ്സ് തളരുന്ന ദിവസങ്ങളിലും ശ്രദ്ധ നിലനിർത്തൂ.</string>
+    <string name="premium_feature_strict">സ്ട്രിക്റ്റ് മോഡ്: മനസ്സ് തളരുന്ന നിമിഷത്തിലും ബ്ലോക്കുകൾ ഓഫാക്കാനാകില്ല</string>
+    <string name="premium_feature_exam">പരീക്ഷാ മോഡ്: പഠന സമയത്ത് ഗെയിമുകളും സ്ട്രീമിംഗും ലോക്ക്, ഒപ്പം പരീക്ഷാ കൗണ്ട്ഡൗണും</string>
+    <string name="premium_feature_no_ads">പരസ്യങ്ങളില്ല</string>
+    <string name="premium_go">Premium നേടൂ</string>
+    <string name="premium_active">Premium സജീവമാണ്</string>
+    <string name="premium_unavailable">Google Play-യിൽ നിന്ന് FeedBlock ഇൻസ്റ്റാൾ ചെയ്താൽ മാത്രമേ വാങ്ങലുകൾ പ്രവർത്തിക്കൂ.</string>
+    <string name="premium_yearly">വാർഷികം</string>
+    <string name="premium_monthly">പ്രതിമാസം</string>
+    <string name="premium_lifetime">ആജീവനാന്തം</string>
+    <string name="premium_tester">ടെസ്റ്റർ ബിൽഡ്: Premium അൺലോക്ക് ചെയ്യുക</string>
+    <string name="premium_needed">Premium-ന്റെ ഭാഗം</string>
+    <string name="cancel">റദ്ദാക്കുക</string>
+    <string name="ok">ശരി</string>
+
+    <string name="strict_title">സ്ട്രിക്റ്റ് മോഡ്</string>
+    <string name="strict_sub">ബ്ലോക്കുകൾ ചേർക്കാം, പക്ഷേ നീക്കം ചെയ്യാനാകില്ല</string>
+    <string name="strict_confirm_title">സ്ട്രിക്റ്റ് മോഡ് ഓണാക്കണോ?</string>
+    <string name="strict_confirm_body">സ്ട്രിക്റ്റ് മോഡ് ഓണായിരിക്കുമ്പോൾ ബ്ലോക്കുകൾ ഓഫാക്കാനോ പരീക്ഷാ മോഡ് മാറ്റാനോ കഴിയില്ല, അത് ഓഫാക്കാൻ 2 മിനിറ്റ് കാത്തിരിക്കണം.\n\nഇത് FeedBlock-നുള്ളിൽ മാത്രമേ പ്രവർത്തിക്കൂ: Android-ന്റെ സ്വന്തം ഉപയോഗസഹായി ക്രമീകരണങ്ങൾ നിങ്ങളുടെ നിയന്ത്രണത്തിൽ തന്നെ തുടരും.</string>
+    <string name="strict_turn_on">ഓണാക്കുക</string>
+    <string name="strict_request_off">സ്ട്രിക്റ്റ് മോഡ് ഓഫാക്കുക</string>
+    <string name="strict_waiting">ഒന്ന് ദീർഘമായി ശ്വസിക്കൂ. %1$d:%2$02d കഴിഞ്ഞ് ഇത് ഓഫാക്കാം.</string>
+    <string name="strict_ready">സ്ട്രിക്റ്റ് മോഡ് ഓഫാക്കാൻ ഇത് ടൈപ്പ് ചെയ്യുക: %1$s</string>
+    <string name="strict_phrase">എന്റെ ശ്രദ്ധ തെറ്റും</string>
+    <string name="strict_confirm_off">ഓഫാക്കുക</string>
+    <string name="strict_keep">ഓണായി തുടരട്ടെ</string>
+    <string name="strict_locked">സ്ട്രിക്റ്റ് മോഡ് കാരണം ലോക്കാണ്</string>
+
+    <string name="exam_title">പരീക്ഷാ മോഡ്</string>
+    <string name="exam_sub">ശ്രദ്ധ തിരിക്കുന്നവ ലോക്ക് ചെയ്ത പഠന സമയം</string>
+    <string name="exam_name_hint">പരീക്ഷയുടെ പേര്, ഉദാ. SSC CGL</string>
+    <string name="exam_date">പരീക്ഷാ തീയതി</string>
+    <string name="exam_date_pick">തീയതി തിരഞ്ഞെടുക്കുക</string>
+    <string name="exam_hours">പഠന സമയം</string>
+    <string name="exam_days">ദിവസങ്ങൾ</string>
+    <string name="exam_block_also">പഠന സമയത്ത് ഇവയും ബ്ലോക്ക് ചെയ്യുക</string>
+    <string name="exam_group_social">സോഷ്യൽ ആപ്പുകൾ</string>
+    <string name="exam_group_short_video">ഷോർട്ട് വീഡിയോ &amp; ഡ്രാമ ആപ്പുകൾ</string>
+    <string name="exam_group_streaming">സ്ട്രീമിംഗ് ആപ്പുകൾ</string>
+    <string name="exam_group_games">ഗെയിമുകൾ</string>
+    <string name="exam_note">പഠന സമയത്ത് എല്ലാ ഫീഡുകളും ബ്ലോക്ക് ആയിരിക്കും. ക്ലാസുകൾക്കായി YouTube തുറന്നിരിക്കും.</string>
+    <string name="exam_study_now">%1$s വരെ പഠന സമയം</string>
+    <string name="exam_day">ഇന്ന് പരീക്ഷാ ദിവസം. നിങ്ങൾക്ക് കഴിയും!</string>
+    <plurals name="exam_countdown">
+        <item quantity="one">%2$s: ഇനി %1$d ദിവസം</item>
+        <item quantity="other">%2$s: ഇനി %1$d ദിവസം</item>
+    </plurals>
+    <string name="exam_your_exam">നിങ്ങളുടെ പരീക്ഷ</string>
+</resources>

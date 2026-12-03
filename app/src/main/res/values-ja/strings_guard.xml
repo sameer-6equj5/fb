@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">アプリブロック</string>
+    <string name="guard_body">ユーザー補助なしでアプリ全体を閉じます。そのため銀行アプリや UPI アプリもそのまま使えます。リールやショートを隠すことはできません。</string>
+    <string name="guard_step_usage">使用状況へのアクセスを許可</string>
+    <string name="guard_step_overlay">他のアプリの上に重ねて表示を許可</string>
+    <string name="guard_on">オン。ユーザー補助がオフでも、ブロックしたアプリは閉じたままです。</string>
+    <string name="guard_standby">待機中。ユーザー補助がオフのときは代わりに動きます。</string>
+    <string name="guard_disclosure_title">使用状況へのアクセス</string>
+    <string name="guard_disclosure_body">FeedBlock Lite は、ブロックしたアプリを閉じるために、今開いているアプリを確認します。アプリの履歴は保存せず、データがスマートフォンの外に出ることもありません。\n\n次の画面で FeedBlock Lite を探して、許可してください。</string>
+    <string name="guard_continue">続行</string>
+    <string name="guard_blocked_title">%1$s はブロック中です</string>
+    <string name="guard_blocked_body">このアプリは閉じたままにすると決めています。</string>
+    <string name="guard_go_home">ホーム画面に戻る</string>
+    <string name="guard_channel">アプリブロック</string>
+    <string name="guard_notification">ブロックしたアプリを閉じたままにしています</string>
+    <string name="guard_bank_hint">ユーザー補助がオンだと銀行アプリや UPI アプリが開かない場合は、下の「アプリブロック」を使ってください。ユーザー補助なしでアプリ全体を閉じます。</string>
+    <string name="guard_need_engine">先にユーザー補助か「アプリブロック」をオンにしてください。</string>
+</resources>

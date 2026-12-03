@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- English source for "App blocking", the engine that works without Accessibility. Translations: values-xx/strings_guard.xml. -->
+<resources>
+    <string name="guard_title">App blocking</string>
+    <string name="guard_body">Closes whole apps without Accessibility, so bank and UPI apps keep working. It can\'t hide Reels or Shorts.</string>
+    <string name="guard_step_usage">Allow usage access</string>
+    <string name="guard_step_overlay">Allow display over other apps</string>
+    <string name="guard_on">On. Blocked apps stay closed, even with Accessibility off.</string>
+    <!-- Shown while Accessibility is on: that engine does the blocking, this one waits. -->
+    <string name="guard_standby">Ready. Takes over whenever Accessibility is off.</string>
+    <string name="guard_disclosure_title">Usage access</string>
+    <string name="guard_disclosure_body">FeedBlock Lite checks which app is open right now, to close the ones you blocked. It doesn\'t keep your app history, and nothing leaves your phone.\n\nOn the next screen, find FeedBlock Lite and allow it.</string>
+    <string name="guard_continue">Continue</string>
+    <!-- %1$s is an app name, e.g. "Instagram is blocked". -->
+    <string name="guard_blocked_title">%1$s is blocked</string>
+    <string name="guard_blocked_body">You chose to keep this app closed.</string>
+    <string name="guard_go_home">Go to home screen</string>
+    <!-- Name of the notification channel (Android settings) and the always-on notification text. -->
+    <string name="guard_channel">App blocking</string>
+    <string name="guard_notification">Keeping blocked apps closed</string>
+    <!-- On the setup card, under the Accessibility button. -->
+    <string name="guard_bank_hint">Bank or UPI apps won\'t open while Accessibility is on? Use App blocking below instead: it closes whole apps without it.</string>
+    <!-- When Monk mode or Block all apps is started with neither engine on. -->
+    <string name="guard_need_engine">Turn on Accessibility or App blocking first.</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">पिछला 7 दिन</string>
+    <plurals name="stats_total">
+    <item quantity="one">%1$d बेर रोकल गइल</item>
+    <item quantity="other">%1$d बेर रोकल गइल</item>
+    </plurals>
+    <string name="stats_top">सबसे जादे रोकल गइल</string>
+    <string name="stats_monk">मॉन्क मोड: %1$s</string>
+    <string name="stats_empty">पिछला 7 दिन में कुछुओ ना रोकल गइल।</string>
+    <string name="stats_private">खाली एही फोन पर रहेला। कबो कहीं ना भेजल जाला।</string>
+    <string name="stats_hide">छिपाईं</string>
+    <string name="stats_reset">रीसेट करीं</string>
+    <string name="stats_hidden">आँकड़ा छिपल बा</string>
+    <string name="stats_show">देखाईं</string>
+    <string name="stats_reset_title">आँकड़ा रीसेट करीं?</string>
+    <string name="stats_reset_body">एह से रउआ के गिनती आ मॉन्क मोड के समय मिट जाई। रउआ के ब्लॉक जइसन बा ओइसहीं रही।</string>
+    <string name="stats_on_hidden">FeedBlock चालू बा</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_monk">मॉन्क मोड: खाली कॉल आ मैसेज, बाकी हर ऐप बंद रहेला</string>
+    <string name="premium_feature_stats">हफ्तावार आँकड़ा, खाली रउआ के फोन पर</string>
+</resources>

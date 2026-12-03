@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Markera alla</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">Blockera %1$d app</item>
+        <item quantity="other">Blockera %1$d appar</item>
+    </plurals>
+    <string name="custom_block_all">Blockera alla appar</string>
+    <string name="custom_block_all_sub">Allt stängs utom samtal och meddelanden</string>
+    <string name="custom_block_all_title">Blockera alla appar?</string>
+    <string name="custom_block_all_body">Alla appar stängs när de öppnas. Samtal, meddelanden, Inställningar och tangentbordet fungerar som vanligt. Du kan ångra detta här när som helst.</string>
+    <string name="custom_block_all_confirm">Blockera alla</string>
+    <string name="custom_unblock_all">Avblockera alla</string>
+    <string name="custom_unblock_all_title">Avblockera alla appar?</string>
+    <string name="custom_unblock_all_body">Alla appar i listan går att öppna igen, liksom apparna som ”Blockera alla appar” stängde av.</string>
+</resources>

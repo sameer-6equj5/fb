@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">Қолданбаларды бұғаттау</string>
+    <string name="guard_body">Қолданбаларды «Арнайы мүмкіндіктерсіз» тұтастай жабады, сондықтан банк және UPI қолданбалары жұмыс істей береді. Ол Reels пен Shorts-ты жасыра алмайды.</string>
+    <string name="guard_step_usage">Пайдалану тарихына рұқсат беру</string>
+    <string name="guard_step_overlay">Басқа қолданбалардың үстінен көрсетуге рұқсат беру</string>
+    <string name="guard_on">Қосулы. «Арнайы мүмкіндіктер» өшірулі болса да, бұғатталған қолданбалар жабық тұрады.</string>
+    <string name="guard_standby">Дайын. «Арнайы мүмкіндіктер» өшірулі болған кезде жұмысты өзі атқарады.</string>
+    <string name="guard_disclosure_title">Пайдалану тарихына рұқсат</string>
+    <string name="guard_disclosure_body">FeedBlock сіз бұғаттаған қолданбаларды жабу үшін дәл қазір қай қолданба ашық тұрғанын тексереді. Ол қолданбаларыңыздың тарихын сақтамайды және телефоныңыздан ештеңе шықпайды.\n\nКелесі экранда FeedBlock-ты тауып, оған рұқсат беріңіз.</string>
+    <string name="guard_continue">Жалғастыру</string>
+    <string name="guard_blocked_title">%1$s бұғатталған</string>
+    <string name="guard_blocked_body">Бұл қолданбаны жабық ұстауды өзіңіз таңдадыңыз.</string>
+    <string name="guard_go_home">Негізгі экранға өту</string>
+    <string name="guard_channel">Қолданбаларды бұғаттау</string>
+    <string name="guard_notification">Бұғатталған қолданбалар жабық ұсталып тұр</string>
+    <string name="guard_bank_hint">«Арнайы мүмкіндіктер» қосулы кезде банк немесе UPI қолданбалары ашылмай ма? Оның орнына төмендегі «Қолданбаларды бұғаттау» функциясын пайдаланыңыз: ол қолданбаларды онсыз-ақ тұтастай жабады.</string>
+    <string name="guard_need_engine">Алдымен «Арнайы мүмкіндіктерді» немесе «Қолданбаларды бұғаттау» функциясын қосыңыз.</string>
+</resources>

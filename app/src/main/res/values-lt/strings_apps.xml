@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Pasirinkti visas</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">Blokuoti %1$d programėlę</item>
+        <item quantity="few">Blokuoti %1$d programėles</item>
+        <item quantity="many">Blokuoti %1$d programėlės</item>
+        <item quantity="other">Blokuoti %1$d programėlių</item>
+    </plurals>
+    <string name="custom_block_all">Blokuoti visas programėles</string>
+    <string name="custom_block_all_sub">Užsidaro viskas, išskyrus skambučius ir žinutes</string>
+    <string name="custom_block_all_title">Blokuoti visas programėles?</string>
+    <string name="custom_block_all_body">Kiekviena programėlė užsidarys vos atidaryta. Skambučiai, žinutės, nustatymai ir klaviatūra veiks toliau. Tai čia gali atšaukti bet kada.</string>
+    <string name="custom_block_all_confirm">Blokuoti visas</string>
+    <string name="custom_unblock_all">Atblokuoti visas</string>
+    <string name="custom_unblock_all_title">Atblokuoti visas programėles?</string>
+    <string name="custom_unblock_all_body">Visos šio sąrašo programėlės vėl atsidarys, taip pat ir tos, kurias išjungė „Blokuoti visas programėles“.</string>
+</resources>

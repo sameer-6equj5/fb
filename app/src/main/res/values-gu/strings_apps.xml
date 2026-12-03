@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">બધું પસંદ કરો</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">%1$d ઍપ બ્લૉક કરો</item>
+        <item quantity="other">%1$d ઍપ બ્લૉક કરો</item>
+    </plurals>
+    <string name="custom_block_all">બધી ઍપ બ્લૉક કરો</string>
+    <string name="custom_block_all_sub">કૉલ અને મેસેજ સિવાય બધું બંધ થઈ જાય છે</string>
+    <string name="custom_block_all_title">બધી ઍપ બ્લૉક કરીએ?</string>
+    <string name="custom_block_all_body">દરેક ઍપ ખૂલતાંની સાથે જ બંધ થઈ જાય છે. કૉલ, મેસેજ, સેટિંગ અને કીબોર્ડ ચાલુ રહે છે. તમે ગમે ત્યારે અહીંથી આ પાછું ફેરવી શકો છો.</string>
+    <string name="custom_block_all_confirm">બધી બ્લૉક કરો</string>
+    <string name="custom_unblock_all">બધી અનબ્લૉક કરો</string>
+    <string name="custom_unblock_all_title">બધી ઍપ અનબ્લૉક કરીએ?</string>
+    <string name="custom_unblock_all_body">આ સૂચિની દરેક ઍપ ફરી ખૂલશે, અને “બધી ઍપ બ્લૉક કરો”એ બંધ કરેલી ઍપ પણ ખૂલશે.</string>
+</resources>

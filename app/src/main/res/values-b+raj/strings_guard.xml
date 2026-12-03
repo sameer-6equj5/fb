@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">ऐप ब्लॉकिंग</string>
+    <string name="guard_body">Accessibility रै बिना पूरा ऐप बंद कर देवै, जिणसूं बैंक अर UPI ऐप चालता रैवै। ओ Reels या Shorts कोनी लुका सकै।</string>
+    <string name="guard_step_usage">Usage access री मंजूरी दो</string>
+    <string name="guard_step_overlay">Display over other apps री मंजूरी दो</string>
+    <string name="guard_on">चालू है। Accessibility बंद हुवै तो भी ब्लॉक करियोड़ा ऐप बंद रैवै।</string>
+    <string name="guard_standby">तैयार है। जद भी Accessibility बंद हुवै, ओ काम संभाळ लेवै।</string>
+    <string name="guard_disclosure_title">Usage access</string>
+    <string name="guard_disclosure_body">FeedBlock Lite देखै कै अबार कुण सो ऐप खुलो है, जिणसूं थांरा ब्लॉक करियोड़ा ऐप बंद कर सकै। ओ थांरी ऐप हिस्ट्री कोनी राखै, अर कीं भी थांरै फोन सूं बारै कोनी जावै।\n\nआगली स्क्रीन पर FeedBlock Lite ढूंढो अर उणनै मंजूरी दो।</string>
+    <string name="guard_continue">आगै बधो</string>
+    <string name="guard_blocked_title">%1$s ब्लॉक है</string>
+    <string name="guard_blocked_body">थे इण ऐप नै बंद राखणो चुण्यो है।</string>
+    <string name="guard_go_home">होम स्क्रीन पर जाओ</string>
+    <string name="guard_channel">ऐप ब्लॉकिंग</string>
+    <string name="guard_notification">ब्लॉक करियोड़ा ऐप बंद राख्या जा रिया है</string>
+    <string name="guard_bank_hint">Accessibility चालू हुवै जद बैंक या UPI ऐप कोनी खुलै? इणरी जगां नीचै ऐप ब्लॉकिंग काम में लो: ओ Accessibility रै बिना पूरा ऐप बंद कर देवै।</string>
+    <string name="guard_need_engine">पैली Accessibility या ऐप ब्लॉकिंग चालू करो।</string>
+</resources>

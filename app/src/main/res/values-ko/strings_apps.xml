@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">모두 선택</string>
+    <plurals name="custom_block_n">
+        <item quantity="other">앱 %1$d개 차단</item>
+    </plurals>
+    <string name="custom_block_all">모든 앱 차단</string>
+    <string name="custom_block_all_sub">통화와 메시지를 제외한 모든 앱이 닫혀요</string>
+    <string name="custom_block_all_title">모든 앱을 차단할까요?</string>
+    <string name="custom_block_all_body">모든 앱이 열리는 즉시 닫혀요. 통화, 메시지, 설정, 키보드는 계속 사용할 수 있어요. 언제든지 여기에서 되돌릴 수 있어요.</string>
+    <string name="custom_block_all_confirm">모두 차단</string>
+    <string name="custom_unblock_all">모두 차단 해제</string>
+    <string name="custom_unblock_all_title">모든 앱의 차단을 해제할까요?</string>
+    <string name="custom_unblock_all_body">이 목록의 모든 앱이 다시 열리고, “모든 앱 차단”으로 꺼진 앱도 다시 열려요.</string>
+</resources>

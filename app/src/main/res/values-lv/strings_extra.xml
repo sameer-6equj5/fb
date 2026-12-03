@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Statuss un jaunumi</string>
+    <string name="f_status_sub">Paslēpj kontaktpersonu statusus un kanālus. Tērzēšana un zvani joprojām darbojas</string>
+    <string name="shortcut_chats">Tērzēšana</string>
+    <string name="section_custom">Tavas lietotnes</string>
+    <string name="custom_intro">Bloķē pilnībā jebkuru citu lietotni. Tā aizveras, tiklīdz tiek atvērta.</string>
+    <string name="custom_add">Pievienot lietotni</string>
+    <string name="custom_search">Meklēt lietotnes</string>
+    <string name="custom_blocked_sub">Bloķēta pilnībā</string>
+    <string name="custom_remove">Noņemt</string>
+    <string name="custom_none_left">Nav citu lietotņu, ko pievienot.</string>
+    <string name="custom_note">Iestatījumus, tālruņa lietotni un sākuma ekrānu nevar bloķēt, tāpēc tālrunis tev vienmēr paliek pieejams.</string>
+</resources>

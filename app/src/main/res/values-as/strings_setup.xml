@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">বেংক বা UPI এপ খোল নাখায়নে?</string>
+    <string name="guard_done">সম্পন্ন</string>
+    <string name="keepalive_title">FeedBlock চলি থাকিবলৈ দিয়ক</string>
+    <string name="keepalive_battery">নেপথ্যত চলাৰ অনুমতি দিয়ক</string>
+    <string name="keepalive_autostart">Auto-start-ৰ অনুমতি দিয়ক</string>
+</resources>

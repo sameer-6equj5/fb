@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Режим ченця</string>
+    <string name="zen_sub">Лише дзвінки й повідомлення. Усі інші додатки залишаються закритими.</string>
+    <string name="zen_how_long">На який час?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d хвилина</item>
+        <item quantity="few">%1$d хвилини</item>
+        <item quantity="many">%1$d хвилин</item>
+        <item quantity="other">%1$d хвилини</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d година</item>
+        <item quantity="few">%1$d години</item>
+        <item quantity="many">%1$d годин</item>
+        <item quantity="other">%1$d години</item>
+    </plurals>
+    <string name="zen_until_off">Поки не вимкну</string>
+    <string name="zen_start">Увімкнути режим ченця</string>
+    <string name="zen_left">Режим ченця · залишилося %1$s</string>
+    <string name="zen_on">Режим ченця увімкнено</string>
+    <string name="zen_end">Завершити режим ченця</string>
+    <string name="zen_also_allow">Також дозволити</string>
+    <string name="zen_also_allow_hint">Наприклад, Карти, додаток для оплати або для навчання.</string>
+    <string name="zen_note">Налаштування, головний екран, клавіатура й екстрені виклики працюють завжди.</string>
+    <string name="zen_toast">Режим ченця: зараз лише дзвінки й повідомлення</string>
+</resources>

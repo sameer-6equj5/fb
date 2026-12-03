@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tagline">Hledejte, nescrollujte.</string>
+    <string name="status_on">Zapnuto</string>
+    <string name="status_off">Vypnuto</string>
+    <plurals name="blocked_today">
+        <item quantity="one">kanál dnes zablokován</item>
+        <item quantity="few">kanály dnes zablokovány</item>
+        <item quantity="many">kanálu dnes zablokováno</item>
+        <item quantity="other">kanálů dnes zablokováno</item>
+    </plurals>
+    <string name="setup_title">Stačí jeden krok</string>
+    <string name="setup_body">Na další obrazovce najděte FeedBlock a zapněte ho.</string>
+    <string name="turn_on">Zapnout</string>
+    <string name="help_show">Přepínač je šedý?</string>
+    <string name="help_hide">Skrýt nápovědu</string>
+    <string name="help_restricted">Android to u aplikací nainstalovaných mimo Google Play blokuje. Jak to povolit:\n1. Klepněte níže na Otevřít Informace o aplikaci\n2. Klepněte na ⋮ (vpravo nahoře) → Povolit omezená nastavení\n3. Vraťte se a klepněte na Zapnout</string>
+    <string name="open_app_info">Otevřít Informace o aplikaci</string>
+    <string name="disclosure_title">Jak FeedBlock funguje</string>
+    <string name="agree_continue">Souhlasit a pokračovat</string>
+    <string name="not_now">Teď ne</string>
+
+    <string name="section_social">Sociální sítě a video</string>
+    <string name="section_short_video">Aplikace s krátkými videi a seriály</string>
+    <string name="section_streaming">Streamování</string>
+    <string name="section_tips">Vestavěná nastavení, která pomohou</string>
+    <string name="section_tools">Vylepšit blokování</string>
+    <string name="row_blocked">Blokováno</string>
+    <string name="row_whole_app_blocked">Blokována celá aplikace</string>
+    <string name="row_nothing_blocked">Nic neblokováno</string>
+    <string name="expand">Rozbalit</string>
+    <string name="collapse">Sbalit</string>
+
+    <string name="tip_youtube_history">Vypněte historii sledování (Vy → Vaše data na YouTube). YouTube pak přestane navrhovat videa na kartě Domů.</string>
+    <string name="tip_youtube_autoplay">Vypněte v přehrávači Automatické přehrávání, aby se další video nespustilo samo.</string>
+    <string name="tip_instagram_following">Klepněte na logo Instagram → Sledované a uvidíte jen účty, které sledujete, bez návrhů.</string>
+    <string name="tip_netflix_autoplay">Profil → Nastavení přehrávání: vypněte automatické přehrávání ukázek i dalšího dílu.</string>
+
+    <string name="capture_title">Něco se neblokuje?</string>
+    <string name="capture_body">Po dobu 3 minut ukládá rozvržení obrazovek, aby šlo přidat pravidlo. Mohou se uložit krátké popisky, třeba jména. Nic neopustí telefon, dokud neklepnete na Sdílet.</string>
+    <string name="capture_running">Záznam · zbývá %1$d:%2$02d. Otevřete aplikaci a obrazovky, které se mají blokovat.</string>
+    <string name="capture_start">Spustit 3min záznam</string>
+    <string name="capture_stop">Zastavit</string>
+    <string name="capture_share">Sdílet %1$d</string>
+    <string name="capture_delete">Smazat záznamy</string>
+    <string name="capture_share_title">Sdílet záznamy</string>
+    <string name="capture_subject">Záznamy obrazovky FeedBlock</string>
+
+    <string name="cover_title">Skryto: %1$s</string>
+    <string name="cover_body">Hledejte, co potřebujete.</string>
+    <string name="cover_leave">Opustit aplikaci %1$s</string>
+    <string name="toast_blocked">Zablokováno: %1$s</string>
+    <string name="toast_shortcut_missing">Nenalezeno: %1$s. Použijte tlačítko přímo v aplikaci.</string>
+
+    <string name="shortcut_search_in">Hledat v aplikaci %1$s</string>
+    <string name="shortcut_search">Hledat</string>
+    <string name="shortcut_subscriptions">Odběry</string>
+    <string name="shortcut_messages">Zprávy</string>
+    <string name="shortcut_my_netflix">Můj Netflix</string>
+
+    <string name="f_whole_app">Blokovat celou aplikaci</string>
+    <string name="f_whole_app_sub">Aplikaci %1$s vůbec neotevřete</string>
+    <string name="f_tiktok_whole_sub">TikTok je celý jen kanál, proto je blokován úplně</string>
+    <string name="f_shorts">Shorts</string>
+    <string name="f_shorts_sub">Nekonečný kanál svislých videí</string>
+    <string name="f_home_suggestions">Návrhy na kartě Domů</string>
+    <string name="f_yt_home_sub">Skryje kanál na kartě Domů. Vyhledávání a odběry dál fungují</string>
+    <string name="f_reels">Reels</string>
+    <string name="f_ig_reels_sub">Reels, které vám pošlou přátelé ve zprávách, se dál otevřou</string>
+    <string name="f_home_feed">Hlavní kanál</string>
+    <string name="f_ig_home_sub">Skryje navrhované příspěvky. Zprávy a vyhledávání dál fungují</string>
+    <string name="f_explore">Prozkoumat</string>
+    <string name="f_ig_explore_sub">Skryje mřížku. Vyhledávání dál funguje</string>
+    <string name="f_reels_video">Reels a Video</string>
+    <string name="f_fb_reels_sub">Krátká videa a karta Video</string>
+    <string name="f_news_feed">News Feed</string>
+    <string name="f_fb_home_sub">Skryje kanál. Vyhledávání dál funguje</string>
+    <string name="f_spotlight">Spotlight</string>
+    <string name="f_spotlight_sub">Chaty a fotoaparát dál fungují</string>
+    <string name="f_clips">Clips</string>
+    <string name="f_clips_sub">Karta se svislými krátkými videi</string>
+    <string name="f_nf_home_sub">Skryje řady. Vyhledávání a Můj Netflix dál fungují</string>
+    <string name="f_sub_short_dramas_videos">Krátká videa a seriály</string>
+    <string name="f_sub_video_feed_live">Kanál videí a živé vysílání</string>
+    <string name="f_sub_short_drama">Díly krátkých seriálů</string>
+    <string name="f_sub_live_calls">Teď hlavně živé hovory a chat</string>
+    <string name="f_sub_audio_rooms">Teď hlavně živé audio místnosti</string>
+</resources>

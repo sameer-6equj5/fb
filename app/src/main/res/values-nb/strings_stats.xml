@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">Siste 7 dager</string>
+    <plurals name="stats_total">
+        <item quantity="one">Stoppet %1$d gang</item>
+        <item quantity="other">Stoppet %1$d ganger</item>
+    </plurals>
+    <string name="stats_top">Stoppet oftest</string>
+    <string name="stats_monk">Munkemodus: %1$s</string>
+    <string name="stats_empty">Ingenting stoppet de siste 7 dagene.</string>
+    <string name="stats_private">Lagres bare på denne telefonen. Sendes aldri noe sted.</string>
+    <string name="stats_hide">Skjul</string>
+    <string name="stats_reset">Tilbakestill</string>
+    <string name="stats_hidden">Statistikken er skjult</string>
+    <string name="stats_show">Vis</string>
+    <string name="stats_reset_title">Vil du tilbakestille statistikken?</string>
+    <string name="stats_reset_body">Dette sletter tellingene dine og tiden din i munkemodus. Blokkeringene dine blir som de er.</string>
+    <string name="stats_on_hidden">FeedBlock er på</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_monk">Munkemodus: bare anrop og meldinger, alle andre apper holdes lukket</string>
+    <string name="premium_feature_stats">Ukentlig statistikk, lagret bare på telefonen din</string>
+</resources>

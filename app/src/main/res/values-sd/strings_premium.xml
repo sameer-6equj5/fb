@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_description_v2">FeedBlock توهان جي چونڊيل ايپس ۾ اسڪرينن جو لي آئوٽ پڙهي ٿو ته جيئن تجويز ڪيل فيڊز لڪائي سگهي ۽ Shorts ۽ Reels بند ڪري سگهي، ۽ توهان اسڪرول ڪرڻ بدران اهو ڳوليو جيڪو توهان کي گهرجي. جيڪو ڪجهه اهو پڙهي ٿو، اهو نه ڪڏهن محفوظ ٿئي ٿو ۽ نه ئي ڪٿي موڪليو وڃي ٿو.</string>
+    <string name="disclosure_body_v2">FeedBlock هتي ڏنل ايپس ۾ اسڪرينن جو لي آئوٽ پڙهڻ لاءِ Android جي Accessibility سروس استعمال ڪري ٿو، جهڙوڪ ڪهڙو ٽيب کليل آهي، ته جيئن فيڊز لڪائي سگهي ۽ Shorts ۽ Reels بند ڪري سگهي.\n\nاهو توهان جي اسڪرين تي جيڪو ڪجهه پڙهي ٿو، اهو نه ڪڏهن محفوظ ٿئي ٿو ۽ نه ئي ڪٿي موڪليو وڃي ٿو. مفت ورزن ۾ اشتهار ڏيکاريا وڃن ٿا، جيڪي انٽرنيٽ ۽ توهان جي ڊوائيس جي اشتهاري ID استعمال ڪن ٿا. Premium ۾ ڪو به اشتهار ناهي. اسڪرين ڪيپچر رڳو تڏهن محفوظ ٿين ٿا جڏهن توهان پاڻ شروع ڪريو، ۽ توهان جي فون کان ٻاهر رڳو تڏهن وڃن ٿا جڏهن توهان انهن کي شيئر ڪريو.</string>
+    <string name="footer_v2">توهان جي اسڪرين تي FeedBlock جيڪو ڏسي ٿو، اهو ڪڏهن به توهان جي فون کان ٻاهر نٿو وڃي.</string>
+    <string name="ad_privacy">اشتهارن جي پرائيويسي جا اختيار</string>
+
+    <string name="section_premium">Premium</string>
+    <string name="section_games">گيمز</string>
+    <string name="section_shopping">شاپنگ ۽ کاڌو</string>
+    <string name="f_shop_home_sub">تجويز ڪيل پراڊڪٽس لڪائي ٿو. ڳولا، ڪارٽ ۽ آرڊر اڃا به ڪم ڪن ٿا</string>
+    <string name="f_food_home_sub">تجويز ڪيل کاڌا ۽ آفرون لڪائي ٿو. ڳولا ۽ آرڊر اڃا به ڪم ڪن ٿا</string>
+    <string name="premium_title">FeedBlock Premium</string>
+    <string name="premium_pitch">ڪمزور ڏينهن ۾ به ڌيان قائم رکو.</string>
+    <string name="premium_feature_strict">سخت موڊ: ڪمزور گهڙيءَ ۾ به بلاڪ بند نٿا ڪري سگهجن</string>
+    <string name="premium_feature_exam">امتحان موڊ: پڙهائي جي ڪلاڪن ۾ گيمز ۽ اسٽريمنگ لاڪ، ۽ امتحان تائين ڏينهن جي ڳڻپ</string>
+    <string name="premium_feature_no_ads">ڪو به اشتهار نه</string>
+    <string name="premium_go">Premium وٺو</string>
+    <string name="premium_active">Premium فعال آهي</string>
+    <string name="premium_unavailable">خريداري تڏهن ٿي سگهندي جڏهن FeedBlock Google Play تان انسٽال ٿيل هجي.</string>
+    <string name="premium_yearly">سالياني</string>
+    <string name="premium_monthly">مهيناوار</string>
+    <string name="premium_lifetime">سڄي عمر لاءِ</string>
+    <string name="premium_tester">ٽيسٽر بلڊ: Premium ان لاڪ ڪريو</string>
+    <string name="premium_needed">Premium جو حصو</string>
+    <string name="cancel">منسوخ ڪريو</string>
+    <string name="ok">ٺيڪ آهي</string>
+
+    <string name="strict_title">سخت موڊ</string>
+    <string name="strict_sub">بلاڪ شامل ڪري سگهجن ٿا، پر هٽائي نٿا سگهجن</string>
+    <string name="strict_confirm_title">سخت موڊ آن ڪريو؟</string>
+    <string name="strict_confirm_body">جيستائين سخت موڊ آن آهي، توهان نه بلاڪ بند ڪري سگهو ٿا ۽ نه ئي امتحان موڊ بدلائي سگهو ٿا، ۽ ان کي بند ڪرڻ لاءِ 2 منٽ انتظار ڪرڻو پوندو.\n\nاهو رڳو FeedBlock اندر ڪم ڪري ٿو: Android جون پنهنجون Accessibility سيٽنگون توهان جي اختيار ۾ رهن ٿيون.</string>
+    <string name="strict_turn_on">آن ڪريو</string>
+    <string name="strict_request_off">سخت موڊ بند ڪريو</string>
+    <string name="strict_waiting">هڪ ڊگهو ساهه کڻو. توهان ان کي %1$d:%2$02d پوءِ بند ڪري سگهندا.</string>
+    <string name="strict_ready">سخت موڊ بند ڪرڻ لاءِ هي ٽائيپ ڪريو: %1$s</string>
+    <string name="strict_phrase">منهنجو ڌيان ٽٽي ويندو</string>
+    <string name="strict_confirm_off">بند ڪريو</string>
+    <string name="strict_keep">آن رهڻ ڏيو</string>
+    <string name="strict_locked">سخت موڊ سبب لاڪ ٿيل</string>
+
+    <string name="exam_title">امتحان موڊ</string>
+    <string name="exam_sub">پڙهائي جا ڪلاڪ، ڌيان ڀٽڪائيندڙ شيون لاڪ</string>
+    <string name="exam_name_hint">امتحان جو نالو، مثال طور SSC CGL</string>
+    <string name="exam_date">امتحان جي تاريخ</string>
+    <string name="exam_date_pick">تاريخ چونڊيو</string>
+    <string name="exam_hours">پڙهائي جا ڪلاڪ</string>
+    <string name="exam_days">ڏينهن</string>
+    <string name="exam_block_also">پڙهائي جي ڪلاڪن دوران هي به بلاڪ ڪريو</string>
+    <string name="exam_group_social">سوشل ايپس</string>
+    <string name="exam_group_short_video">شارٽ وڊيو ۽ ڊراما ايپس</string>
+    <string name="exam_group_streaming">اسٽريمنگ ايپس</string>
+    <string name="exam_group_games">گيمز</string>
+    <string name="exam_note">پڙهائي جي ڪلاڪن دوران هر فيڊ بلاڪ رهي ٿي. ليڪچرن لاءِ YouTube کليل رهي ٿو.</string>
+    <string name="exam_study_now">%1$s تائين پڙهائي جو وقت</string>
+    <string name="exam_day">اڄ امتحان آهي. توهان ڪري وٺندا!</string>
+    <plurals name="exam_countdown">
+        <item quantity="one">%2$s ۾ %1$d ڏينهن باقي</item>
+        <item quantity="other">%2$s ۾ %1$d ڏينهن باقي</item>
+    </plurals>
+    <string name="exam_your_exam">توهان جي امتحان</string>
+</resources>

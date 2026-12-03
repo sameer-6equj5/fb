@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Mode moine</string>
+    <string name="zen_sub">Seulement les appels et les messages. Toutes les autres applis restent fermées.</string>
+    <string name="zen_how_long">Pendant combien de temps ?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d minute</item>
+        <item quantity="many">%1$d minutes</item>
+        <item quantity="other">%1$d minutes</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d heure</item>
+        <item quantity="many">%1$d heures</item>
+        <item quantity="other">%1$d heures</item>
+    </plurals>
+    <string name="zen_until_off">Jusqu\'à ce que je le désactive</string>
+    <string name="zen_start">Lancer le mode moine</string>
+    <string name="zen_left">Mode moine · encore %1$s</string>
+    <string name="zen_on">Le mode moine est activé</string>
+    <string name="zen_end">Arrêter le mode moine</string>
+    <string name="zen_also_allow">Autoriser aussi</string>
+    <string name="zen_also_allow_hint">Par exemple Maps, une appli de paiement ou une appli pour réviser.</string>
+    <string name="zen_note">Les Paramètres, l\'écran d\'accueil, le clavier et les appels d\'urgence fonctionnent toujours.</string>
+    <string name="zen_toast">Mode moine : seulement les appels et les messages pour l\'instant</string>
+</resources>

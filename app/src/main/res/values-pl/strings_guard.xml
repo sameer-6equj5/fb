@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">Blokada aplikacji</string>
+    <string name="guard_body">Zamyka całe aplikacje bez Ułatwień dostępu, więc aplikacje bankowe i UPI dalej działają. Nie potrafi ukrywać Rolek ani Shorts.</string>
+    <string name="guard_step_usage">Zezwól na dostęp do danych o użyciu</string>
+    <string name="guard_step_overlay">Zezwól na wyświetlanie nad innymi aplikacjami</string>
+    <string name="guard_on">Włączona. Zablokowane aplikacje pozostają zamknięte, nawet przy wyłączonych Ułatwieniach dostępu.</string>
+    <string name="guard_standby">Gotowa. Przejmuje blokowanie, gdy Ułatwienia dostępu są wyłączone.</string>
+    <string name="guard_disclosure_title">Dostęp do danych o użyciu</string>
+    <string name="guard_disclosure_body">FeedBlock Lite sprawdza, która aplikacja jest teraz otwarta, aby zamknąć te zablokowane przez ciebie. Nie zapisuje historii aplikacji i nic nie opuszcza twojego telefonu.\n\nNa następnym ekranie znajdź FeedBlock Lite i zezwól na dostęp.</string>
+    <string name="guard_continue">Dalej</string>
+    <string name="guard_blocked_title">Zablokowano: %1$s</string>
+    <string name="guard_blocked_body">To twój wybór: ta aplikacja ma pozostać zamknięta.</string>
+    <string name="guard_go_home">Przejdź do ekranu głównego</string>
+    <string name="guard_channel">Blokada aplikacji</string>
+    <string name="guard_notification">Zablokowane aplikacje pozostają zamknięte</string>
+    <string name="guard_bank_hint">Aplikacje bankowe lub UPI nie otwierają się przy włączonych Ułatwieniach dostępu? Użyj zamiast tego opcji Blokada aplikacji poniżej: zamyka całe aplikacje bez Ułatwień dostępu.</string>
+    <string name="guard_need_engine">Najpierw włącz Ułatwienia dostępu lub opcję Blokada aplikacji.</string>
+</resources>

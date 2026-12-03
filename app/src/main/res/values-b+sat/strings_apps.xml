@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">ᱡᱚᱛᱚ ᱵᱟᱪᱷᱟᱣ ᱢᱮ</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">%1$d ᱮᱯ ᱵᱞᱚᱠ ᱢᱮ</item>
+        <item quantity="two">%1$d ᱮᱯ ᱵᱞᱚᱠ ᱢᱮ</item>
+        <item quantity="other">%1$d ᱮᱯ ᱵᱞᱚᱠ ᱢᱮ</item>
+    </plurals>
+    <string name="custom_block_all">ᱡᱚᱛᱚ ᱮᱯ ᱵᱞᱚᱠ ᱢᱮ</string>
+    <string name="custom_block_all_sub">ᱠᱚᱞ ᱟᱨ ᱢᱮᱥᱮᱡᱽ ᱵᱟᱦᱨᱮ ᱡᱚᱛᱚ ᱵᱚᱸᱫᱚ ᱦᱩᱭᱩᱜᱼᱟ</string>
+    <string name="custom_block_all_title">ᱡᱚᱛᱚ ᱮᱯ ᱵᱞᱚᱠ ᱢᱮ?</string>
+    <string name="custom_block_all_body">ᱡᱚᱛᱚ ᱮᱯ ᱡᱷᱤᱡᱽ ᱥᱟᱶ ᱜᱮ ᱵᱚᱸᱫᱚ ᱦᱩᱭᱩᱜᱼᱟ᱾ ᱠᱚᱞ, ᱢᱮᱥᱮᱡᱽ, ᱥᱮᱴᱤᱝ ᱟᱨ ᱠᱤᱵᱚᱨᱰ ᱠᱟᱹᱢᱤ ᱛᱟᱦᱮᱸᱱᱟ᱾ ᱡᱟᱦᱟᱸ ᱚᱠᱛᱚ ᱦᱚᱸ ᱱᱚᱸᱰᱮ ᱠᱷᱚᱱ ᱱᱚᱶᱟ ᱫᱚᱦᱲᱟ ᱵᱚᱫᱚᱞ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ᱾</string>
+    <string name="custom_block_all_confirm">ᱡᱚᱛᱚ ᱵᱞᱚᱠ ᱢᱮ</string>
+    <string name="custom_unblock_all">ᱡᱚᱛᱚ ᱟᱱᱵᱞᱚᱠ ᱢᱮ</string>
+    <string name="custom_unblock_all_title">ᱡᱚᱛᱚ ᱮᱯ ᱟᱱᱵᱞᱚᱠ ᱢᱮ?</string>
+    <string name="custom_unblock_all_body">ᱱᱚᱶᱟ ᱞᱤᱥᱴ ᱨᱮᱱᱟᱜ ᱡᱚᱛᱚ ᱮᱯ ᱫᱚᱦᱲᱟ ᱡᱷᱤᱡᱚᱜᱼᱟ, ᱟᱨ “ᱡᱚᱛᱚ ᱮᱯ ᱵᱞᱚᱠ ᱢᱮ” ᱦᱚᱛᱮᱛᱮ ᱵᱚᱸᱫᱚ ᱟᱠᱟᱱ ᱮᱯ ᱠᱚ ᱦᱚᱸ ᱡᱷᱤᱡᱚᱜᱼᱟ᱾</string>
+</resources>

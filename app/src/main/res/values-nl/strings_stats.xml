@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">Afgelopen 7 dagen</string>
+    <plurals name="stats_total">
+        <item quantity="one">%1$d keer gestopt</item>
+        <item quantity="other">%1$d keer gestopt</item>
+    </plurals>
+    <string name="stats_top">Vaakst gestopt</string>
+    <string name="stats_monk">Monnikmodus: %1$s</string>
+    <string name="stats_empty">Niets gestopt in de afgelopen 7 dagen.</string>
+    <string name="stats_private">Alleen op deze telefoon bewaard. Wordt nooit ergens naartoe gestuurd.</string>
+    <string name="stats_hide">Verbergen</string>
+    <string name="stats_reset">Resetten</string>
+    <string name="stats_hidden">Statistieken zijn verborgen</string>
+    <string name="stats_show">Tonen</string>
+    <string name="stats_reset_title">Statistieken resetten?</string>
+    <string name="stats_reset_body">Hiermee wis je je tellingen en je tijd in monnikmodus. Je blokkades blijven zoals ze zijn.</string>
+    <string name="stats_on_hidden">FeedBlock staat aan</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">Weekstatistieken, alleen op je telefoon bewaard</string>
+    <string name="premium_feature_monk">Monnikmodus: alleen bellen en berichten, alle andere apps blijven dicht</string>
+</resources>

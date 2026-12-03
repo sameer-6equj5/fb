@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">ધ્યાન ભટકાવતી ઍપ બંધ રાખો.</string>
+    <string name="lite_setup_title">શરૂ કરવા માટે બસ બે પગલાં</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="one">ઍપ આજે બંધ થઈ</item>
+        <item quantity="other">ઍપ આજે બંધ થઈ</item>
+    </plurals>
+    <string name="lite_keepalive_title">FeedBlock Lite ચાલુ રાખો</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite ચાલુ છે</string>
+    <string name="lite_strict_confirm_body">કડક મોડ ચાલુ હોય ત્યારે તમે બ્લૉક બંધ કરી શકતા નથી કે પરીક્ષા મોડ બદલી શકતા નથી, અને તેને બંધ કરવા 2 મિનિટ રાહ જોવી પડે છે.\n\nતે ફક્ત FeedBlock Liteની અંદર જ કામ કરે છે: Androidના પોતાના સેટિંગ તમારા નિયંત્રણમાં જ રહે છે.</string>
+</resources>

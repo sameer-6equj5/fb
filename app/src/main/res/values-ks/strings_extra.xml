@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">سٹیٹس تہٕ اپڈیٹ</string>
+    <string name="f_status_sub">کانٹیکٹن ہٕنٛدۍ سٹیٹس تہٕ چینل چھُ چھُپاوان۔ چیٹ تہٕ کال چھِ وۄنۍ تہِ کٲم کران</string>
+    <string name="shortcut_chats">چیٹ</string>
+    <string name="section_custom">تۄہٕنٛدۍ ایپ</string>
+    <string name="custom_intro">کانٛہہ تہِ بیٚیہِ ایپ پوٗرٕ پٲٹھۍ بلاک کٔرِو۔ یہِ چھُ مُژرنہٕ سٟتۍ بند گژھان۔</string>
+    <string name="custom_add">ایپ جوڑِو</string>
+    <string name="custom_search">ایپ ژھانڈِو</string>
+    <string name="custom_blocked_sub">پوٗرٕ پٲٹھۍ بلاک</string>
+    <string name="custom_remove">ہٹٲوِو</string>
+    <string name="custom_none_left">جوڑنہٕ خٲطرٕ چھُنہٕ کانٛہہ بیٚیہِ ایپ۔</string>
+    <string name="custom_note">سیٹنگز، فون ایپ تہٕ ہوم سکرین ہیٚکن نہٕ بلاک کرنہٕ یِتھ، اَمہِ کِنۍ ہیٚکِو تۄہۍ ہمیشہ پنُن فون استعمال کٔرِتھ۔</string>
+</resources>

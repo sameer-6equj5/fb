@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Alle auswählen</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">%1$d App blockieren</item>
+        <item quantity="other">%1$d Apps blockieren</item>
+    </plurals>
+    <string name="custom_block_all">Alle Apps blockieren</string>
+    <string name="custom_block_all_sub">Alles schließt sich, außer Anrufe und Nachrichten</string>
+    <string name="custom_block_all_title">Alle Apps blockieren?</string>
+    <string name="custom_block_all_body">Jede App wird beim Öffnen geschlossen. Anrufe, Nachrichten, Einstellungen und Tastatur funktionieren weiter. Du kannst das hier jederzeit rückgängig machen.</string>
+    <string name="custom_block_all_confirm">Alle blockieren</string>
+    <string name="custom_unblock_all">Alle freigeben</string>
+    <string name="custom_unblock_all_title">Alle Apps freigeben?</string>
+    <string name="custom_unblock_all_body">Jede App in dieser Liste lässt sich wieder öffnen, ebenso die Apps, die „Alle Apps blockieren“ ausgeschaltet hat.</string>
+</resources>

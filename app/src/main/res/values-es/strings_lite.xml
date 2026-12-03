@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">Mantén cerradas las apps que te distraen.</string>
+    <string name="lite_setup_title">Dos pasos para empezar</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="one">app detenida hoy</item>
+        <item quantity="many">apps detenidas hoy</item>
+        <item quantity="other">apps detenidas hoy</item>
+    </plurals>
+    <string name="lite_keepalive_title">Mantener FeedBlock Lite activo</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite está activado</string>
+    <string name="lite_strict_confirm_body">Mientras el modo estricto esté activado, no podrás desactivar bloqueos ni cambiar el modo examen, y para desactivarlo tendrás que esperar 2 minutos.\n\nSolo funciona dentro de FeedBlock Lite: los ajustes de Android siguen bajo tu control.</string>
+</resources>

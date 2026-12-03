@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Status &amp; Updates</string>
+    <string name="f_status_sub">सम्पर्काणां Status तथा Channels गोपयति। चैट् तथा कॉल् इदानीमपि कार्यं कुरुतः</string>
+    <string name="shortcut_chats">Chats</string>
+    <string name="section_custom">भवतः एप्स्</string>
+    <string name="custom_intro">अन्यत् किमपि एप् सम्पूर्णतया अवरुणद्धु। उद्घाटनमात्रेण तत् पिधीयते।</string>
+    <string name="custom_add">एप् योजयतु</string>
+    <string name="custom_search">एप्स् अन्विष्यतु</string>
+    <string name="custom_blocked_sub">सम्पूर्णतया अवरुद्धम्</string>
+    <string name="custom_remove">निष्कासयतु</string>
+    <string name="custom_none_left">योजयितुम् अन्यानि एप्स् न सन्ति।</string>
+    <string name="custom_note">समायोजनानि, दूरवाणी-एप् गृहपटलं च अवरोद्धुं न शक्यन्ते, अतः भवान् सर्वदा स्वदूरवाणीं प्रयोक्तुं शक्नोति।</string>
+</resources>

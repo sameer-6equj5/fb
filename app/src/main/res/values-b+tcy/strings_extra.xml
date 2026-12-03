@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">ಸ್ಟೇಟಸ್ ಬೊಕ್ಕ ಅಪ್‌ಡೇಟ್‌ಲು</string>
+    <string name="f_status_sub">ಕಾಂಟ್ಯಾಕ್ಟ್‌ಲೆನ ಸ್ಟೇಟಸ್ ಬೊಕ್ಕ ಚಾನೆಲ್‌ಲೆನ್ ದೆಂಗಾವುಂಡು. ಚಾಟ್ ಬೊಕ್ಕ ಕಾಲ್‌ಲು ನನಲಾ ಕೆಲಸ ಮಲ್ಪುಂಡು</string>
+    <string name="shortcut_chats">ಚಾಟ್‌ಲು</string>
+    <string name="section_custom">ಈರೆನ ಆ್ಯಪ್‌ಲು</string>
+    <string name="custom_intro">ಬೇತೆ ಓವು ಆ್ಯಪ್‌ನ್‌ಲಾ ಪೂರ್ತಿ ಬ್ಲಾಕ್ ಮಲ್ಪುಲೆ. ಓಪನ್ ಆಯಿನ ಕೂಡ್ಲೆ ಅವು ಬಂದ್ ಆಪುಂಡು.</string>
+    <string name="custom_add">ಆ್ಯಪ್ ಸೇರ್ಪಾಲೆ</string>
+    <string name="custom_search">ಆ್ಯಪ್‌ಲೆನ್ ನಾಡ್‌ಲೆ</string>
+    <string name="custom_blocked_sub">ಪೂರ್ತಿ ಬ್ಲಾಕ್ ಆತ್ಂಡ್</string>
+    <string name="custom_remove">ದೆಪ್ಪುಲೆ</string>
+    <string name="custom_none_left">ಸೇರ್ಪಾಯೆರೆ ಬೇತೆ ಆ್ಯಪ್‌ಲು ಇಜ್ಜಿ.</string>
+    <string name="custom_note">ಸೆಟ್ಟಿಂಗ್ಸ್, ಫೋನ್ ಆ್ಯಪ್ ಬೊಕ್ಕ ಹೋಮ್ ಸ್ಕ್ರೀನ್‌ನ್ ಬ್ಲಾಕ್ ಮಲ್ಪೆರೆ ಆಪುಜಿ; ಅಂಚಾದ್ ಈರೆನ ಫೋನ್ ಈರೆಗ್ ಏಪಲಾ ಲಾಕ್ ಆಪುಜಿ.</string>
+</resources>

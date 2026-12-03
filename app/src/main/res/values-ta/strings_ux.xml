@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="try_open">முயன்று பார்: %1$s-ஐத் திற</string>
+    <string name="capture_link">ஏதாவது தடுக்கப்படவில்லையா?</string>
+</resources>

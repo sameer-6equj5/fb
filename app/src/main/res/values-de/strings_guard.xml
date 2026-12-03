@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">App-Sperre</string>
+    <string name="guard_body">Schließt ganze Apps ohne Bedienungshilfen, damit Bank- und UPI-Apps weiter funktionieren. Reels oder Shorts kann sie nicht ausblenden.</string>
+    <string name="guard_step_usage">Nutzungsdatenzugriff erlauben</string>
+    <string name="guard_step_overlay">Über anderen Apps einblenden erlauben</string>
+    <string name="guard_on">An. Blockierte Apps bleiben geschlossen, auch wenn die Bedienungshilfen aus sind.</string>
+    <string name="guard_standby">Bereit. Übernimmt, sobald die Bedienungshilfen aus sind.</string>
+    <string name="guard_disclosure_title">Nutzungsdatenzugriff</string>
+    <string name="guard_disclosure_body">FeedBlock Lite prüft, welche App gerade offen ist, um die von dir blockierten Apps zu schließen. Es speichert keinen App-Verlauf, und nichts verlässt dein Smartphone.\n\nSuche auf dem nächsten Bildschirm FeedBlock Lite und erlaube den Zugriff.</string>
+    <string name="guard_continue">Weiter</string>
+    <string name="guard_blocked_title">%1$s ist blockiert</string>
+    <string name="guard_blocked_body">Du hast entschieden, diese App geschlossen zu halten.</string>
+    <string name="guard_go_home">Zum Startbildschirm</string>
+    <string name="guard_channel">App-Sperre</string>
+    <string name="guard_notification">Blockierte Apps bleiben geschlossen</string>
+    <string name="guard_bank_hint">Bank- oder UPI-Apps öffnen sich nicht, solange die Bedienungshilfen an sind? Nutze stattdessen unten die App-Sperre: Sie schließt ganze Apps ohne Bedienungshilfen.</string>
+    <string name="guard_need_engine">Aktiviere zuerst die Bedienungshilfen oder die App-Sperre.</string>
+</resources>

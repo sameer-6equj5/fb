@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">एप ब्लकिङ</string>
+    <string name="guard_body">Accessibility बिना नै पूरै एप बन्द गर्छ, ताकि बैंक र UPI एपहरू चलिरहून्। यसले Reels वा Shorts लुकाउन सक्दैन।</string>
+    <string name="guard_step_usage">Usage access को अनुमति दिनुहोस्</string>
+    <string name="guard_step_overlay">Display over other apps को अनुमति दिनुहोस्</string>
+    <string name="guard_on">अन छ। Accessibility अफ हुँदा पनि ब्लक गरिएका एपहरू बन्द रहन्छन्।</string>
+    <string name="guard_standby">तयार छ। Accessibility अफ हुनेबित्तिकै यसले काम सम्हाल्छ।</string>
+    <string name="guard_disclosure_title">Usage access</string>
+    <string name="guard_disclosure_body">तपाईंले ब्लक गरेका एपहरू बन्द गर्न FeedBlock Lite ले अहिले कुन एप खुलेको छ भनेर हेर्छ। यसले तपाईंको एप इतिहास राख्दैन, र केही पनि तपाईंको फोनबाट बाहिर जाँदैन।\n\nअर्को स्क्रिनमा FeedBlock Lite खोज्नुहोस् र अनुमति दिनुहोस्।</string>
+    <string name="guard_continue">जारी राख्नुहोस्</string>
+    <string name="guard_blocked_title">%1$s ब्लक गरिएको छ</string>
+    <string name="guard_blocked_body">तपाईंले यो एप बन्द राख्ने छनोट गर्नुभएको छ।</string>
+    <string name="guard_go_home">होम स्क्रिनमा जानुहोस्</string>
+    <string name="guard_channel">एप ब्लकिङ</string>
+    <string name="guard_notification">ब्लक गरिएका एपहरू बन्द राखिँदै छ</string>
+    <string name="guard_bank_hint">Accessibility अन हुँदा बैंक वा UPI एपहरू खुल्दैनन्? बरु तलको एप ब्लकिङ प्रयोग गर्नुहोस्: यसले Accessibility बिना पूरै एप बन्द गर्छ।</string>
+    <string name="guard_need_engine">पहिले Accessibility वा एप ब्लकिङ अन गर्नुहोस्।</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lite-only lines derived from this language's existing translations (no new translation). -->
+<resources>
+    <string name="lite_keepalive_title">FeedBlock Lite چلان تھٲوِو</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite چھُ آن</string>
+    <string name="lite_strict_confirm_body">ییلہِ تام سخت موڈ آن چھُ، تۄہۍ ہیٚکِو نہٕ بلاک بند کٔرِتھ یا امتحان موڈ بدلٲوِتھ، تہٕ اتھ بند کرنہٕ خٲطرٕ پَزِ 2 منٹ انتظار کرُن۔</string>
+</resources>

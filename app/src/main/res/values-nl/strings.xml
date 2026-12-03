@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tagline">Zoeken, niet scrollen.</string>
+    <string name="status_on">Aan</string>
+    <string name="status_off">Uit</string>
+    <plurals name="blocked_today">
+        <item quantity="one">feed vandaag geblokkeerd</item>
+        <item quantity="other">feeds vandaag geblokkeerd</item>
+    </plurals>
+    <string name="setup_title">Eén stap om te beginnen</string>
+    <string name="setup_body">Zoek FeedBlock op het volgende scherm en zet het aan.</string>
+    <string name="turn_on">Aanzetten</string>
+    <string name="help_show">Schakelaar grijs?</string>
+    <string name="help_hide">Hulp verbergen</string>
+    <string name="help_restricted">Android blokkeert dit voor apps die niet via de Play Store zijn geïnstalleerd. Zo sta je het toe:\n1. Tik hieronder op App-info openen\n2. Tik op ⋮ (rechtsboven) → Beperkte instellingen toestaan\n3. Kom terug en tik op Aanzetten</string>
+    <string name="open_app_info">App-info openen</string>
+    <string name="disclosure_title">Zo werkt FeedBlock</string>
+    <string name="agree_continue">Akkoord &amp; doorgaan</string>
+    <string name="not_now">Niet nu</string>
+
+    <string name="section_social">Social &amp; video</string>
+    <string name="section_short_video">Apps voor korte video\'s &amp; series</string>
+    <string name="section_streaming">Streaming</string>
+    <string name="section_tips">Handige instellingen in de apps zelf</string>
+    <string name="section_tools">Blokkeren verbeteren</string>
+    <string name="row_blocked">Geblokkeerd</string>
+    <string name="row_whole_app_blocked">Hele app geblokkeerd</string>
+    <string name="row_nothing_blocked">Niets geblokkeerd</string>
+    <string name="expand">Uitvouwen</string>
+    <string name="collapse">Samenvouwen</string>
+
+    <string name="tip_youtube_history">Zet je kijkgeschiedenis uit (Jij → Jouw gegevens in YouTube). YouTube stelt dan geen video\'s meer voor op Home.</string>
+    <string name="tip_youtube_autoplay">Zet Automatisch afspelen uit in de videospeler, zodat de volgende video niet vanzelf start.</string>
+    <string name="tip_instagram_following">Tik op het Instagram-logo → Volgend om alleen accounts te zien die je volgt, zonder suggesties.</string>
+    <string name="tip_netflix_autoplay">Profiel → Afspeelinstellingen: zet automatisch afspelen van previews en van de volgende aflevering uit.</string>
+
+    <string name="capture_title">Wordt iets niet geblokkeerd?</string>
+    <string name="capture_body">Slaat 3 minuten lang schermindelingen op, zodat er een regel kan worden toegevoegd. Korte labels zoals namen kunnen worden opgeslagen. Er verlaat niets je telefoon tenzij je op Delen tikt.</string>
+    <string name="capture_running">Opnemen · nog %1$d:%2$02d. Open de app en de schermen die geblokkeerd moeten worden.</string>
+    <string name="capture_start">Opname van 3 min starten</string>
+    <string name="capture_stop">Stoppen</string>
+    <string name="capture_share">%1$d delen</string>
+    <string name="capture_delete">Opnamen verwijderen</string>
+    <string name="capture_share_title">Opnamen delen</string>
+    <string name="capture_subject">Schermopnamen van FeedBlock</string>
+
+    <string name="cover_title">%1$s verborgen</string>
+    <string name="cover_body">Zoek wat je nodig hebt.</string>
+    <string name="cover_leave">%1$s verlaten</string>
+    <string name="toast_blocked">%1$s geblokkeerd</string>
+    <string name="toast_shortcut_missing">“%1$s” niet gevonden. Gebruik de knop in de app zelf.</string>
+
+    <string name="shortcut_search_in">Zoeken in %1$s</string>
+    <string name="shortcut_search">Zoeken</string>
+    <string name="shortcut_subscriptions">Abonnementen</string>
+    <string name="shortcut_messages">Berichten</string>
+    <string name="shortcut_my_netflix">Mijn Netflix</string>
+
+    <string name="f_whole_app">Hele app blokkeren</string>
+    <string name="f_whole_app_sub">%1$s gaat helemaal niet meer open</string>
+    <string name="f_tiktok_whole_sub">TikTok is één grote feed, dus het wordt helemaal geblokkeerd</string>
+    <string name="f_shorts">Shorts</string>
+    <string name="f_shorts_sub">De eindeloze feed met verticale video\'s</string>
+    <string name="f_home_suggestions">Suggesties op Home</string>
+    <string name="f_yt_home_sub">Verbergt de feed op Home. Zoeken en abonnementen werken nog</string>
+    <string name="f_reels">Reels</string>
+    <string name="f_ig_reels_sub">Reels die vrienden je in berichten sturen, gaan nog gewoon open</string>
+    <string name="f_home_feed">Homefeed</string>
+    <string name="f_ig_home_sub">Verbergt voorgestelde posts. Berichten en zoeken werken nog</string>
+    <string name="f_explore">Verkennen</string>
+    <string name="f_ig_explore_sub">Verbergt het raster. Zoeken werkt nog</string>
+    <string name="f_reels_video">Reels &amp; video</string>
+    <string name="f_fb_reels_sub">Korte video\'s en het tabblad Video</string>
+    <string name="f_news_feed">Nieuwsoverzicht</string>
+    <string name="f_fb_home_sub">Verbergt de feed. Zoeken werkt nog</string>
+    <string name="f_spotlight">Spotlight</string>
+    <string name="f_spotlight_sub">Chats en camera werken nog</string>
+    <string name="f_clips">Clips</string>
+    <string name="f_clips_sub">Het tabblad met korte verticale video\'s</string>
+    <string name="f_nf_home_sub">Verbergt de rijen. Zoeken en Mijn Netflix werken nog</string>
+    <string name="f_sub_short_dramas_videos">Korte video\'s en series</string>
+    <string name="f_sub_video_feed_live">Videofeed en live</string>
+    <string name="f_sub_short_drama">Afleveringen van korte series</string>
+    <string name="f_sub_live_calls">Nu vooral livegesprekken en chats</string>
+    <string name="f_sub_audio_rooms">Nu vooral live audioruimtes</string>
+</resources>

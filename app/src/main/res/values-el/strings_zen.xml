@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Λειτουργία μοναχού</string>
+    <string name="zen_sub">Μόνο κλήσεις και μηνύματα. Όλες οι άλλες εφαρμογές μένουν κλειστές.</string>
+    <string name="zen_how_long">Για πόση ώρα;</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d λεπτό</item>
+        <item quantity="other">%1$d λεπτά</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d ώρα</item>
+        <item quantity="other">%1$d ώρες</item>
+    </plurals>
+    <string name="zen_until_off">Μέχρι να την απενεργοποιήσω</string>
+    <string name="zen_start">Έναρξη λειτουργίας μοναχού</string>
+    <string name="zen_left">Λειτουργία μοναχού · απομένουν %1$s</string>
+    <string name="zen_on">Η λειτουργία μοναχού είναι ενεργή</string>
+    <string name="zen_end">Τερματισμός λειτουργίας μοναχού</string>
+    <string name="zen_also_allow">Να επιτρέπονται επίσης</string>
+    <string name="zen_also_allow_hint">Για παράδειγμα, Χάρτες, μια εφαρμογή πληρωμών ή μια εφαρμογή μελέτης.</string>
+    <string name="zen_note">Οι Ρυθμίσεις, η αρχική οθόνη, το πληκτρολόγιο και οι κλήσεις έκτακτης ανάγκης λειτουργούν πάντα.</string>
+    <string name="zen_toast">Λειτουργία μοναχού: μόνο κλήσεις και μηνύματα προς το παρόν</string>
+</resources>

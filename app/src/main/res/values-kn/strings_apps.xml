@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">ಎಲ್ಲವನ್ನೂ ಆಯ್ಕೆಮಾಡಿ</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">%1$d ಆ್ಯಪ್ ಬ್ಲಾಕ್ ಮಾಡಿ</item>
+        <item quantity="other">%1$d ಆ್ಯಪ್‌ಗಳನ್ನು ಬ್ಲಾಕ್ ಮಾಡಿ</item>
+    </plurals>
+    <string name="custom_block_all">ಎಲ್ಲಾ ಆ್ಯಪ್‌ಗಳನ್ನು ಬ್ಲಾಕ್ ಮಾಡಿ</string>
+    <string name="custom_block_all_sub">ಕರೆಗಳು ಮತ್ತು ಮೆಸೇಜ್‌ಗಳನ್ನು ಬಿಟ್ಟು ಎಲ್ಲವೂ ಮುಚ್ಚುತ್ತದೆ</string>
+    <string name="custom_block_all_title">ಎಲ್ಲಾ ಆ್ಯಪ್‌ಗಳನ್ನು ಬ್ಲಾಕ್ ಮಾಡಬೇಕೇ?</string>
+    <string name="custom_block_all_body">ಪ್ರತಿಯೊಂದು ಆ್ಯಪ್ ತೆರೆದ ತಕ್ಷಣ ಮುಚ್ಚುತ್ತದೆ. ಕರೆಗಳು, ಮೆಸೇಜ್‌ಗಳು, ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಮತ್ತು ಕೀಬೋರ್ಡ್ ಕೆಲಸ ಮಾಡುತ್ತಲೇ ಇರುತ್ತವೆ. ನೀವು ಯಾವಾಗ ಬೇಕಾದರೂ ಇಲ್ಲಿ ಇದನ್ನು ರದ್ದುಮಾಡಬಹುದು.</string>
+    <string name="custom_block_all_confirm">ಎಲ್ಲವನ್ನೂ ಬ್ಲಾಕ್ ಮಾಡಿ</string>
+    <string name="custom_unblock_all">ಎಲ್ಲವನ್ನೂ ಅನ್‌ಬ್ಲಾಕ್ ಮಾಡಿ</string>
+    <string name="custom_unblock_all_title">ಎಲ್ಲಾ ಆ್ಯಪ್‌ಗಳನ್ನು ಅನ್‌ಬ್ಲಾಕ್ ಮಾಡಬೇಕೇ?</string>
+    <string name="custom_unblock_all_body">ಈ ಪಟ್ಟಿಯಲ್ಲಿರುವ ಪ್ರತಿಯೊಂದು ಆ್ಯಪ್ ಮತ್ತೆ ತೆರೆಯುತ್ತದೆ, “ಎಲ್ಲಾ ಆ್ಯಪ್‌ಗಳನ್ನು ಬ್ಲಾಕ್ ಮಾಡಿ” ಆಫ್ ಮಾಡಿದ ಆ್ಯಪ್‌ಗಳೂ ತೆರೆಯುತ್ತವೆ.</string>
+</resources>

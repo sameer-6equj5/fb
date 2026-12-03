@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">Ultimi 7 giorni</string>
+    <plurals name="stats_total">
+        <item quantity="one">Fermato %1$d volta</item>
+        <item quantity="many">Fermato %1$d di volte</item>
+        <item quantity="other">Fermato %1$d volte</item>
+    </plurals>
+    <string name="stats_top">Fermati più spesso</string>
+    <string name="stats_monk">Modalità monaco: %1$s</string>
+    <string name="stats_empty">Nulla è stato fermato negli ultimi 7 giorni.</string>
+    <string name="stats_private">Salvate solo su questo telefono. Mai inviate altrove.</string>
+    <string name="stats_hide">Nascondi</string>
+    <string name="stats_reset">Azzera</string>
+    <string name="stats_hidden">Statistiche nascoste</string>
+    <string name="stats_show">Mostra</string>
+    <string name="stats_reset_title">Azzerare le statistiche?</string>
+    <string name="stats_reset_body">Così cancelli i conteggi e il tempo in modalità monaco. I tuoi blocchi restano come sono.</string>
+    <string name="stats_on_hidden">FeedBlock è attivo</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">Statistiche settimanali, salvate solo sul tuo telefono</string>
+    <string name="premium_feature_monk">Modalità monaco: solo chiamate e messaggi, tutte le altre app restano chiuse</string>
+</resources>

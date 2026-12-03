@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_description_v2">FeedBlock, öneri akışlarını gizlemek ve Shorts ile Reels\'i kapatmak için seçtiğiniz uygulamalardaki ekranların düzenini okur. Böylece kaydırmak yerine ihtiyacınız olanı ararsınız. Okudukları asla saklanmaz ve hiçbir yere gönderilmez.</string>
+    <string name="disclosure_body_v2">FeedBlock, akışları gizleyip Shorts ile Reels\'i kapatabilmek için Android\'in Erişilebilirlik hizmetiyle burada listelenen uygulamalardaki ekranların düzenini (ör. hangi sekmenin açık olduğunu) okur.\n\nEkranınızda okudukları asla saklanmaz ve hiçbir yere gönderilmez. Ücretsiz sürüm reklam gösterir; reklamlar interneti ve cihazınızın reklam kimliğini kullanır. Premium\'da reklam yoktur. Ekran kayıtları yalnızca siz başlattığınızda kaydedilir ve yalnızca paylaşırsanız telefonunuzdan çıkar.</string>
+    <string name="footer_v2">FeedBlock\'un ekranınızda gördükleri telefonunuzdan asla çıkmaz.</string>
+    <string name="ad_privacy">Reklam gizliliği seçenekleri</string>
+
+    <string name="section_premium">Premium</string>
+    <string name="section_games">Oyunlar</string>
+    <string name="section_shopping">Alışveriş ve yemek</string>
+    <string name="f_shop_home_sub">Önerilen ürünleri gizler. Arama, sepet ve siparişler çalışmaya devam eder</string>
+    <string name="f_food_home_sub">Önerilen yemekleri ve fırsatları gizler. Arama ve siparişler çalışmaya devam eder</string>
+    <string name="premium_title">FeedBlock Premium</string>
+    <string name="premium_pitch">Zor günlerde bile odağınızı koruyun.</string>
+    <string name="premium_feature_strict">Katı mod: engeller zayıf bir anınızda kapatılamaz</string>
+    <string name="premium_feature_exam">Sınav modu: oyunların ve yayın platformlarının kilitli olduğu çalışma saatleri ve sınav geri sayımı</string>
+    <string name="premium_feature_no_ads">Reklam yok</string>
+    <string name="premium_go">Premium\'a geç</string>
+    <string name="premium_active">Premium etkin</string>
+    <string name="premium_unavailable">Satın alma işlemleri, FeedBlock Google Play\'den yüklendiğinde çalışır.</string>
+    <string name="premium_yearly">Yıllık</string>
+    <string name="premium_monthly">Aylık</string>
+    <string name="premium_lifetime">Ömür boyu</string>
+    <string name="premium_tester">Test sürümü: Premium\'u aç</string>
+    <string name="premium_needed">Premium\'a dahil</string>
+    <string name="cancel">İptal</string>
+    <string name="ok">Tamam</string>
+
+    <string name="strict_title">Katı mod</string>
+    <string name="strict_sub">Engel eklenebilir ama kaldırılamaz</string>
+    <string name="strict_confirm_title">Katı mod açılsın mı?</string>
+    <string name="strict_confirm_body">Katı mod açıkken engelleri kapatamaz veya sınav modunu değiştiremezsiniz; kapatmak için de 2 dakika beklemeniz gerekir.\n\nYalnızca FeedBlock içinde çalışır: Android\'in Erişilebilirlik ayarları sizin kontrolünüzde kalır.</string>
+    <string name="strict_turn_on">Aç</string>
+    <string name="strict_request_off">Katı modu kapat</string>
+    <string name="strict_waiting">Derin bir nefes alın. %1$d:%2$02d sonra kapatabilirsiniz.</string>
+    <string name="strict_ready">Katı modu kapatmak için şunu yazın: %1$s</string>
+    <string name="strict_phrase">Odağımı kaybedeceğim</string>
+    <string name="strict_confirm_off">Kapat</string>
+    <string name="strict_keep">Açık kalsın</string>
+    <string name="strict_locked">Katı mod tarafından kilitlendi</string>
+
+    <string name="exam_title">Sınav modu</string>
+    <string name="exam_sub">Dikkat dağıtıcıların kilitli olduğu çalışma saatleri</string>
+    <string name="exam_name_hint">Sınav adı, ör. SSC CGL</string>
+    <string name="exam_date">Sınav tarihi</string>
+    <string name="exam_date_pick">Tarih seç</string>
+    <string name="exam_hours">Çalışma saatleri</string>
+    <string name="exam_days">Günler</string>
+    <string name="exam_block_also">Çalışma saatlerinde şunları da engelle</string>
+    <string name="exam_group_social">Sosyal medya uygulamaları</string>
+    <string name="exam_group_short_video">Kısa video ve dizi uygulamaları</string>
+    <string name="exam_group_streaming">Yayın uygulamaları</string>
+    <string name="exam_group_games">Oyunlar</string>
+    <string name="exam_note">Çalışma saatlerinde tüm akışlar engelli kalır. YouTube, dersler için açık kalır.</string>
+    <string name="exam_study_now">%1$s saatine kadar çalışma zamanı</string>
+    <string name="exam_day">Sınav günü. Başaracaksınız!</string>
+    <plurals name="exam_countdown">
+        <item quantity="one">%2$s için %1$d gün kaldı</item>
+        <item quantity="other">%2$s için %1$d gün kaldı</item>
+    </plurals>
+    <string name="exam_your_exam">Sınavınız</string>
+</resources>

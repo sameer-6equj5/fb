@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">ಗಮನ ಬೇರೆಡೆ ಸೆಳೆಯುವ ಆ್ಯಪ್‌ಗಳನ್ನು ಮುಚ್ಚಿಡಿ.</string>
+    <string name="lite_setup_title">ಆರಂಭಿಸಲು ಎರಡೇ ಹಂತ</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="one">ಆ್ಯಪ್ ಇಂದು ಬಂದ್ ಆಗಿದೆ</item>
+        <item quantity="other">ಆ್ಯಪ್‌ಗಳು ಇಂದು ಬಂದ್ ಆಗಿವೆ</item>
+    </plurals>
+    <string name="lite_keepalive_title">FeedBlock Lite ಚಾಲನೆಯಲ್ಲಿರಿಸಿ</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite ಆನ್ ಆಗಿದೆ</string>
+    <string name="lite_strict_confirm_body">ಸ್ಟ್ರಿಕ್ಟ್ ಮೋಡ್ ಆನ್ ಇರುವಾಗ ಬ್ಲಾಕ್‌ಗಳನ್ನು ಆಫ್ ಮಾಡಲು ಅಥವಾ ಪರೀಕ್ಷೆ ಮೋಡ್ ಬದಲಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ, ಮತ್ತು ಅದನ್ನು ಆಫ್ ಮಾಡಲು 2 ನಿಮಿಷ ಕಾಯಬೇಕು.\n\nಇದು FeedBlock Lite ಒಳಗೆ ಮಾತ್ರ ಕೆಲಸ ಮಾಡುತ್ತದೆ: Android ನ ಸ್ವಂತ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ನಿಮ್ಮ ನಿಯಂತ್ರಣದಲ್ಲೇ ಇರುತ್ತವೆ.</string>
+</resources>

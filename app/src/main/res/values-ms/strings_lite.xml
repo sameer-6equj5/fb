@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">Pastikan apl yang mengganggu kekal tertutup.</string>
+    <string name="lite_setup_title">Dua langkah untuk bermula</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="other">apl dihentikan hari ini</item>
+    </plurals>
+    <string name="lite_keepalive_title">Pastikan FeedBlock Lite terus berjalan</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite dihidupkan</string>
+    <string name="lite_strict_confirm_body">Semasa mod ketat hidup, anda tidak boleh mematikan sekatan atau menukar mod peperiksaan, dan untuk mematikannya anda perlu menunggu 2 minit.\n\nIa hanya berfungsi dalam FeedBlock Lite: tetapan Android sendiri kekal dalam kawalan anda.</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">تحديد الكل</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">حظر %1$d تطبيق</item>
+        <item quantity="zero">حظر %1$d تطبيق</item>
+        <item quantity="two">حظر %1$d تطبيقين</item>
+        <item quantity="few">حظر %1$d تطبيقات</item>
+        <item quantity="many">حظر %1$d تطبيقًا</item>
+        <item quantity="other">حظر %1$d تطبيق</item>
+    </plurals>
+    <string name="custom_block_all">حظر كل التطبيقات</string>
+    <string name="custom_block_all_sub">يُغلق كل شيء ما عدا المكالمات والرسائل</string>
+    <string name="custom_block_all_title">حظر كل التطبيقات؟</string>
+    <string name="custom_block_all_body">يُغلق كل تطبيق عند فتحه. تبقى المكالمات والرسائل والإعدادات ولوحة المفاتيح تعمل. يمكنك التراجع عن ذلك من هنا في أي وقت.</string>
+    <string name="custom_block_all_confirm">حظر الكل</string>
+    <string name="custom_unblock_all">إلغاء حظر الكل</string>
+    <string name="custom_unblock_all_title">إلغاء حظر كل التطبيقات؟</string>
+    <string name="custom_unblock_all_body">سيُفتح كل تطبيق في هذه القائمة من جديد، وكذلك التطبيقات التي أوقفها «حظر كل التطبيقات».</string>
+</resources>

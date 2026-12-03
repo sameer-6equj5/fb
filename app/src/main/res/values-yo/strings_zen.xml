@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Ipò Monk</string>
+    <string name="zen_sub">Ìpè àti ìfiránṣẹ́ nìkan. Gbogbo áàpù mìíràn wà ní pípadé.</string>
+    <string name="zen_how_long">Fún ìgbà wo?</string>
+    <plurals name="zen_minutes">
+        <item quantity="other">Ìṣẹ́jú %1$d</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="other">Wákàtí %1$d</item>
+    </plurals>
+    <string name="zen_until_off">Títí tí màá fi pa á</string>
+    <string name="zen_start">Bẹ̀rẹ̀ Ipò Monk</string>
+    <string name="zen_left">Ipò Monk · ó ku %1$s</string>
+    <string name="zen_on">Ipò Monk wà ní títàn</string>
+    <string name="zen_end">Parí Ipò Monk</string>
+    <string name="zen_also_allow">Tún gba àwọn wọ̀nyí láàyè</string>
+    <string name="zen_also_allow_hint">Fún àpẹẹrẹ Maps, áàpù ìsanwó tàbí áàpù ìkẹ́kọ̀ọ́.</string>
+    <string name="zen_note">Settings, ojú ìbòjú ilé, kííbọ́ọ̀dù àti ìpè pàjáwìrì máa ń ṣiṣẹ́ nígbà gbogbo.</string>
+    <string name="zen_toast">Ipò Monk: ìpè àti ìfiránṣẹ́ nìkan ní báyìí</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Režim mnícha</string>
+    <string name="zen_sub">Len hovory a správy. Všetky ostatné aplikácie zostávajú zatvorené.</string>
+    <string name="zen_how_long">Na ako dlho?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d minúta</item>
+        <item quantity="few">%1$d minúty</item>
+        <item quantity="many">%1$d minúty</item>
+        <item quantity="other">%1$d minút</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d hodina</item>
+        <item quantity="few">%1$d hodiny</item>
+        <item quantity="many">%1$d hodiny</item>
+        <item quantity="other">%1$d hodín</item>
+    </plurals>
+    <string name="zen_until_off">Kým ho nevypnem</string>
+    <string name="zen_start">Spustiť režim mnícha</string>
+    <string name="zen_left">Režim mnícha · zostáva %1$s</string>
+    <string name="zen_on">Režim mnícha je zapnutý</string>
+    <string name="zen_end">Ukončiť režim mnícha</string>
+    <string name="zen_also_allow">Povoliť aj</string>
+    <string name="zen_also_allow_hint">Napríklad Mapy, platobnú aplikáciu alebo aplikáciu na učenie.</string>
+    <string name="zen_note">Nastavenia, plocha, klávesnica a tiesňové volania fungujú vždy.</string>
+    <string name="zen_toast">Režim mnícha: teraz len hovory a správy</string>
+</resources>

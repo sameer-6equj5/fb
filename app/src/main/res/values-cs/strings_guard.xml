@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">Blokování aplikací</string>
+    <string name="guard_body">Zavírá celé aplikace bez Přístupnosti, takže bankovní a UPI aplikace dál fungují. Reels ani Shorts skrýt neumí.</string>
+    <string name="guard_step_usage">Povolit přístup k údajům o využití</string>
+    <string name="guard_step_overlay">Povolit zobrazení přes ostatní aplikace</string>
+    <string name="guard_on">Zapnuto. Zablokované aplikace zůstanou zavřené, i když je Přístupnost vypnutá.</string>
+    <string name="guard_standby">Připraveno. Převezme blokování, kdykoli je Přístupnost vypnutá.</string>
+    <string name="guard_disclosure_title">Přístup k údajům o využití</string>
+    <string name="guard_disclosure_body">FeedBlock Lite zjišťuje, která aplikace je právě otevřená, aby zavřel ty, které jste zablokovali. Neukládá historii aplikací a nic neopustí váš telefon.\n\nNa další obrazovce najděte FeedBlock Lite a povolte mu přístup.</string>
+    <string name="guard_continue">Pokračovat</string>
+    <string name="guard_blocked_title">Zablokováno: %1$s</string>
+    <string name="guard_blocked_body">Tuto aplikaci jste se rozhodli nechat zavřenou.</string>
+    <string name="guard_go_home">Přejít na domovskou obrazovku</string>
+    <string name="guard_channel">Blokování aplikací</string>
+    <string name="guard_notification">Zablokované aplikace zůstávají zavřené</string>
+    <string name="guard_bank_hint">Bankovní nebo UPI aplikace se neotevřou, když je zapnutá Přístupnost? Použijte místo toho funkci Blokování aplikací níže: zavírá celé aplikace bez Přístupnosti.</string>
+    <string name="guard_need_engine">Nejdřív zapněte Přístupnost nebo funkci Blokování aplikací.</string>
+</resources>

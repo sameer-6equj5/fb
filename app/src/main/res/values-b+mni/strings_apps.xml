@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">পুম্নমক খনবা</string>
+    <plurals name="custom_block_n">
+        <item quantity="other">এপ %1$d ব্লক তৌবা</item>
+    </plurals>
+    <string name="custom_block_all">এপ পুম্নমক ব্লক তৌবা</string>
+    <string name="custom_block_all_sub">কোল অমসুং মেসেজ নত্তনা পুম্নমক থিংজিনগনি</string>
+    <string name="custom_block_all_title">এপ পুম্নমক ব্লক তৌগদ্রা?</string>
+    <string name="custom_block_all_body">এপ খুদিংমক হাংদোকপা মতমদা থিংজিনগনি। কোল, মেসেজ, সেটিংস অমসুং কিবোর্ড হৌজিকসু থবক তৌরি। নহাক্না মতম খুদিংদা মফম অসিদগী মসি হন্না হোংদোকপা ঙম্মি।</string>
+    <string name="custom_block_all_confirm">পুম্নমক ব্লক তৌবা</string>
+    <string name="custom_unblock_all">পুম্নমক আনব্লক তৌবা</string>
+    <string name="custom_unblock_all_title">এপ পুম্নমক আনব্লক তৌগদ্রা?</string>
+    <string name="custom_unblock_all_body">লিস্ট অসিগী এপ খুদিংমক হন্না হাংদোকপা ঙমগনি, অমসুং “এপ পুম্নমক ব্লক তৌবা”না থিংখিবা এপশিংসু হাংদোকপা ঙমগনি।</string>
+</resources>

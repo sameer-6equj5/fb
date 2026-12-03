@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Állapot és újdonságok</string>
+    <string name="f_status_sub">Elrejti a névjegyek állapotait és a csatornákat. A csevegések és a hívások továbbra is működnek</string>
+    <string name="shortcut_chats">Csevegések</string>
+    <string name="section_custom">Alkalmazásaid</string>
+    <string name="custom_intro">Tilts le teljesen bármilyen más alkalmazást. Amint megnyílik, be is zárul.</string>
+    <string name="custom_add">Alkalmazás hozzáadása</string>
+    <string name="custom_search">Alkalmazások keresése</string>
+    <string name="custom_blocked_sub">Teljesen letiltva</string>
+    <string name="custom_remove">Eltávolítás</string>
+    <string name="custom_none_left">Nincs több hozzáadható alkalmazás.</string>
+    <string name="custom_note">A Beállítások, a Telefon alkalmazás és a kezdőképernyő nem tiltható le, így sosem zárod ki magad a telefonodból.</string>
+</resources>

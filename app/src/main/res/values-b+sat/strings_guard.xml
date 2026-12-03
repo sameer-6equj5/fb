@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">ᱮᱯ ᱵᱞᱚᱠ</string>
+    <string name="guard_body">Accessibility ᱵᱤᱱᱟ ᱜᱚᱴᱟ ᱮᱯ ᱵᱚᱸᱫᱚᱭᱟ, ᱡᱮᱢᱚᱱ ᱵᱮᱸᱠ ᱟᱨ UPI ᱮᱯ ᱠᱚ ᱠᱟᱹᱢᱤ ᱛᱟᱦᱮᱸᱱᱟ᱾ ᱱᱚᱶᱟ ᱫᱚ Reels ᱥᱮ Shorts ᱩᱠᱩ ᱵᱟᱝ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ᱾</string>
+    <string name="guard_step_usage">Usage access ᱦᱩᱠᱩᱢ ᱮᱢ ᱢᱮ</string>
+    <string name="guard_step_overlay">Display over other apps ᱦᱩᱠᱩᱢ ᱮᱢ ᱢᱮ</string>
+    <string name="guard_on">ᱪᱟᱹᱞᱩ᱾ Accessibility ᱵᱚᱸᱫᱚ ᱛᱟᱦᱮᱸᱱ ᱦᱚᱸ ᱵᱞᱚᱠ ᱮᱯ ᱠᱚ ᱵᱚᱸᱫᱚ ᱜᱮ ᱛᱟᱦᱮᱸᱱᱟ᱾</string>
+    <string name="guard_standby">ᱛᱮᱭᱟᱨ᱾ Accessibility ᱵᱚᱸᱫᱚ ᱦᱩᱭ ᱠᱷᱟᱱ ᱱᱚᱶᱟ ᱠᱟᱹᱢᱤ ᱦᱟᱛᱟᱣᱟ᱾</string>
+    <string name="guard_disclosure_title">Usage access</string>
+    <string name="guard_disclosure_body">ᱟᱢᱟᱜ ᱵᱞᱚᱠ ᱮᱯ ᱠᱚ ᱵᱚᱸᱫᱚ ᱞᱟᱹᱜᱤᱫ FeedBlock Lite ᱱᱤᱛᱚᱜ ᱚᱠᱟ ᱮᱯ ᱡᱷᱤᱡᱽ ᱢᱮᱱᱟᱜᱼᱟ ᱚᱱᱟ ᱧᱮᱞᱟ᱾ ᱱᱚᱶᱟ ᱫᱚ ᱟᱢᱟᱜ ᱮᱯ ᱦᱤᱥᱴᱨᱤ ᱵᱟᱝ ᱫᱚᱦᱚᱭᱟ, ᱟᱨ ᱡᱟᱦᱟᱱᱟᱜ ᱦᱚᱸ ᱟᱢᱟᱜ ᱯᱷᱚᱱ ᱠᱷᱚᱱ ᱵᱟᱦᱨᱮ ᱵᱟᱝ ᱪᱟᱞᱟᱜᱼᱟ᱾\n\nᱤᱱᱟᱹ ᱛᱟᱭᱚᱢ ᱥᱠᱨᱤᱱ ᱨᱮ FeedBlock Lite ᱥᱮᱸᱫᱽᱨᱟ ᱠᱟᱛᱮ ᱦᱩᱠᱩᱢ ᱮᱢ ᱢᱮ᱾</string>
+    <string name="guard_continue">ᱞᱮᱛᱟᱲ</string>
+    <string name="guard_blocked_title">%1$s ᱵᱞᱚᱠ ᱟᱠᱟᱱᱟ</string>
+    <string name="guard_blocked_body">ᱱᱚᱶᱟ ᱮᱯ ᱵᱚᱸᱫᱚ ᱫᱚᱦᱚ ᱞᱟᱹᱜᱤᱫ ᱟᱢ ᱜᱮ ᱵᱟᱪᱷᱟᱣ ᱟᱠᱟᱫᱟᱢ᱾</string>
+    <string name="guard_go_home">ᱦᱚᱢ ᱥᱠᱨᱤᱱ ᱛᱮ ᱪᱟᱞᱟᱜ ᱢᱮ</string>
+    <string name="guard_channel">ᱮᱯ ᱵᱞᱚᱠ</string>
+    <string name="guard_notification">ᱵᱞᱚᱠ ᱮᱯ ᱠᱚ ᱵᱚᱸᱫᱚ ᱫᱚᱦᱚ ᱠᱟᱱᱟ</string>
+    <string name="guard_bank_hint">Accessibility ᱪᱟᱹᱞᱩ ᱛᱟᱦᱮᱸᱱ ᱚᱠᱛᱚ ᱵᱮᱸᱠ ᱥᱮ UPI ᱮᱯ ᱵᱟᱝ ᱡᱷᱤᱡᱚᱜ ᱠᱟᱱᱟ? ᱚᱱᱟ ᱵᱚᱫᱚᱞ ᱞᱟᱛᱟᱨ ᱨᱮᱱᱟᱜ ᱮᱯ ᱵᱞᱚᱠ ᱵᱮᱵᱷᱟᱨ ᱢᱮ: ᱱᱚᱶᱟ Accessibility ᱵᱤᱱᱟ ᱜᱚᱴᱟ ᱮᱯ ᱵᱚᱸᱫᱚᱭᱟ᱾</string>
+    <string name="guard_need_engine">ᱢᱟᱲᱟᱝ ᱛᱮ Accessibility ᱥᱮ ᱮᱯ ᱵᱞᱚᱠ ᱪᱟᱹᱞᱩ ᱢᱮ᱾</string>
+</resources>

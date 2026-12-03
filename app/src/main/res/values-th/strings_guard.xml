@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">การบล็อกแอป</string>
+    <string name="guard_body">ปิดทั้งแอปได้โดยไม่ต้องใช้การช่วยเหลือพิเศษ แอปธนาคารและแอป UPI จึงยังใช้งานได้ แต่ซ่อน Reels หรือ Shorts ไม่ได้</string>
+    <string name="guard_step_usage">อนุญาตการเข้าถึงการใช้งาน</string>
+    <string name="guard_step_overlay">อนุญาตการแสดงทับแอปอื่น</string>
+    <string name="guard_on">เปิดอยู่ แอปที่บล็อกไว้จะปิดอยู่เสมอ แม้การช่วยเหลือพิเศษจะปิดอยู่</string>
+    <string name="guard_standby">พร้อมแล้ว จะทำงานแทนเมื่อการช่วยเหลือพิเศษปิดอยู่</string>
+    <string name="guard_disclosure_title">การเข้าถึงการใช้งาน</string>
+    <string name="guard_disclosure_body">FeedBlock Lite จะตรวจดูว่าตอนนี้แอปไหนเปิดอยู่ เพื่อปิดแอปที่คุณบล็อกไว้ โดยไม่เก็บประวัติการใช้แอปของคุณ และไม่มีข้อมูลใดออกจากโทรศัพท์ของคุณ\n\nในหน้าจอถัดไป ให้หา FeedBlock Lite แล้วอนุญาต</string>
+    <string name="guard_continue">ดำเนินการต่อ</string>
+    <string name="guard_blocked_title">%1$s ถูกบล็อกอยู่</string>
+    <string name="guard_blocked_body">คุณเลือกให้แอปนี้ปิดไว้</string>
+    <string name="guard_go_home">ไปที่หน้าจอหลัก</string>
+    <string name="guard_channel">การบล็อกแอป</string>
+    <string name="guard_notification">คอยปิดแอปที่บล็อกไว้</string>
+    <string name="guard_bank_hint">แอปธนาคารหรือแอป UPI เปิดไม่ได้ขณะเปิดการช่วยเหลือพิเศษใช่ไหม ใช้การบล็อกแอปด้านล่างแทน ซึ่งปิดทั้งแอปได้โดยไม่ต้องใช้การช่วยเหลือพิเศษ</string>
+    <string name="guard_need_engine">เปิดการช่วยเหลือพิเศษหรือการบล็อกแอปก่อน</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">Gardez fermées les applis qui vous distraient.</string>
+    <string name="lite_setup_title">Deux étapes pour commencer</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="one">appli arrêtée aujourd\'hui</item>
+        <item quantity="many">applis arrêtées aujourd\'hui</item>
+        <item quantity="other">applis arrêtées aujourd\'hui</item>
+    </plurals>
+    <string name="lite_keepalive_title">Garder FeedBlock Lite actif</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite est activé</string>
+    <string name="lite_strict_confirm_body">Tant que le mode strict est activé, vous ne pouvez ni désactiver les blocages ni modifier le mode examen, et pour le désactiver il faut attendre 2 minutes.\n\nIl agit uniquement dans FeedBlock Lite : les paramètres d\'Android restent sous votre contrôle.</string>
+</resources>

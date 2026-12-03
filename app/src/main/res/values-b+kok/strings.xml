@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tagline">सोदात, स्क्रोल करूं नाकात.</string>
+    <string name="status_on">चालू</string>
+    <string name="status_off">बंद</string>
+    <plurals name="blocked_today">
+        <item quantity="one">फीड आयज ब्लॉक जालो</item>
+        <item quantity="other">फीड आयज ब्लॉक जाले</item>
+    </plurals>
+    <string name="setup_title">सुरू करपाक फकत एक पावल</string>
+    <string name="setup_body">फुडल्या स्क्रीनार FeedBlock सोदून तें चालू करात.</string>
+    <string name="turn_on">चालू करात</string>
+    <string name="help_show">स्विच ग्रे जाला?</string>
+    <string name="help_hide">मदत लिपयात</string>
+    <string name="help_restricted">Play Store भायल्यान इन्स्टॉल केल्ल्या ॲपांखातीर Android हें आडायता. परवानगी दिवपाक:\n1. सकयल “ॲप माहिती उगडात” हाचेर टॅप करात\n2. ⋮ (वयर उजवे वटेन) → “Allow restricted settings” हाचेर टॅप करात\n3. परत येवन “चालू करात” हाचेर टॅप करात</string>
+    <string name="open_app_info">ॲप माहिती उगडात</string>
+    <string name="disclosure_title">FeedBlock कशें काम करता</string>
+    <string name="agree_continue">मान्य, फुडें वचात</string>
+    <string name="not_now">आतां न्हय</string>
+
+    <string name="section_social">सोशल आनी व्हिडिओ</string>
+    <string name="section_short_video">शॉर्ट व्हिडिओ आनी ड्रामा ॲप</string>
+    <string name="section_streaming">स्ट्रीमिंग</string>
+    <string name="section_tips">ॲपांतल्यो उपयोगी सेटिंग्स</string>
+    <string name="section_tools">ब्लॉकिंग सुदारात</string>
+    <string name="row_blocked">ब्लॉक केलां</string>
+    <string name="row_whole_app_blocked">पुराय ॲप ब्लॉक केलां</string>
+    <string name="row_nothing_blocked">कांयच ब्लॉक केलां ना</string>
+    <string name="expand">विस्तार करात</string>
+    <string name="collapse">ल्हान करात</string>
+
+    <string name="tip_youtube_history">पळोवपाचो इतिहास बंद करात (YouTube मदीं You → Your data). मागीर YouTube Home पानार व्हिडिओ सुचोवप बंद करता.</string>
+    <string name="tip_youtube_autoplay">व्हिडिओ प्लेयरांत Autoplay बंद करात, म्हणजे फुडलो व्हिडिओ आपसूक सुरू जावचो ना.</string>
+    <string name="tip_instagram_following">Instagram लोगो → Following हाचेर टॅप करात, म्हणजे खंयच्याच सुचोवण्यां बगर फकत तुमी फॉलो करतात तीं खातीं दिसतलीं.</string>
+    <string name="tip_netflix_autoplay">Profile → Playback settings: प्रीव्ह्यू आनी फुडल्या एपिसोडाचो ऑटोप्ले बंद करात.</string>
+
+    <string name="capture_title">कितें तरी ब्लॉक जावंक ना?</string>
+    <string name="capture_body">3 मिनटां मेरेन स्क्रीन लेआउट सांठयता, म्हणजे नेम जोडूंक मेळटलो. नांवां सारकीं ल्हान लेबलां सांठयलीं वचूंक शकतात. तुमी “शेअर करात” हाचेर टॅप करीनात तोमेरेन कांयच तुमच्या फोना भायर वचना.</string>
+    <string name="capture_running">कॅप्चर चालू आसा · %1$d:%2$02d उरल्यात. ॲप आनी ब्लॉक जावंक जाय त्यो स्क्रीन उगडात.</string>
+    <string name="capture_start">3 मिनटांचें कॅप्चर सुरू करात</string>
+    <string name="capture_stop">थांबयात</string>
+    <string name="capture_share">%1$d शेअर करात</string>
+    <string name="capture_delete">कॅप्चर काडून उडयात</string>
+    <string name="capture_share_title">कॅप्चर शेअर करात</string>
+    <string name="capture_subject">FeedBlock स्क्रीन कॅप्चर</string>
+
+    <string name="cover_title">%1$s लिपयलां</string>
+    <string name="cover_body">तुमकां जें जाय तें सोदात.</string>
+    <string name="cover_leave">%1$s सोडात</string>
+    <string name="toast_blocked">%1$s ब्लॉक केलां</string>
+    <string name="toast_shortcut_missing">%1$s मेळूंक ना. ॲपाचें स्वताचें बटण वापरात.</string>
+
+    <string name="shortcut_search_in">%1$s मदीं सोदात</string>
+    <string name="shortcut_search">सोद</string>
+    <string name="shortcut_subscriptions">Subscriptions</string>
+    <string name="shortcut_messages">संदेश</string>
+    <string name="shortcut_my_netflix">My Netflix</string>
+
+    <string name="f_whole_app">पुराय ॲप ब्लॉक करात</string>
+    <string name="f_whole_app_sub">%1$s मुळींच उगडूंक मेळचें ना</string>
+    <string name="f_tiktok_whole_sub">TikTok पुराय फीडूच आसा, देखून तें पुरायपणान ब्लॉक केलां</string>
+    <string name="f_shorts">Shorts</string>
+    <string name="f_shorts_sub">केन्नाच सोंपना असो उबो व्हिडिओ फीड</string>
+    <string name="f_home_suggestions">Home वयल्यो सुचोवण्यो</string>
+    <string name="f_yt_home_sub">Home फीड लिपयता. सोद आनी Subscriptions अजून चलतात</string>
+    <string name="f_reels">Reels</string>
+    <string name="f_ig_reels_sub">इश्टांनी DM त धाडिल्ले Reels अजून उगडटात</string>
+    <string name="f_home_feed">Home फीड</string>
+    <string name="f_ig_home_sub">सुचयल्लीं पोस्टां लिपयता. संदेश आनी सोद अजून चलतात</string>
+    <string name="f_explore">Explore</string>
+    <string name="f_ig_explore_sub">ग्रिड लिपयता. सोद अजून चलता</string>
+    <string name="f_reels_video">Reels आनी व्हिडिओ</string>
+    <string name="f_fb_reels_sub">ल्हान व्हिडिओ आनी व्हिडिओ टॅब</string>
+    <string name="f_news_feed">News Feed</string>
+    <string name="f_fb_home_sub">फीड लिपयता. सोद अजून चलता</string>
+    <string name="f_spotlight">Spotlight</string>
+    <string name="f_spotlight_sub">चॅट आनी कॅमेरा अजून चलतात</string>
+    <string name="f_clips">Clips</string>
+    <string name="f_clips_sub">उबी शॉर्ट-व्हिडिओ टॅब</string>
+    <string name="f_nf_home_sub">वळी लिपयता. सोद आनी My Netflix अजून चलतात</string>
+    <string name="f_sub_short_dramas_videos">ल्हान व्हिडिओ आनी ड्रामा</string>
+    <string name="f_sub_video_feed_live">व्हिडिओ फीड आनी लायव्ह</string>
+    <string name="f_sub_short_drama">ल्हान ड्रामाचे एपिसोड</string>
+    <string name="f_sub_live_calls">आतां चडशे लायव्ह कॉल आनी चॅट</string>
+    <string name="f_sub_audio_rooms">आतां चडशे लायव्ह ऑडियो रूम</string>
+</resources>

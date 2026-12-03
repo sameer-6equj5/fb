@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">過去7日間</string>
+    <plurals name="stats_total">
+        <item quantity="other">%1$d回ストップ</item>
+    </plurals>
+    <string name="stats_top">ストップが多かったもの</string>
+    <string name="stats_monk">モンクモード: %1$s</string>
+    <string name="stats_empty">過去7日間にストップしたものはありません。</string>
+    <string name="stats_private">このスマートフォンにのみ保存され、外部に送信されることはありません。</string>
+    <string name="stats_hide">非表示</string>
+    <string name="stats_reset">リセット</string>
+    <string name="stats_hidden">統計は非表示です</string>
+    <string name="stats_show">表示</string>
+    <string name="stats_reset_title">統計をリセットしますか？</string>
+    <string name="stats_reset_body">カウントとモンクモードの時間が消去されます。ブロック設定はそのまま残ります。</string>
+    <string name="stats_on_hidden">FeedBlock はオンです</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">週間の統計（スマートフォンにのみ保存）</string>
+    <string name="premium_feature_monk">モンクモード: 通話とメッセージだけ。ほかのアプリはすべて閉じたままになります</string>
+</resources>

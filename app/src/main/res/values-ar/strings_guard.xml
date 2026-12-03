@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">حظر التطبيقات</string>
+    <string name="guard_body">يغلق التطبيقات بالكامل دون سهولة الاستخدام، لتظل تطبيقات البنوك وUPI تعمل. لا يمكنه إخفاء ريلز أو Shorts.</string>
+    <string name="guard_step_usage">السماح بالوصول إلى بيانات الاستخدام</string>
+    <string name="guard_step_overlay">السماح بالظهور فوق التطبيقات الأخرى</string>
+    <string name="guard_on">مفعّل. تبقى التطبيقات المحظورة مغلقة حتى عند إيقاف سهولة الاستخدام.</string>
+    <string name="guard_standby">جاهز. يتولى الحظر كلما كانت سهولة الاستخدام متوقفة.</string>
+    <string name="guard_disclosure_title">الوصول إلى بيانات الاستخدام</string>
+    <string name="guard_disclosure_body">يتحقق FeedBlock Lite من التطبيق المفتوح الآن، ليغلق التطبيقات التي حظرتها. لا يحتفظ بسجل تطبيقاتك، ولا يخرج أي شيء من هاتفك.\n\nفي الشاشة التالية، ابحث عن FeedBlock Lite واسمح له.</string>
+    <string name="guard_continue">متابعة</string>
+    <string name="guard_blocked_title">تم حظر %1$s</string>
+    <string name="guard_blocked_body">اخترت أن يبقى هذا التطبيق مغلقًا.</string>
+    <string name="guard_go_home">الانتقال إلى الشاشة الرئيسية</string>
+    <string name="guard_channel">حظر التطبيقات</string>
+    <string name="guard_notification">إبقاء التطبيقات المحظورة مغلقة</string>
+    <string name="guard_bank_hint">لا تفتح تطبيقات البنوك أو UPI أثناء تفعيل سهولة الاستخدام؟ استخدم حظر التطبيقات أدناه بدلًا من ذلك: فهو يغلق التطبيقات بالكامل دون سهولة الاستخدام.</string>
+    <string name="guard_need_engine">فعّل سهولة الاستخدام أو حظر التطبيقات أولًا.</string>
+</resources>

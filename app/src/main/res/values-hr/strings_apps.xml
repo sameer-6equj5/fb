@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Odaberi sve</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">Blokiraj %1$d aplikaciju</item>
+        <item quantity="few">Blokiraj %1$d aplikacije</item>
+        <item quantity="other">Blokiraj %1$d aplikacija</item>
+    </plurals>
+    <string name="custom_block_all">Blokiraj sve aplikacije</string>
+    <string name="custom_block_all_sub">Sve se zatvara osim poziva i SMS-ova</string>
+    <string name="custom_block_all_title">Blokirati sve aplikacije?</string>
+    <string name="custom_block_all_body">Svaka aplikacija zatvara se čim se otvori. Pozivi, poruke, Postavke i tipkovnica i dalje rade. Ovo ovdje možeš poništiti u bilo kojem trenutku.</string>
+    <string name="custom_block_all_confirm">Blokiraj sve</string>
+    <string name="custom_unblock_all">Deblokiraj sve</string>
+    <string name="custom_unblock_all_title">Deblokirati sve aplikacije?</string>
+    <string name="custom_unblock_all_body">Sve aplikacije s ovog popisa ponovno će se otvarati, kao i aplikacije koje je isključila opcija Blokiraj sve aplikacije.</string>
+</resources>

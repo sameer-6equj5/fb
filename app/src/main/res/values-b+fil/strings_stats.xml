@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">Huling 7 araw</string>
+    <plurals name="stats_total">
+        <item quantity="one">Napigilan nang %1$d beses</item>
+        <item quantity="other">Napigilan nang %1$d beses</item>
+    </plurals>
+    <string name="stats_top">Pinakamadalas napigilan</string>
+    <string name="stats_monk">Monk mode: %1$s</string>
+    <string name="stats_empty">Walang napigilan sa huling 7 araw.</string>
+    <string name="stats_private">Nasa phone na ito lang. Hindi kailanman ipinapadala kahit saan.</string>
+    <string name="stats_hide">Itago</string>
+    <string name="stats_reset">I-reset</string>
+    <string name="stats_hidden">Nakatago ang stats</string>
+    <string name="stats_show">Ipakita</string>
+    <string name="stats_reset_title">I-reset ang stats?</string>
+    <string name="stats_reset_body">Buburahin nito ang mga bilang mo at ang oras sa Monk mode. Mananatili ang mga block mo.</string>
+    <string name="stats_on_hidden">Naka-on ang FeedBlock</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">Lingguhang stats, nasa phone mo lang</string>
+    <string name="premium_feature_monk">Monk mode: mga tawag at mensahe lang, nakasara ang lahat ng ibang app</string>
+</resources>

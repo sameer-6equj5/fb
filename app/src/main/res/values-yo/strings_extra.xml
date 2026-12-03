@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Status àti Updates</string>
+    <string name="f_status_sub">Ó ń fi Status àwọn olùbásọ̀rọ̀ rẹ àti àwọn ìkànnì pamọ́. Ìtàkùrọ̀sọ àti ìpè ṣì ń ṣiṣẹ́</string>
+    <string name="shortcut_chats">Àwọn ìtàkùrọ̀sọ</string>
+    <string name="section_custom">Àwọn áàpù rẹ</string>
+    <string name="custom_intro">Dènà áàpù mìíràn èyíkéyìí pátápátá. Yóò pa dé ní kété tó bá ṣí.</string>
+    <string name="custom_add">Fi áàpù kún un</string>
+    <string name="custom_search">Wá áàpù</string>
+    <string name="custom_blocked_sub">A ti dènà rẹ̀ pátápátá</string>
+    <string name="custom_remove">Yọ kúrò</string>
+    <string name="custom_none_left">Kò sí áàpù mìíràn láti fi kún un.</string>
+    <string name="custom_note">A kò lè dènà Settings, áàpù fóònù àti ojú ìbòjú ilé, nítorí náà a kò ní tì ọ́ síta láé.</string>
+</resources>

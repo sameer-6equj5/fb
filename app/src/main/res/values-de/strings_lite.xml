@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">Ablenkende Apps geschlossen halten.</string>
+    <string name="lite_setup_title">Zwei Schritte zum Start</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="one">App heute gestoppt</item>
+        <item quantity="other">Apps heute gestoppt</item>
+    </plurals>
+    <string name="lite_keepalive_title">FeedBlock Lite aktiv halten</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite ist an</string>
+    <string name="lite_strict_confirm_body">Solange der strenge Modus an ist, kannst du keine Sperren abschalten oder den Prüfungsmodus ändern, und zum Ausschalten musst du 2 Minuten warten.\n\nEr wirkt nur innerhalb von FeedBlock Lite: Die Einstellungen von Android bleiben in deiner Hand.</string>
+</resources>

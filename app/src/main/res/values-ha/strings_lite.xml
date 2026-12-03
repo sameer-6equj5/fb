@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lite-only lines derived from this language's existing translations (no new translation). -->
+<resources>
+    <string name="lite_keepalive_title">A bar FeedBlock Lite yana aiki</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite yana kunne</string>
+    <string name="lite_strict_confirm_body">Yayin da yanayin tsauri ke kunne, ba za ku iya kashe toshewa ko canza yanayin jarrabawa ba, kuma kashe shi yana buƙatar jira na minti 2.</string>
+</resources>

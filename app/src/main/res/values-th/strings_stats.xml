@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">7 วันที่ผ่านมา</string>
+    <plurals name="stats_total">
+        <item quantity="other">หยุดไป %1$d ครั้ง</item>
+    </plurals>
+    <string name="stats_top">หยุดบ่อยที่สุด</string>
+    <string name="stats_monk">โหมด Monk: %1$s</string>
+    <string name="stats_empty">ไม่มีการหยุดอะไรในช่วง 7 วันที่ผ่านมา</string>
+    <string name="stats_private">เก็บไว้ในโทรศัพท์เครื่องนี้เท่านั้น ไม่มีการส่งไปที่ใดเลย</string>
+    <string name="stats_hide">ซ่อน</string>
+    <string name="stats_reset">รีเซ็ต</string>
+    <string name="stats_hidden">ซ่อนสถิติอยู่</string>
+    <string name="stats_show">แสดง</string>
+    <string name="stats_reset_title">รีเซ็ตสถิติไหม</string>
+    <string name="stats_reset_body">การดำเนินการนี้จะล้างจำนวนครั้งและเวลาในโหมด Monk ส่วนการบล็อกของคุณยังคงเหมือนเดิม</string>
+    <string name="stats_on_hidden">FeedBlock เปิดอยู่</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">สถิติรายสัปดาห์ เก็บไว้ในโทรศัพท์ของคุณเท่านั้น</string>
+    <string name="premium_feature_monk">โหมด Monk: ใช้ได้เฉพาะการโทรและข้อความ แอปอื่นทั้งหมดจะปิดอยู่</string>
+</resources>

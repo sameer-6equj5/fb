@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_description_v2">FeedBlock भवता चयनितेषु एप्-अनुप्रयोगेषु पटलानां विन्यासं पठति, येन अनुशंसा-फीड् गोपयितुं Shorts Reels च पिधातुं शक्नोति, भवान् च स्क्रोल्-करणस्य स्थाने यत् आवश्यकं तत् अन्विष्यति। यत् पठ्यते तत् कदापि न संगृह्यते, न च कुत्रापि प्रेष्यते।</string>
+    <string name="disclosure_body_v2">FeedBlock अत्र सूचितेषु एप्-अनुप्रयोगेषु पटलानां विन्यासं, यथा कः टैब् उद्घाटितः अस्ति, पठितुं Android-इत्यस्य Accessibility-सेवाम् उपयुङ्क्ते, येन फीड् गोपयितुं Shorts Reels च पिधातुं शक्नोति।\n\nभवतः पटले यत् पठ्यते तत् कदापि न संगृह्यते, न च कुत्रापि प्रेष्यते। निःशुल्क-संस्करणे विज्ञापनानि दृश्यन्ते, यानि अन्तर्जालं भवतः उपकरणस्य विज्ञापन-ID च उपयुञ्जते। Premium-मध्ये विज्ञापनानि न सन्ति। पटल-ग्रहणानि केवलं तदा रक्ष्यन्ते यदा भवान् स्वयम् आरभते, दूरवाणीतः बहिः च केवलं तदा गच्छन्ति यदा भवान् तानि शेयर् करोति।</string>
+    <string name="footer_v2">भवतः पटले FeedBlock यत् पश्यति तत् कदापि भवतः दूरवाणीतः बहिः न गच्छति।</string>
+    <string name="ad_privacy">विज्ञापन-गोपनीयता-विकल्पाः</string>
+
+    <string name="section_premium">Premium</string>
+    <string name="section_games">क्रीडाः</string>
+    <string name="section_shopping">क्रयणं भोजनं च</string>
+    <string name="f_shop_home_sub">अनुशंसितानि उत्पादनानि गोपयति। अन्वेषणं, कार्ट्, आदेशाः च इदानीमपि कार्यं कुर्वन्ति</string>
+    <string name="f_food_home_sub">अनुशंसितानि व्यञ्जनानि प्रस्तावान् च गोपयति। अन्वेषणम् आदेशाः च इदानीमपि कार्यं कुर्वन्ति</string>
+    <string name="premium_title">FeedBlock Premium</string>
+    <string name="premium_pitch">दुर्बलेषु दिनेषु अपि एकाग्रतां रक्षतु।</string>
+    <string name="premium_feature_strict">कठोर-विधा – दुर्बले क्षणे अपि अवरोधाः निष्क्रियाः कर्तुं न शक्यन्ते</string>
+    <string name="premium_feature_exam">परीक्षा-विधा – अध्ययन-समये क्रीडाः स्ट्रीमिङ्ग् च अवरुद्धाः, परीक्षायाः दिन-गणना च</string>
+    <string name="premium_feature_no_ads">विज्ञापनानि न</string>
+    <string name="premium_go">Premium स्वीकरोतु</string>
+    <string name="premium_active">Premium सक्रियम् अस्ति</string>
+    <string name="premium_unavailable">FeedBlock Google Play-तः स्थापिते सति एव क्रयणं शक्यम्।</string>
+    <string name="premium_yearly">वार्षिकम्</string>
+    <string name="premium_monthly">मासिकम्</string>
+    <string name="premium_lifetime">आजीवनम्</string>
+    <string name="premium_tester">परीक्षक-संस्करणम् – Premium मुक्तं करोतु</string>
+    <string name="premium_needed">Premium-भागः</string>
+    <string name="cancel">निरस्यतु</string>
+    <string name="ok">अस्तु</string>
+
+    <string name="strict_title">कठोर-विधा</string>
+    <string name="strict_sub">अवरोधाः योजयितुं शक्यन्ते, न तु निष्कासयितुम्</string>
+    <string name="strict_confirm_title">कठोर-विधां सक्रियां करोतु वा?</string>
+    <string name="strict_confirm_body">यावत् कठोर-विधा सक्रिया अस्ति, तावत् भवान् अवरोधान् निष्क्रियान् कर्तुं परीक्षा-विधां परिवर्तयितुं वा न शक्नोति, तां निष्क्रियां कर्तुं च 2 निमेषाणां प्रतीक्षा आवश्यकी।\n\nएषा केवलं FeedBlock-अन्तः एव कार्यं करोति – Android-इत्यस्य स्वकीयानि Accessibility-समायोजनानि भवतः नियन्त्रणे एव तिष्ठन्ति।</string>
+    <string name="strict_turn_on">सक्रियं करोतु</string>
+    <string name="strict_request_off">कठोर-विधां निष्क्रियां करोतु</string>
+    <string name="strict_waiting">दीर्घं श्वसितु। %1$d:%2$02d अनन्तरं भवान् तां निष्क्रियां कर्तुं शक्नोति।</string>
+    <string name="strict_ready">कठोर-विधां निष्क्रियां कर्तुं एतत् टङ्कयतु – %1$s</string>
+    <string name="strict_phrase">अहं ध्यानं हास्यामि</string>
+    <string name="strict_confirm_off">निष्क्रियं करोतु</string>
+    <string name="strict_keep">सक्रियम् एव रक्षतु</string>
+    <string name="strict_locked">कठोर-विधया अवरुद्धम्</string>
+
+    <string name="exam_title">परीक्षा-विधा</string>
+    <string name="exam_sub">अध्ययन-समयः, विक्षेपाः अवरुद्धाः</string>
+    <string name="exam_name_hint">परीक्षायाः नाम, यथा SSC CGL</string>
+    <string name="exam_date">परीक्षा-दिनाङ्कः</string>
+    <string name="exam_date_pick">दिनाङ्कं चिनोतु</string>
+    <string name="exam_hours">अध्ययन-समयः</string>
+    <string name="exam_days">दिनानि</string>
+    <string name="exam_block_also">अध्ययन-समये एतानि अपि अवरुणद्धु</string>
+    <string name="exam_group_social">सामाजिक-एप्स्</string>
+    <string name="exam_group_short_video">लघु-विडियो नाटक-एप्स् च</string>
+    <string name="exam_group_streaming">स्ट्रीमिङ्ग्-एप्स्</string>
+    <string name="exam_group_games">क्रीडाः</string>
+    <string name="exam_note">अध्ययन-समये प्रत्येकः फीड् अवरुद्धः तिष्ठति। व्याख्यानानां कृते YouTube उद्घाटितं तिष्ठति।</string>
+    <string name="exam_study_now">%1$s पर्यन्तम् अध्ययन-समयः</string>
+    <string name="exam_day">अद्य परीक्षा-दिनम्। सफलता भवतु!</string>
+    <plurals name="exam_countdown">
+        <item quantity="one">%2$s – शेष-दिनम् %1$d</item>
+        <item quantity="other">%2$s – शेष-दिनानि %1$d</item>
+    </plurals>
+    <string name="exam_your_exam">भवतः परीक्षा</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">Uygulama engelleme</string>
+    <string name="guard_body">Uygulamaların tamamını Erişilebilirlik olmadan kapatır, böylece banka ve UPI uygulamaları çalışmaya devam eder. Reels veya Shorts\'u gizleyemez.</string>
+    <string name="guard_step_usage">Kullanım erişimine izin ver</string>
+    <string name="guard_step_overlay">Diğer uygulamaların üzerinde göstermeye izin ver</string>
+    <string name="guard_on">Açık. Erişilebilirlik kapalıyken bile engellenen uygulamalar kapalı kalır.</string>
+    <string name="guard_standby">Hazır. Erişilebilirlik kapandığında devreye girer.</string>
+    <string name="guard_disclosure_title">Kullanım erişimi</string>
+    <string name="guard_disclosure_body">FeedBlock Lite, engellediğiniz uygulamaları kapatmak için şu anda hangi uygulamanın açık olduğuna bakar. Uygulama geçmişinizi saklamaz ve hiçbir şey telefonunuzdan dışarı çıkmaz.\n\nSonraki ekranda FeedBlock Lite\'u bulun ve izin verin.</string>
+    <string name="guard_continue">Devam</string>
+    <string name="guard_blocked_title">%1$s engellendi</string>
+    <string name="guard_blocked_body">Bu uygulamayı kapalı tutmayı siz seçtiniz.</string>
+    <string name="guard_go_home">Ana ekrana git</string>
+    <string name="guard_channel">Uygulama engelleme</string>
+    <string name="guard_notification">Engellenen uygulamalar kapalı tutuluyor</string>
+    <string name="guard_bank_hint">Erişilebilirlik açıkken banka veya UPI uygulamaları açılmıyor mu? Bunun yerine aşağıdaki Uygulama engelleme özelliğini kullanın: Erişilebilirlik olmadan uygulamaların tamamını kapatır.</string>
+    <string name="guard_need_engine">Önce Erişilebilirlik\'i veya Uygulama engelleme özelliğini açın.</string>
+</resources>

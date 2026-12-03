@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">ایپ بلاکنگ</string>
+    <string name="guard_body">Accessibility ورٲے چھُ پوٗرٕ ایپ بند کران، یُتھ بینک تہٕ UPI ایپ کٲم کران روزن۔ یہِ ہیٚکہِ نہٕ Reels یا Shorts چھُپٲوِتھ۔</string>
+    <string name="guard_step_usage">Usage access اجازت دِیِو</string>
+    <string name="guard_step_overlay">Display over other apps اجازت دِیِو</string>
+    <string name="guard_on">آن۔ Accessibility آف آسنہٕ پیٚٹھ تہِ روزن بلاک کرنہٕ آمٕتۍ ایپ بند۔</string>
+    <string name="guard_standby">تیار۔ ییلہِ تہِ Accessibility آف آسہِ، یہِ سنبھالہِ کٲم۔</string>
+    <string name="guard_disclosure_title">Usage access</string>
+    <string name="guard_disclosure_body">تۄہہِ بلاک کرنہٕ آمٕتۍ ایپ بند کرنہٕ خٲطرٕ چھُ FeedBlock Lite وُچھان زِ وۄنۍ کُس ایپ چھُ مُژرِتھ۔ یہِ چھُ نہٕ تۄہٕنٛز ایپ ہسٹری تھاوان، تہٕ کینٛہہ تہِ چھُ نہٕ تۄہٕنٛدِ فونہٕ نیبر نیران۔\n\nییٚنہِ والہِ سکرینہِ پیٚٹھ ژھانڈِو FeedBlock Lite تہٕ دِیِوس اجازت۔</string>
+    <string name="guard_continue">جٲری تھٲوِو</string>
+    <string name="guard_blocked_title">%1$s چھُ بلاک</string>
+    <string name="guard_blocked_body">تۄہہِ چھُ یہِ ایپ بند تھاوُن ژارمُت۔</string>
+    <string name="guard_go_home">ہوم سکرینس پیٚٹھ گٔژھِو</string>
+    <string name="guard_channel">ایپ بلاکنگ</string>
+    <string name="guard_notification">بلاک کرنہٕ آمٕتۍ ایپ چھِ بند تھاونہٕ یِوان</string>
+    <string name="guard_bank_hint">Accessibility آن آسنہٕ وِزِ چھِ نہٕ بینک یا UPI ایپ مُژران؟ اَمہِ بدلہٕ ورتٲوِو بۄنہٕ کِنۍ ایپ بلاکنگ: یہِ چھُ Accessibility ورٲے پوٗرٕ ایپ بند کران۔</string>
+    <string name="guard_need_engine">گۄڈٕ کٔرِو Accessibility یا ایپ بلاکنگ آن۔</string>
+</resources>

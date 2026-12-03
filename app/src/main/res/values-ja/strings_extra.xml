@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">ステータスとアップデート</string>
+    <string name="f_status_sub">連絡先のステータスとチャンネルを非表示にします。チャットと通話は使えます</string>
+    <string name="shortcut_chats">チャット</string>
+    <string name="section_custom">あなたのアプリ</string>
+    <string name="custom_intro">ほかのアプリを丸ごとブロックできます。開いた瞬間に閉じます。</string>
+    <string name="custom_add">アプリを追加</string>
+    <string name="custom_search">アプリを検索</string>
+    <string name="custom_blocked_sub">完全にブロック中</string>
+    <string name="custom_remove">解除</string>
+    <string name="custom_none_left">追加できるアプリはほかにありません。</string>
+    <string name="custom_note">設定、電話アプリ、ホーム画面はブロックできないため、スマートフォンが使えなくなることはありません。</string>
+</resources>

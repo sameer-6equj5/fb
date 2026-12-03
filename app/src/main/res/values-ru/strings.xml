@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tagline">Ищите, а не листайте.</string>
+    <string name="status_on">Вкл.</string>
+    <string name="status_off">Выкл.</string>
+    <plurals name="blocked_today">
+        <item quantity="one">лента заблокирована сегодня</item>
+        <item quantity="few">ленты заблокированы сегодня</item>
+        <item quantity="many">лент заблокировано сегодня</item>
+        <item quantity="other">ленты заблокировано сегодня</item>
+    </plurals>
+    <string name="setup_title">Один шаг до начала</string>
+    <string name="setup_body">На следующем экране найдите FeedBlock и включите его.</string>
+    <string name="turn_on">Включить</string>
+    <string name="help_show">Переключатель неактивен?</string>
+    <string name="help_hide">Скрыть подсказку</string>
+    <string name="help_restricted">Android блокирует это для приложений, установленных не из Google Play. Чтобы разрешить:\n1. Нажмите «Открыть сведения о приложении» ниже\n2. Нажмите ⋮ (вверху справа) → «Разрешить ограниченные настройки»\n3. Вернитесь и нажмите «Включить»</string>
+    <string name="open_app_info">Открыть сведения о приложении</string>
+    <string name="disclosure_title">Как работает FeedBlock</string>
+    <string name="agree_continue">Принять и продолжить</string>
+    <string name="not_now">Не сейчас</string>
+
+    <string name="section_social">Соцсети и видео</string>
+    <string name="section_short_video">Приложения коротких видео и мини-сериалов</string>
+    <string name="section_streaming">Стриминг</string>
+    <string name="section_tips">Полезные настройки в самих приложениях</string>
+    <string name="section_tools">Улучшить блокировку</string>
+    <string name="row_blocked">Заблокировано</string>
+    <string name="row_whole_app_blocked">Приложение заблокировано целиком</string>
+    <string name="row_nothing_blocked">Ничего не заблокировано</string>
+    <string name="expand">Развернуть</string>
+    <string name="collapse">Свернуть</string>
+
+    <string name="tip_youtube_history">Отключите историю просмотра (Вы → Ваши данные на YouTube). Тогда YouTube перестанет рекомендовать видео на главной.</string>
+    <string name="tip_youtube_autoplay">Отключите автовоспроизведение в плеере, чтобы следующее видео не запускалось само.</string>
+    <string name="tip_instagram_following">Нажмите на логотип Instagram → «Подписки», чтобы видеть только аккаунты, на которые вы подписаны, без рекомендаций.</string>
+    <string name="tip_netflix_autoplay">Профиль → Настройки воспроизведения: отключите автовоспроизведение трейлеров и следующей серии.</string>
+
+    <string name="capture_title">Что-то не блокируется?</string>
+    <string name="capture_body">В течение 3 минут сохраняет структуру экранов, чтобы можно было добавить правило. Короткие подписи, например имена, могут сохраниться. Ничего не покидает телефон, пока вы не нажмёте «Поделиться».</string>
+    <string name="capture_running">Идёт запись · осталось %1$d:%2$02d. Откройте приложение и экраны, которые нужно блокировать.</string>
+    <string name="capture_start">Начать запись на 3 мин</string>
+    <string name="capture_stop">Стоп</string>
+    <string name="capture_share">Поделиться (%1$d)</string>
+    <string name="capture_delete">Удалить записи</string>
+    <string name="capture_share_title">Поделиться записями</string>
+    <string name="capture_subject">Записи экрана FeedBlock</string>
+
+    <string name="cover_title">Скрыто: %1$s</string>
+    <string name="cover_body">Ищите то, что вам нужно.</string>
+    <string name="cover_leave">Выйти из %1$s</string>
+    <string name="toast_blocked">Заблокировано: %1$s</string>
+    <string name="toast_shortcut_missing">Не удалось найти «%1$s». Используйте кнопку в самом приложении.</string>
+
+    <string name="shortcut_search_in">Поиск в %1$s</string>
+    <string name="shortcut_search">Поиск</string>
+    <string name="shortcut_subscriptions">Подписки</string>
+    <string name="shortcut_messages">Сообщения</string>
+    <string name="shortcut_my_netflix">Мой Netflix</string>
+
+    <string name="f_whole_app">Заблокировать всё приложение</string>
+    <string name="f_whole_app_sub">%1$s вообще не откроется</string>
+    <string name="f_tiktok_whole_sub">TikTok — это сплошная лента, поэтому он блокируется целиком</string>
+    <string name="f_shorts">Shorts</string>
+    <string name="f_shorts_sub">Бесконечная лента вертикальных видео</string>
+    <string name="f_home_suggestions">Рекомендации на главной</string>
+    <string name="f_yt_home_sub">Скрывает ленту на главной. Поиск и подписки работают</string>
+    <string name="f_reels">Reels</string>
+    <string name="f_ig_reels_sub">Reels, которые друзья присылают в сообщениях, по-прежнему открываются</string>
+    <string name="f_home_feed">Главная лента</string>
+    <string name="f_ig_home_sub">Скрывает рекомендуемые публикации. Сообщения и поиск работают</string>
+    <string name="f_explore">Интересное</string>
+    <string name="f_ig_explore_sub">Скрывает сетку публикаций. Поиск работает</string>
+    <string name="f_reels_video">Reels и видео</string>
+    <string name="f_fb_reels_sub">Короткие видео и вкладка «Видео»</string>
+    <string name="f_news_feed">Лента новостей</string>
+    <string name="f_fb_home_sub">Скрывает ленту. Поиск работает</string>
+    <string name="f_spotlight">Spotlight</string>
+    <string name="f_spotlight_sub">Чаты и камера работают</string>
+    <string name="f_clips">Clips</string>
+    <string name="f_clips_sub">Вкладка с короткими вертикальными видео</string>
+    <string name="f_nf_home_sub">Скрывает подборки. Поиск и «Мой Netflix» работают</string>
+    <string name="f_sub_short_dramas_videos">Короткие видео и мини-сериалы</string>
+    <string name="f_sub_video_feed_live">Видеолента и прямые эфиры</string>
+    <string name="f_sub_short_drama">Серии мини-сериалов</string>
+    <string name="f_sub_live_calls">Теперь в основном звонки и чаты в прямом эфире</string>
+    <string name="f_sub_audio_rooms">Теперь в основном аудиокомнаты в прямом эфире</string>
+</resources>

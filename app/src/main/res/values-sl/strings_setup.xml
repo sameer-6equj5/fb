@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">Se bančna aplikacija ali aplikacija UPI ne odpre?</string>
+    <string name="guard_done">Končano</string>
+    <string name="keepalive_title">Naj FeedBlock deluje naprej</string>
+    <string name="keepalive_battery">Dovoli delovanje v ozadju</string>
+    <string name="keepalive_autostart">Dovoli samodejni zagon</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">แอปธนาคารหรือ UPI เปิดไม่ได้ใช่ไหม</string>
+    <string name="guard_done">เสร็จสิ้น</string>
+    <string name="keepalive_title">ให้ FeedBlock ทำงานตลอด</string>
+    <string name="keepalive_battery">อนุญาตให้ทำงานในเบื้องหลัง</string>
+    <string name="keepalive_autostart">อนุญาตการเริ่มอัตโนมัติ</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Keşiş modu</string>
+    <string name="zen_sub">Yalnızca aramalar ve mesajlar. Diğer tüm uygulamalar kapalı kalır.</string>
+    <string name="zen_how_long">Ne kadar süreyle?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d dakika</item>
+        <item quantity="other">%1$d dakika</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d saat</item>
+        <item quantity="other">%1$d saat</item>
+    </plurals>
+    <string name="zen_until_off">Ben kapatana kadar</string>
+    <string name="zen_start">Keşiş modunu başlat</string>
+    <string name="zen_left">Keşiş modu · %1$s kaldı</string>
+    <string name="zen_on">Keşiş modu açık</string>
+    <string name="zen_end">Keşiş modunu bitir</string>
+    <string name="zen_also_allow">Şunlara da izin ver</string>
+    <string name="zen_also_allow_hint">Örneğin Haritalar, bir ödeme uygulaması veya bir ders uygulaması.</string>
+    <string name="zen_note">Ayarlar, ana ekran, klavye ve acil durum aramaları her zaman çalışır.</string>
+    <string name="zen_toast">Keşiş modu: şu an yalnızca aramalar ve mesajlar</string>
+</resources>

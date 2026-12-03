@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">තාපස ප්‍රකාරය</string>
+    <string name="zen_sub">ඇමතුම් සහ පණිවිඩ පමණයි. අනෙක් සෑම යෙදුමක්ම වැසී පවතී.</string>
+    <string name="zen_how_long">කොපමණ වේලාවකටද?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">මිනිත්තු %1$d</item>
+        <item quantity="other">මිනිත්තු %1$d</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">පැය %1$d</item>
+        <item quantity="other">පැය %1$d</item>
+    </plurals>
+    <string name="zen_until_off">මම අක්‍රිය කරන තුරු</string>
+    <string name="zen_start">තාපස ප්‍රකාරය අරඹන්න</string>
+    <string name="zen_left">තාපස ප්‍රකාරය · %1$s ඉතිරියි</string>
+    <string name="zen_on">තාපස ප්‍රකාරය සක්‍රියයි</string>
+    <string name="zen_end">තාපස ප්‍රකාරය අවසන් කරන්න</string>
+    <string name="zen_also_allow">මේවාටත් ඉඩ දෙන්න</string>
+    <string name="zen_also_allow_hint">උදාහරණයක් ලෙස Maps, ගෙවීම් යෙදුමක් හෝ පාඩම් යෙදුමක්.</string>
+    <string name="zen_note">සැකසීම්, මුල් තිරය, යතුරුපුවරුව සහ හදිසි ඇමතුම් සැමවිටම ක්‍රියා කරයි.</string>
+    <string name="zen_toast">තාපස ප්‍රකාරය: දැනට ඇමතුම් සහ පණිවිඩ පමණයි</string>
+</resources>

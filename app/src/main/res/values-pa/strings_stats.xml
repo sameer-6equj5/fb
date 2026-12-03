@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">ਪਿਛਲੇ 7 ਦਿਨ</string>
+    <plurals name="stats_total">
+        <item quantity="one">%1$d ਵਾਰ ਰੋਕਿਆ</item>
+        <item quantity="other">%1$d ਵਾਰ ਰੋਕਿਆ</item>
+    </plurals>
+    <string name="stats_top">ਸਭ ਤੋਂ ਵੱਧ ਰੋਕਿਆ</string>
+    <string name="stats_monk">ਮੌਂਕ ਮੋਡ: %1$s</string>
+    <string name="stats_empty">ਪਿਛਲੇ 7 ਦਿਨਾਂ ਵਿੱਚ ਕੁਝ ਵੀ ਨਹੀਂ ਰੋਕਿਆ ਗਿਆ।</string>
+    <string name="stats_private">ਸਿਰਫ਼ ਇਸ ਫ਼ੋਨ ਵਿੱਚ ਰਹਿੰਦਾ ਹੈ। ਕਿਤੇ ਨਹੀਂ ਭੇਜਿਆ ਜਾਂਦਾ।</string>
+    <string name="stats_hide">ਲੁਕਾਓ</string>
+    <string name="stats_reset">ਰੀਸੈੱਟ ਕਰੋ</string>
+    <string name="stats_hidden">ਅੰਕੜੇ ਲੁਕੇ ਹੋਏ ਹਨ</string>
+    <string name="stats_show">ਦਿਖਾਓ</string>
+    <string name="stats_reset_title">ਅੰਕੜੇ ਰੀਸੈੱਟ ਕਰਨੇ ਹਨ?</string>
+    <string name="stats_reset_body">ਇਸ ਨਾਲ ਤੁਹਾਡੀ ਗਿਣਤੀ ਅਤੇ ਮੌਂਕ ਮੋਡ ਦਾ ਸਮਾਂ ਮਿਟ ਜਾਵੇਗਾ। ਤੁਹਾਡੇ ਬਲਾਕ ਜਿਵੇਂ ਹਨ, ਉਵੇਂ ਹੀ ਰਹਿਣਗੇ।</string>
+    <string name="stats_on_hidden">FeedBlock ਚਾਲੂ ਹੈ</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">ਹਫ਼ਤਾਵਾਰੀ ਅੰਕੜੇ, ਸਿਰਫ਼ ਤੁਹਾਡੇ ਫ਼ੋਨ ਵਿੱਚ</string>
+    <string name="premium_feature_monk">ਮੌਂਕ ਮੋਡ: ਸਿਰਫ਼ ਕਾਲਾਂ ਅਤੇ ਸੁਨੇਹੇ, ਬਾਕੀ ਸਾਰੀਆਂ ਐਪਾਂ ਬੰਦ ਰਹਿੰਦੀਆਂ ਹਨ</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">سب منتخب کریں</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">%1$d ایپ بلاک کریں</item>
+        <item quantity="other">%1$d ایپس بلاک کریں</item>
+    </plurals>
+    <string name="custom_block_all">سب ایپس بلاک کریں</string>
+    <string name="custom_block_all_sub">کالز اور پیغامات کے سوا سب کچھ بند ہو جاتا ہے</string>
+    <string name="custom_block_all_title">سب ایپس بلاک کریں؟</string>
+    <string name="custom_block_all_body">ہر ایپ کھلتے ہی بند ہو جائے گی۔ کالز، پیغامات، سیٹنگز اور کی بورڈ کام کرتے رہیں گے۔ آپ کبھی بھی یہاں سے اسے ختم کر سکتے ہیں۔</string>
+    <string name="custom_block_all_confirm">سب بلاک کریں</string>
+    <string name="custom_unblock_all">سب ان بلاک کریں</string>
+    <string name="custom_unblock_all_title">سب ایپس ان بلاک کریں؟</string>
+    <string name="custom_unblock_all_body">اس فہرست کی ہر ایپ دوبارہ کھلے گی، اور وہ ایپس بھی جنہیں “سب ایپس بلاک کریں” نے بند کیا تھا۔</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">निमाणे 7 दीस</string>
+    <plurals name="stats_total">
+        <item quantity="one">%1$d फावट आडायलें</item>
+        <item quantity="other">%1$d फावटीं आडायलें</item>
+    </plurals>
+    <string name="stats_top">चड फावटीं आडायल्लें</string>
+    <string name="stats_monk">मोंक मोड: %1$s</string>
+    <string name="stats_empty">निमाण्या 7 दिसांनी कांयच आडायलें ना.</string>
+    <string name="stats_private">फकत ह्या फोनार उरता. केन्नाच खंय धाडना.</string>
+    <string name="stats_hide">लिपयात</string>
+    <string name="stats_reset">रीसेट करात</string>
+    <string name="stats_hidden">आंकडे लिपयल्यात</string>
+    <string name="stats_show">दाखयात</string>
+    <string name="stats_reset_title">आंकडे रीसेट करचे?</string>
+    <string name="stats_reset_body">हाका लागून तुमच्यो गिन्तयो आनी मोंक मोडाचो वेळ पुसतलो. तुमचे ब्लॉक आसात तशेच उरतले.</string>
+    <string name="stats_on_hidden">FeedBlock चालू आसा</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">सातोळ्याचे आंकडे, फकत तुमच्या फोनार</string>
+    <string name="premium_feature_monk">मोंक मोड: फकत कॉल आनी संदेश, हेर सगळीं ॲपां बंद उरतात</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">Rozpraszające aplikacje trzymaj zamknięte.</string>
+    <string name="lite_setup_title">Dwa kroki na start</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="one">aplikacja zatrzymana dziś</item>
+        <item quantity="few">aplikacje zatrzymane dziś</item>
+        <item quantity="many">aplikacji zatrzymanych dziś</item>
+        <item quantity="other">aplikacji zatrzymanej dziś</item>
+    </plurals>
+    <string name="lite_keepalive_title">Utrzymuj FeedBlock Lite w działaniu</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite jest włączony</string>
+    <string name="lite_strict_confirm_body">Gdy tryb ścisły jest włączony, nie możesz wyłączać blokad ani zmieniać trybu egzaminacyjnego, a jego wyłączenie wymaga 2 minut czekania.\n\nDziała tylko w FeedBlock Lite: ustawienia Androida pozostają pod twoją kontrolą.</string>
+</resources>

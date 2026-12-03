@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">ایپ بلاکنگ</string>
+    <string name="guard_body">ایکسیسبیلٹی کے بغیر پوری ایپس بند کرتا ہے، تاکہ بینک اور UPI ایپس چلتی رہیں۔ یہ Reels یا Shorts نہیں چھپا سکتا۔</string>
+    <string name="guard_step_usage">استعمال تک رسائی کی اجازت دیں</string>
+    <string name="guard_step_overlay">دیگر ایپس پر ڈسپلے کی اجازت دیں</string>
+    <string name="guard_on">آن ہے۔ ایکسیسبیلٹی آف ہونے پر بھی بلاک کی گئی ایپس بند رہتی ہیں۔</string>
+    <string name="guard_standby">تیار ہے۔ جب بھی ایکسیسبیلٹی آف ہو، یہ کام سنبھال لیتا ہے۔</string>
+    <string name="guard_disclosure_title">استعمال تک رسائی</string>
+    <string name="guard_disclosure_body">آپ کی بلاک کی ہوئی ایپس بند کرنے کے لیے FeedBlock Lite دیکھتا ہے کہ اس وقت کون سی ایپ کھلی ہے۔ یہ آپ کی ایپ ہسٹری نہیں رکھتا، اور کچھ بھی آپ کے فون سے باہر نہیں جاتا۔\n\nاگلی اسکرین پر FeedBlock Lite تلاش کریں اور اسے اجازت دیں۔</string>
+    <string name="guard_continue">جاری رکھیں</string>
+    <string name="guard_blocked_title">%1$s بلاک ہے</string>
+    <string name="guard_blocked_body">آپ نے یہ ایپ بند رکھنے کا انتخاب کیا ہے۔</string>
+    <string name="guard_go_home">ہوم اسکرین پر جائیں</string>
+    <string name="guard_channel">ایپ بلاکنگ</string>
+    <string name="guard_notification">بلاک کی گئی ایپس بند رکھی جا رہی ہیں</string>
+    <string name="guard_bank_hint">ایکسیسبیلٹی آن ہونے پر بینک یا UPI ایپس نہیں کھلتیں؟ اس کے بجائے نیچے ایپ بلاکنگ استعمال کریں: یہ ایکسیسبیلٹی کے بغیر پوری ایپس بند کر دیتا ہے۔</string>
+    <string name="guard_need_engine">پہلے ایکسیسبیلٹی یا ایپ بلاکنگ آن کریں۔</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">Bank yoki UPI ilovasi ochilmayaptimi?</string>
+    <string name="guard_done">Tayyor</string>
+    <string name="keepalive_title">FeedBlock toʻxtamay ishlasin</string>
+    <string name="keepalive_battery">Fonda ishlashga ruxsat berish</string>
+    <string name="keepalive_autostart">Avtomatik ishga tushishga ruxsat berish</string>
+</resources>

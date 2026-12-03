@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Valitse kaikki</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">Estä %1$d sovellus</item>
+        <item quantity="other">Estä %1$d sovellusta</item>
+    </plurals>
+    <string name="custom_block_all">Estä kaikki sovellukset</string>
+    <string name="custom_block_all_sub">Kaikki sulkeutuu paitsi puhelut ja tekstiviestit</string>
+    <string name="custom_block_all_title">Estetäänkö kaikki sovellukset?</string>
+    <string name="custom_block_all_body">Jokainen sovellus sulkeutuu heti avautuessaan. Puhelut, viestit, Asetukset ja näppäimistö toimivat edelleen. Voit kumota tämän täällä milloin tahansa.</string>
+    <string name="custom_block_all_confirm">Estä kaikki</string>
+    <string name="custom_unblock_all">Poista kaikki estot</string>
+    <string name="custom_unblock_all_title">Poistetaanko kaikkien sovellusten esto?</string>
+    <string name="custom_unblock_all_body">Kaikki tämän luettelon sovellukset aukeavat taas, samoin sovellukset, jotka Estä kaikki sovellukset poisti käytöstä.</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">Chặn ứng dụng</string>
+    <string name="guard_body">Đóng cả ứng dụng mà không cần Hỗ trợ tiếp cận, nhờ vậy ứng dụng ngân hàng và UPI vẫn hoạt động. Tính năng này không ẩn được Reels hay Shorts.</string>
+    <string name="guard_step_usage">Cho phép quyền truy cập dữ liệu sử dụng</string>
+    <string name="guard_step_overlay">Cho phép hiển thị trên các ứng dụng khác</string>
+    <string name="guard_on">Đang bật. Ứng dụng đã chặn vẫn đóng, kể cả khi Hỗ trợ tiếp cận tắt.</string>
+    <string name="guard_standby">Sẵn sàng. Sẽ tiếp quản mỗi khi Hỗ trợ tiếp cận tắt.</string>
+    <string name="guard_disclosure_title">Quyền truy cập dữ liệu sử dụng</string>
+    <string name="guard_disclosure_body">FeedBlock Lite kiểm tra ứng dụng nào đang mở lúc này để đóng những ứng dụng bạn đã chặn. FeedBlock Lite không lưu lịch sử dùng ứng dụng của bạn, và không có gì rời khỏi điện thoại của bạn.\n\nỞ màn hình tiếp theo, hãy tìm FeedBlock Lite và cho phép.</string>
+    <string name="guard_continue">Tiếp tục</string>
+    <string name="guard_blocked_title">Đã chặn %1$s</string>
+    <string name="guard_blocked_body">Bạn đã chọn giữ ứng dụng này đóng.</string>
+    <string name="guard_go_home">Về màn hình chính</string>
+    <string name="guard_channel">Chặn ứng dụng</string>
+    <string name="guard_notification">Đang giữ các ứng dụng đã chặn luôn đóng</string>
+    <string name="guard_bank_hint">Ứng dụng ngân hàng hoặc UPI không mở được khi Hỗ trợ tiếp cận đang bật? Hãy dùng Chặn ứng dụng bên dưới: tính năng này đóng toàn bộ ứng dụng mà không cần Hỗ trợ tiếp cận.</string>
+    <string name="guard_need_engine">Hãy bật Hỗ trợ tiếp cận hoặc Chặn ứng dụng trước.</string>
+</resources>

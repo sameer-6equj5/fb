@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Επιλογή όλων</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">Αποκλεισμός %1$d εφαρμογής</item>
+        <item quantity="other">Αποκλεισμός %1$d εφαρμογών</item>
+    </plurals>
+    <string name="custom_block_all">Αποκλεισμός όλων των εφαρμογών</string>
+    <string name="custom_block_all_sub">Όλα κλείνουν εκτός από κλήσεις και μηνύματα</string>
+    <string name="custom_block_all_title">Αποκλεισμός όλων των εφαρμογών;</string>
+    <string name="custom_block_all_body">Κάθε εφαρμογή κλείνει μόλις ανοίγει. Οι κλήσεις, τα μηνύματα, οι Ρυθμίσεις και το πληκτρολόγιο συνεχίζουν να λειτουργούν. Μπορείτε να το αναιρέσετε εδώ οποιαδήποτε στιγμή.</string>
+    <string name="custom_block_all_confirm">Αποκλεισμός όλων</string>
+    <string name="custom_unblock_all">Κατάργηση αποκλεισμού όλων</string>
+    <string name="custom_unblock_all_title">Κατάργηση αποκλεισμού όλων των εφαρμογών;</string>
+    <string name="custom_unblock_all_body">Κάθε εφαρμογή αυτής της λίστας θα ανοίγει ξανά, όπως και οι εφαρμογές που απενεργοποίησε ο «Αποκλεισμός όλων των εφαρμογών».</string>
+</resources>

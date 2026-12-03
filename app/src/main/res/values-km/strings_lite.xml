@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">រក្សាកម្មវិធីដែលរំខានឱ្យនៅបិទ។</string>
+    <string name="lite_setup_title">ពីរជំហានដើម្បីចាប់ផ្ដើម</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="other">កម្មវិធីដែលបានបិទថ្ងៃនេះ</item>
+    </plurals>
+    <string name="lite_keepalive_title">ឱ្យ FeedBlock Lite ដំណើរការជានិច្ច</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite កំពុងបើក</string>
+    <string name="lite_strict_confirm_body">ពេលមុខងារតឹងរ៉ឹងបើក អ្នកមិនអាចបិទការទប់ស្កាត់ ឬប្ដូរមុខងារប្រឡងបានទេ ហើយការបិទវាត្រូវរង់ចាំ 2 នាទី។\n\nវាដំណើរការតែនៅក្នុង FeedBlock Lite ប៉ុណ្ណោះ៖ ការកំណត់ផ្ទាល់របស់ Android នៅតែស្ថិតក្នុងការគ្រប់គ្រងរបស់អ្នក។</string>
+</resources>

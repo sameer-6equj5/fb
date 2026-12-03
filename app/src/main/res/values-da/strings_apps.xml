@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Vælg alle</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">Blokér %1$d app</item>
+        <item quantity="other">Blokér %1$d apps</item>
+    </plurals>
+    <string name="custom_block_all">Blokér alle apps</string>
+    <string name="custom_block_all_sub">Alt lukker undtagen opkald og sms</string>
+    <string name="custom_block_all_title">Vil du blokere alle apps?</string>
+    <string name="custom_block_all_body">Alle apps lukker, når de åbnes. Opkald, beskeder, Indstillinger og tastaturet virker stadig. Du kan altid fortryde dette her.</string>
+    <string name="custom_block_all_confirm">Blokér alle</string>
+    <string name="custom_unblock_all">Fjern alle blokeringer</string>
+    <string name="custom_unblock_all_title">Vil du fjerne blokeringen af alle apps?</string>
+    <string name="custom_unblock_all_body">Alle apps på denne liste kan åbnes igen, og det kan de apps, som Blokér alle apps slog fra, også.</string>
+</resources>

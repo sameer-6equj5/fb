@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_description_v2">O FeedBlock lê o layout das telas dos apps que você escolher para ocultar feeds de sugestões e fechar Shorts e Reels, para que você pesquise o que precisa em vez de rolar. O que ele lê nunca é armazenado nem enviado para lugar nenhum.</string>
+    <string name="disclosure_body_v2">O FeedBlock usa o serviço de Acessibilidade do Android para ler o layout das telas dos apps listados aqui, como qual guia está aberta, para poder ocultar feeds e fechar Shorts e Reels.\n\nO que ele lê na sua tela nunca é armazenado nem enviado para lugar nenhum. A versão gratuita mostra anúncios, que usam a internet e o ID de publicidade do seu dispositivo. O Premium não tem anúncios. As capturas só são salvas quando você inicia uma e só saem do seu celular se você as compartilhar.</string>
+    <string name="footer_v2">O que o FeedBlock vê na sua tela nunca sai do seu celular.</string>
+    <string name="ad_privacy">Privacidade de anúncios</string>
+
+    <string name="section_premium">Premium</string>
+    <string name="section_games">Jogos</string>
+    <string name="section_shopping">Compras e comida</string>
+    <string name="f_shop_home_sub">Oculta produtos recomendados. Pesquisa, carrinho e pedidos continuam funcionando</string>
+    <string name="f_food_home_sub">Oculta pratos e ofertas sugeridos. Pesquisa e pedidos continuam funcionando</string>
+    <string name="premium_title">FeedBlock Premium</string>
+    <string name="premium_pitch">Mantenha o foco até nos dias difíceis.</string>
+    <string name="premium_feature_strict">Modo rígido: os bloqueios não podem ser desativados num momento de fraqueza</string>
+    <string name="premium_feature_exam">Modo prova: horário de estudo com jogos e streaming bloqueados, e contagem regressiva para a prova</string>
+    <string name="premium_feature_no_ads">Sem anúncios</string>
+    <string name="premium_go">Seja Premium</string>
+    <string name="premium_active">O Premium está ativo</string>
+    <string name="premium_unavailable">As compras funcionam quando o FeedBlock é instalado pelo Google Play.</string>
+    <string name="premium_yearly">Anual</string>
+    <string name="premium_monthly">Mensal</string>
+    <string name="premium_lifetime">Vitalício</string>
+    <string name="premium_tester">Versão de teste: desbloquear Premium</string>
+    <string name="premium_needed">Incluído no Premium</string>
+    <string name="cancel">Cancelar</string>
+    <string name="ok">OK</string>
+
+    <string name="strict_title">Modo rígido</string>
+    <string name="strict_sub">Bloqueios podem ser adicionados, mas não removidos</string>
+    <string name="strict_confirm_title">Ativar o modo rígido?</string>
+    <string name="strict_confirm_body">Com o modo rígido ativado, você não pode desativar bloqueios nem mudar o modo prova, e para desativá-lo é preciso esperar 2 minutos.\n\nEle funciona só dentro do FeedBlock: as configurações de Acessibilidade do Android continuam sob seu controle.</string>
+    <string name="strict_turn_on">Ativar</string>
+    <string name="strict_request_off">Desativar modo rígido</string>
+    <string name="strict_waiting">Respire fundo. Você poderá desativar em %1$d:%2$02d.</string>
+    <string name="strict_ready">Para desativar o modo rígido, digite: %1$s</string>
+    <string name="strict_phrase">Vou perder o foco</string>
+    <string name="strict_confirm_off">Desativar</string>
+    <string name="strict_keep">Manter ativado</string>
+    <string name="strict_locked">Bloqueado pelo modo rígido</string>
+
+    <string name="exam_title">Modo prova</string>
+    <string name="exam_sub">Horário de estudo com distrações bloqueadas</string>
+    <string name="exam_name_hint">Nome da prova, ex.: SSC CGL</string>
+    <string name="exam_date">Data da prova</string>
+    <string name="exam_date_pick">Escolher data</string>
+    <string name="exam_hours">Horário de estudo</string>
+    <string name="exam_days">Dias</string>
+    <string name="exam_block_also">No horário de estudo, bloquear também</string>
+    <string name="exam_group_social">Redes sociais</string>
+    <string name="exam_group_short_video">Apps de vídeos curtos e minisséries</string>
+    <string name="exam_group_streaming">Apps de streaming</string>
+    <string name="exam_group_games">Jogos</string>
+    <string name="exam_note">Todos os feeds ficam bloqueados no horário de estudo. O YouTube continua aberto para as aulas.</string>
+    <string name="exam_study_now">Hora de estudar até %1$s</string>
+    <string name="exam_day">Dia da prova. Você consegue!</string>
+    <plurals name="exam_countdown">
+        <item quantity="one">%1$d dia para %2$s</item>
+        <item quantity="many">%1$d dias para %2$s</item>
+        <item quantity="other">%1$d dias para %2$s</item>
+    </plurals>
+    <string name="exam_your_exam">sua prova</string>
+</resources>

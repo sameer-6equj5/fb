@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">ಮಾಂಕ್ ಮೋಡ್</string>
+    <string name="zen_sub">ಕಾಲ್ ಬೊಕ್ಕ ಮೆಸೇಜ್ ಮಾತ್ರ. ಬೇತೆ ಮಾತ ಆ್ಯಪ್‌ಲು ಬಂದ್ ಉಪ್ಪುಂಡು.</string>
+    <string name="zen_how_long">ಏತ್ ಪೊರ್ತು?</string>
+    <plurals name="zen_minutes">
+    <item quantity="one">%1$d ನಿಮಿಷ</item>
+    <item quantity="other">%1$d ನಿಮಿಷ</item>
+    </plurals>
+    <plurals name="zen_hours">
+    <item quantity="one">%1$d ಗಂಟೆ</item>
+    <item quantity="other">%1$d ಗಂಟೆ</item>
+    </plurals>
+    <string name="zen_until_off">ಯಾನ್ ಆಫ್ ಮಲ್ಪುನ ಮುಟ್ಟ</string>
+    <string name="zen_start">ಮಾಂಕ್ ಮೋಡ್ ಸುರು ಮಲ್ಪುಲೆ</string>
+    <string name="zen_left">ಮಾಂಕ್ ಮೋಡ್ · %1$s ಬಾಕಿ</string>
+    <string name="zen_on">ಮಾಂಕ್ ಮೋಡ್ ಆನ್ ಉಂಡು</string>
+    <string name="zen_end">ಮಾಂಕ್ ಮೋಡ್ ಮುಗಿಪಾಲೆ</string>
+    <string name="zen_also_allow">ಉಂದೆಕ್‌ಲಾ ಅನುಮತಿ ಕೊರ್ಲೆ</string>
+    <string name="zen_also_allow_hint">ಉದಾಹರಣೆಗ್ Maps, ಪೇಮೆಂಟ್ ಆ್ಯಪ್ ಅತ್ತ್ಂಡ ಓದುನ ಆ್ಯಪ್.</string>
+    <string name="zen_note">ಸೆಟ್ಟಿಂಗ್ಸ್, ಹೋಮ್ ಸ್ಕ್ರೀನ್, ಕೀಬೋರ್ಡ್ ಬೊಕ್ಕ ಎಮರ್ಜೆನ್ಸಿ ಕಾಲ್‌ಲು ಏಪಲಾ ಕೆಲಸ ಮಲ್ಪುಂಡು.</string>
+    <string name="zen_toast">ಮಾಂಕ್ ಮೋಡ್: ಇತ್ತೆ ಕಾಲ್ ಬೊಕ್ಕ ಮೆಸೇಜ್ ಮಾತ್ರ</string>
+</resources>

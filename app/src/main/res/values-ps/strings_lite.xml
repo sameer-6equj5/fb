@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">پام اړوونکي اپونه تړلي وساتئ.</string>
+    <string name="lite_setup_title">د پیل لپاره دوه ګامه</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="one">اپ نن وتړل شو</item>
+        <item quantity="other">اپونه نن وتړل شول</item>
+    </plurals>
+    <string name="lite_keepalive_title">FeedBlock Lite روان وساتئ</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite چالان دی</string>
+    <string name="lite_strict_confirm_body">تر هغو چې سخت حالت چالان وي، تاسو نه شئ کولای بلاکونه بند کړئ یا د ازموینې حالت بدل کړئ، او د هغه بندول ۲ دقیقې انتظار غواړي.\n\nدا یوازې په FeedBlock Lite کې دننه کار کوي: د Android خپل تنظیمات ستاسو په واک کې پاتې کېږي.</string>
+</resources>

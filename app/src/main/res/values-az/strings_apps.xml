@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Hamısını seçin</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">%1$d tətbiqi bloklayın</item>
+        <item quantity="other">%1$d tətbiqi bloklayın</item>
+    </plurals>
+    <string name="custom_block_all">Bütün tətbiqləri bloklayın</string>
+    <string name="custom_block_all_sub">Zənglər və SMS-lərdən başqa hər şey bağlanır</string>
+    <string name="custom_block_all_title">Bütün tətbiqlər bloklansın?</string>
+    <string name="custom_block_all_body">Hər tətbiq açılan kimi bağlanır. Zənglər, mesajlar, Ayarlar və klaviatura işləməyə davam edir. Bunu istənilən vaxt burada geri qaytara bilərsiniz.</string>
+    <string name="custom_block_all_confirm">Hamısını bloklayın</string>
+    <string name="custom_unblock_all">Hamısını blokdan çıxarın</string>
+    <string name="custom_unblock_all_title">Bütün tətbiqlər blokdan çıxarılsın?</string>
+    <string name="custom_unblock_all_body">Bu siyahıdakı hər tətbiq yenidən açılacaq; «Bütün tətbiqləri bloklayın» seçiminin söndürdüyü tətbiqlər də açılacaq.</string>
+</resources>

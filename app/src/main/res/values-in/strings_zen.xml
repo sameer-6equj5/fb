@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Mode Monk</string>
+    <string name="zen_sub">Hanya panggilan dan pesan. Semua aplikasi lain tetap tertutup.</string>
+    <string name="zen_how_long">Berapa lama?</string>
+    <plurals name="zen_minutes">
+        <item quantity="other">%1$d menit</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="other">%1$d jam</item>
+    </plurals>
+    <string name="zen_until_off">Sampai saya menonaktifkannya</string>
+    <string name="zen_start">Mulai mode Monk</string>
+    <string name="zen_left">Mode Monk · sisa %1$s</string>
+    <string name="zen_on">Mode Monk aktif</string>
+    <string name="zen_end">Akhiri mode Monk</string>
+    <string name="zen_also_allow">Izinkan juga</string>
+    <string name="zen_also_allow_hint">Misalnya Maps, aplikasi pembayaran, atau aplikasi belajar.</string>
+    <string name="zen_note">Setelan, layar utama, keyboard, dan panggilan darurat selalu berfungsi.</string>
+    <string name="zen_toast">Mode Monk: saat ini hanya panggilan dan pesan</string>
+</resources>

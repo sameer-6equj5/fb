@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Вибрати все</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">Заблокувати %1$d додаток</item>
+        <item quantity="few">Заблокувати %1$d додатки</item>
+        <item quantity="many">Заблокувати %1$d додатків</item>
+        <item quantity="other">Заблокувати %1$d додатка</item>
+    </plurals>
+    <string name="custom_block_all">Заблокувати всі додатки</string>
+    <string name="custom_block_all_sub">Закривається все, крім дзвінків і повідомлень</string>
+    <string name="custom_block_all_title">Заблокувати всі додатки?</string>
+    <string name="custom_block_all_body">Кожен додаток закриватиметься під час відкриття. Дзвінки, повідомлення, налаштування й клавіатура працюватимуть далі. Скасувати це можна тут будь-коли.</string>
+    <string name="custom_block_all_confirm">Заблокувати всі</string>
+    <string name="custom_unblock_all">Розблокувати всі</string>
+    <string name="custom_unblock_all_title">Розблокувати всі додатки?</string>
+    <string name="custom_unblock_all_body">Усі додатки з цього списку знову відкриватимуться, як і ті, що їх вимкнула кнопка «Заблокувати всі додатки».</string>
+</resources>

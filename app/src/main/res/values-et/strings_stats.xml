@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">Viimased 7 päeva</string>
+    <plurals name="stats_total">
+        <item quantity="one">Peatatud %1$d kord</item>
+        <item quantity="other">Peatatud %1$d korda</item>
+    </plurals>
+    <string name="stats_top">Kõige sagedamini peatatud</string>
+    <string name="stats_monk">Mungarežiim: %1$s</string>
+    <string name="stats_empty">Viimase 7 päeva jooksul pole midagi peatatud.</string>
+    <string name="stats_private">Hoitakse ainult selles telefonis. Ei saadeta kunagi kuhugi.</string>
+    <string name="stats_hide">Peida</string>
+    <string name="stats_reset">Lähtesta</string>
+    <string name="stats_hidden">Statistika on peidetud</string>
+    <string name="stats_show">Näita</string>
+    <string name="stats_reset_title">Kas lähtestada statistika?</string>
+    <string name="stats_reset_body">See kustutab sinu loendurid ja mungarežiimi aja. Sinu blokeeringud jäävad nii, nagu on.</string>
+    <string name="stats_on_hidden">FeedBlock on sees</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_monk">Mungarežiim: ainult kõned ja sõnumid, kõik muud rakendused jäävad suletuks</string>
+    <string name="premium_feature_stats">Nädala statistika, mida hoitakse ainult sinu telefonis</string>
+</resources>

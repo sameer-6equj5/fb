@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Mod Monk</string>
+    <string name="zen_sub">Hanya panggilan dan mesej. Semua apl lain kekal tertutup.</string>
+    <string name="zen_how_long">Berapa lama?</string>
+    <plurals name="zen_minutes">
+        <item quantity="other">%1$d minit</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="other">%1$d jam</item>
+    </plurals>
+    <string name="zen_until_off">Sehingga saya matikan</string>
+    <string name="zen_start">Mulakan mod Monk</string>
+    <string name="zen_left">Mod Monk · tinggal %1$s</string>
+    <string name="zen_on">Mod Monk dihidupkan</string>
+    <string name="zen_end">Tamatkan mod Monk</string>
+    <string name="zen_also_allow">Benarkan juga</string>
+    <string name="zen_also_allow_hint">Contohnya Maps, apl pembayaran atau apl belajar.</string>
+    <string name="zen_note">Tetapan, skrin utama, papan kekunci dan panggilan kecemasan sentiasa berfungsi.</string>
+    <string name="zen_toast">Mod Monk: buat masa ini hanya panggilan dan mesej</string>
+</resources>

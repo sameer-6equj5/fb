@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">ਮੌਂਕ ਮੋਡ</string>
+    <string name="zen_sub">ਸਿਰਫ਼ ਕਾਲਾਂ ਅਤੇ ਸੁਨੇਹੇ। ਬਾਕੀ ਸਾਰੀਆਂ ਐਪਾਂ ਬੰਦ ਰਹਿਣਗੀਆਂ।</string>
+    <string name="zen_how_long">ਕਿੰਨੇ ਸਮੇਂ ਲਈ?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d ਮਿੰਟ</item>
+        <item quantity="other">%1$d ਮਿੰਟ</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d ਘੰਟਾ</item>
+        <item quantity="other">%1$d ਘੰਟੇ</item>
+    </plurals>
+    <string name="zen_until_off">ਜਦੋਂ ਤੱਕ ਮੈਂ ਬੰਦ ਨਾ ਕਰਾਂ</string>
+    <string name="zen_start">ਮੌਂਕ ਮੋਡ ਸ਼ੁਰੂ ਕਰੋ</string>
+    <string name="zen_left">ਮੌਂਕ ਮੋਡ · %1$s ਬਾਕੀ</string>
+    <string name="zen_on">ਮੌਂਕ ਮੋਡ ਚਾਲੂ ਹੈ</string>
+    <string name="zen_end">ਮੌਂਕ ਮੋਡ ਬੰਦ ਕਰੋ</string>
+    <string name="zen_also_allow">ਇਨ੍ਹਾਂ ਦੀ ਵੀ ਇਜਾਜ਼ਤ ਦਿਓ</string>
+    <string name="zen_also_allow_hint">ਜਿਵੇਂ Maps, ਕੋਈ ਭੁਗਤਾਨ ਐਪ ਜਾਂ ਪੜ੍ਹਾਈ ਵਾਲੀ ਐਪ।</string>
+    <string name="zen_note">ਸੈਟਿੰਗਾਂ, ਹੋਮ ਸਕ੍ਰੀਨ, ਕੀ-ਬੋਰਡ ਅਤੇ ਐਮਰਜੈਂਸੀ ਕਾਲਾਂ ਹਮੇਸ਼ਾਂ ਕੰਮ ਕਰਦੀਆਂ ਹਨ।</string>
+    <string name="zen_toast">ਮੌਂਕ ਮੋਡ: ਹੁਣ ਸਿਰਫ਼ ਕਾਲਾਂ ਅਤੇ ਸੁਨੇਹੇ</string>
+</resources>

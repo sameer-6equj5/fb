@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">মংক মোড</string>
+    <string name="zen_sub">কোল অমসুং মেসেজশিং খক্তনি। অতোপ্পা এপ পুম্নমক থিংজিনদুনা লৈগনি।</string>
+    <string name="zen_how_long">মতম কয়া?</string>
+    <plurals name="zen_minutes">
+        <item quantity="other">মিনিট %1$d</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="other">পুং %1$d</item>
+    </plurals>
+    <string name="zen_until_off">ঐনা অফ তৌদ্রিফাওবা</string>
+    <string name="zen_start">মংক মোড হৌবা</string>
+    <string name="zen_left">মংক মোড · %1$s লৈরি</string>
+    <string name="zen_on">মংক মোড অন ওইরি</string>
+    <string name="zen_end">মংক মোড অফ তৌবা</string>
+    <string name="zen_also_allow">মসিশিংসু য়াহনবা</string>
+    <string name="zen_also_allow_hint">খুদম্না Maps, পেমেন্ট এপ নত্রগা তম্বগী এপ।</string>
+    <string name="zen_note">সেটিংসশিং, হোম স্ক্রিন, কিবোর্ড অমসুং ইমর্জেন্সি কোলশিং মতম পুম্বদা থবক তৌগনি।</string>
+    <string name="zen_toast">মংক মোড: হৌজিক কোল অমসুং মেসেজশিং খক্তনি</string>
+</resources>

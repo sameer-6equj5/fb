@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="try_open">စမ်းကြည့်ရန် - %1$s ကို ဖွင့်ရန်</string>
+    <string name="capture_link">တစ်ခုခု မပိတ်ရသေးဘူးလား။</string>
+</resources>

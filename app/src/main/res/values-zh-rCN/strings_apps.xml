@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">全选</string>
+    <plurals name="custom_block_n">
+        <item quantity="other">拦截 %1$d 个应用</item>
+    </plurals>
+    <string name="custom_block_all">拦截所有应用</string>
+    <string name="custom_block_all_sub">除通话和消息外，全部关闭</string>
+    <string name="custom_block_all_title">要拦截所有应用吗？</string>
+    <string name="custom_block_all_body">每个应用一打开就会关闭。通话、消息、设置和键盘仍可正常使用。你随时可以在这里撤销。</string>
+    <string name="custom_block_all_confirm">全部拦截</string>
+    <string name="custom_unblock_all">全部取消拦截</string>
+    <string name="custom_unblock_all_title">要取消拦截所有应用吗？</string>
+    <string name="custom_unblock_all_body">此列表中的所有应用都能再次打开，被“拦截所有应用”关闭的应用也一样。</string>
+</resources>

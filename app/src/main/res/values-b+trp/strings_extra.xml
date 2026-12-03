@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Status tei Updates</string>
+    <string name="f_status_sub">Contact-rokni status tei channel phunukya. Chat tei call samung tangwi tongo</string>
+    <string name="shortcut_chats">Chats</string>
+    <string name="section_custom">Nini app-rok</string>
+    <string name="custom_intro">Kubun je app-no-bo bebak block khwlaidi. Open ongphuru-no abo close ongo.</string>
+    <string name="custom_add">App add khwlaidi</string>
+    <string name="custom_search">App search khwlaidi</string>
+    <string name="custom_blocked_sub">Bebak block khwlaijak</string>
+    <string name="custom_remove">Remove khwlaidi</string>
+    <string name="custom_none_left">Add khwlaina bagwi kubun app kwrwi.</string>
+    <string name="custom_note">Settings, phone app tei home screen-no block khwlaina manya, aboni bagwi nini phone nini bagwi buphuru-bo lock ongya.</string>
+</resources>

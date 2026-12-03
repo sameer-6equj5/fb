@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">Ține închise aplicațiile care te distrag.</string>
+    <string name="lite_setup_title">Doar doi pași până la start</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="one">aplicație oprită azi</item>
+        <item quantity="few">aplicații oprite azi</item>
+        <item quantity="other">de aplicații oprite azi</item>
+    </plurals>
+    <string name="lite_keepalive_title">Menține FeedBlock Lite activ</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite este activat</string>
+    <string name="lite_strict_confirm_body">Cât timp modul strict e activ, nu poți dezactiva blocările și nu poți modifica modul examen, iar dezactivarea lui necesită o așteptare de 2 minute.\n\nFuncționează doar în FeedBlock Lite: setările din Android rămân sub controlul tău.</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Status i aktualności</string>
+    <string name="f_status_sub">Ukrywa statusy kontaktów i kanały. Czaty i połączenia nadal działają</string>
+    <string name="shortcut_chats">Czaty</string>
+    <string name="section_custom">Twoje aplikacje</string>
+    <string name="custom_intro">Zablokuj całkowicie dowolną inną aplikację. Zamyka się, gdy tylko się otworzy.</string>
+    <string name="custom_add">Dodaj aplikację</string>
+    <string name="custom_search">Szukaj aplikacji</string>
+    <string name="custom_blocked_sub">Zablokowana całkowicie</string>
+    <string name="custom_remove">Usuń</string>
+    <string name="custom_none_left">Brak innych aplikacji do dodania.</string>
+    <string name="custom_note">Ustawień, aplikacji Telefon i ekranu głównego nie da się zablokować, więc nigdy nie stracisz dostępu do telefonu.</string>
+</resources>

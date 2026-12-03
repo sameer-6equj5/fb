@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">상태 및 업데이트</string>
+    <string name="f_status_sub">연락처의 상태와 채널을 숨겨요. 채팅과 통화는 계속 사용할 수 있어요</string>
+    <string name="shortcut_chats">채팅</string>
+    <string name="section_custom">내 앱</string>
+    <string name="custom_intro">다른 앱도 완전히 차단할 수 있어요. 열리는 즉시 닫혀요.</string>
+    <string name="custom_add">앱 추가</string>
+    <string name="custom_search">앱 검색</string>
+    <string name="custom_blocked_sub">완전히 차단됨</string>
+    <string name="custom_remove">해제</string>
+    <string name="custom_none_left">더 추가할 앱이 없어요.</string>
+    <string name="custom_note">설정, 전화 앱, 홈 화면은 차단할 수 없어서 휴대전화를 못 쓰게 되는 일은 없어요.</string>
+</resources>

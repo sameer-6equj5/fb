@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">Panatilihing sarado ang mga app na nakakaabala.</string>
+    <string name="lite_setup_title">Dalawang hakbang para makapagsimula</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="one">app na isinara ngayong araw</item>
+        <item quantity="other">app na isinara ngayong araw</item>
+    </plurals>
+    <string name="lite_keepalive_title">Panatilihing tumatakbo ang FeedBlock Lite</string>
+    <string name="lite_stats_on_hidden">Naka-on ang FeedBlock Lite</string>
+    <string name="lite_strict_confirm_body">Habang naka-on ang strict mode, hindi mo mao-off ang mga block o mababago ang exam mode, at kailangang maghintay ng 2 minuto para i-off ito.\n\nSa loob lang ng FeedBlock Lite ito gumagana: ikaw pa rin ang may kontrol sa sariling settings ng Android.</string>
+</resources>

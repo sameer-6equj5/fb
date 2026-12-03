@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">સ્ટેટસ અને અપડેટ</string>
+    <string name="f_status_sub">સંપર્કોના સ્ટેટસ અને ચૅનલ છુપાવે છે. ચૅટ અને કૉલ ચાલુ રહે છે</string>
+    <string name="shortcut_chats">ચૅટ</string>
+    <string name="section_custom">તમારી ઍપ</string>
+    <string name="custom_intro">બીજી કોઈ પણ ઍપ પૂરેપૂરી બ્લૉક કરો. તે ખૂલતાંની સાથે જ બંધ થઈ જાય છે.</string>
+    <string name="custom_add">ઍપ ઉમેરો</string>
+    <string name="custom_search">ઍપ શોધો</string>
+    <string name="custom_blocked_sub">પૂરેપૂરી બ્લૉક કરેલી</string>
+    <string name="custom_remove">દૂર કરો</string>
+    <string name="custom_none_left">ઉમેરવા માટે બીજી કોઈ ઍપ નથી.</string>
+    <string name="custom_note">સેટિંગ, ફોન ઍપ અને હોમ સ્ક્રીન બ્લૉક કરી શકાતાં નથી, જેથી તમે હંમેશાં તમારો ફોન વાપરી શકો.</string>
+</resources>

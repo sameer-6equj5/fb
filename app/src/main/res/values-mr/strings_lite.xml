@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">लक्ष विचलित करणारी अ‍ॅप्स बंद ठेवा.</string>
+    <string name="lite_setup_title">सुरुवात करण्यासाठी फक्त दोन पायऱ्या</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="one">अ‍ॅप आज थांबवले</item>
+        <item quantity="other">अ‍ॅप्स आज थांबवली</item>
+    </plurals>
+    <string name="lite_keepalive_title">FeedBlock Lite सुरू ठेवा</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite सुरू आहे</string>
+    <string name="lite_strict_confirm_body">कडक मोड सुरू असताना तुम्ही ब्लॉक बंद करू शकत नाही किंवा परीक्षा मोड बदलू शकत नाही, आणि तो बंद करण्यासाठी 2 मिनिटे थांबावे लागते.\n\nहे फक्त FeedBlock Lite मध्येच काम करते: Android च्या स्वतःच्या सेटिंग्ज तुमच्याच नियंत्रणात राहतात.</string>
+</resources>

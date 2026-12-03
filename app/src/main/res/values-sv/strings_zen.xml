@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Munkläge</string>
+    <string name="zen_sub">Bara samtal och meddelanden. Alla andra appar förblir stängda.</string>
+    <string name="zen_how_long">Hur länge?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d minut</item>
+        <item quantity="other">%1$d minuter</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d timme</item>
+        <item quantity="other">%1$d timmar</item>
+    </plurals>
+    <string name="zen_until_off">Tills jag stänger av det</string>
+    <string name="zen_start">Starta munkläge</string>
+    <string name="zen_left">Munkläge · %1$s kvar</string>
+    <string name="zen_on">Munkläge är på</string>
+    <string name="zen_end">Avsluta munkläge</string>
+    <string name="zen_also_allow">Tillåt även</string>
+    <string name="zen_also_allow_hint">Till exempel Maps, en betalapp eller en studieapp.</string>
+    <string name="zen_note">Inställningar, hemskärmen, tangentbordet och nödsamtal fungerar alltid.</string>
+    <string name="zen_toast">Munkläge: just nu bara samtal och meddelanden</string>
+</resources>

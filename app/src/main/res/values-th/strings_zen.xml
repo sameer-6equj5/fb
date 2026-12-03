@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">โหมด Monk</string>
+    <string name="zen_sub">ใช้ได้เฉพาะการโทรและข้อความ แอปอื่นทั้งหมดจะปิดอยู่</string>
+    <string name="zen_how_long">นานเท่าไร</string>
+    <plurals name="zen_minutes">
+        <item quantity="other">%1$d นาที</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="other">%1$d ชั่วโมง</item>
+    </plurals>
+    <string name="zen_until_off">จนกว่าฉันจะปิด</string>
+    <string name="zen_start">เริ่มโหมด Monk</string>
+    <string name="zen_left">โหมด Monk · เหลือ %1$s</string>
+    <string name="zen_on">โหมด Monk เปิดอยู่</string>
+    <string name="zen_end">จบโหมด Monk</string>
+    <string name="zen_also_allow">อนุญาตเพิ่มเติม</string>
+    <string name="zen_also_allow_hint">เช่น แผนที่ แอปชำระเงิน หรือแอปเรียน</string>
+    <string name="zen_note">การตั้งค่า หน้าจอหลัก แป้นพิมพ์ และการโทรฉุกเฉินใช้ได้เสมอ</string>
+    <string name="zen_toast">โหมด Monk: ตอนนี้ใช้ได้เฉพาะการโทรและข้อความ</string>
+</resources>

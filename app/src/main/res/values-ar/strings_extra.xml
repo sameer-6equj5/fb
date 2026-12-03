@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">الحالة والمستجدات</string>
+    <string name="f_status_sub">يخفي حالات جهات الاتصال والقنوات. تظل الدردشات والمكالمات متاحة</string>
+    <string name="shortcut_chats">الدردشات</string>
+    <string name="section_custom">تطبيقاتك</string>
+    <string name="custom_intro">احظر أي تطبيق آخر بالكامل. يُغلق فور فتحه.</string>
+    <string name="custom_add">إضافة تطبيق</string>
+    <string name="custom_search">البحث في التطبيقات</string>
+    <string name="custom_blocked_sub">محظور بالكامل</string>
+    <string name="custom_remove">إزالة</string>
+    <string name="custom_none_left">لا توجد تطبيقات أخرى لإضافتها.</string>
+    <string name="custom_note">لا يمكن حظر الإعدادات وتطبيق الهاتف والشاشة الرئيسية، لذا يمكنك دائمًا استخدام هاتفك.</string>
+</resources>

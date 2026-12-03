@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Alles selecteren</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">%1$d app blokkeren</item>
+        <item quantity="other">%1$d apps blokkeren</item>
+    </plurals>
+    <string name="custom_block_all">Alle apps blokkeren</string>
+    <string name="custom_block_all_sub">Alles gaat dicht behalve bellen en berichten</string>
+    <string name="custom_block_all_title">Alle apps blokkeren?</string>
+    <string name="custom_block_all_body">Elke app gaat dicht zodra hij opent. Bellen, berichten, Instellingen en het toetsenbord blijven werken. Je kunt dit hier altijd weer ongedaan maken.</string>
+    <string name="custom_block_all_confirm">Alles blokkeren</string>
+    <string name="custom_unblock_all">Alles deblokkeren</string>
+    <string name="custom_unblock_all_title">Alle apps deblokkeren?</string>
+    <string name="custom_unblock_all_body">Elke app in deze lijst gaat weer open, net als de apps die “Alle apps blokkeren” heeft uitgezet.</string>
+</resources>

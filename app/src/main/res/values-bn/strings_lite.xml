@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">মনোযোগ নষ্ট করা অ্যাপ বন্ধ রাখুন।</string>
+    <string name="lite_setup_title">শুরু করতে দুটি ধাপ</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="one">অ্যাপ আজ বন্ধ করা হয়েছে</item>
+        <item quantity="other">অ্যাপ আজ বন্ধ করা হয়েছে</item>
+    </plurals>
+    <string name="lite_keepalive_title">FeedBlock Lite চালু রাখুন</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite চালু আছে</string>
+    <string name="lite_strict_confirm_body">স্ট্রিক্ট মোড চালু থাকলে আপনি ব্লক বন্ধ করতে বা পরীক্ষা মোড বদলাতে পারবেন না, আর এটি বন্ধ করতে 2 মিনিট অপেক্ষা করতে হবে।\n\nএটি শুধু FeedBlock Lite-এর ভেতরে কাজ করে: Android-এর নিজস্ব সেটিংস আপনার নিয়ন্ত্রণেই থাকে।</string>
+</resources>

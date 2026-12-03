@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Modo monje</string>
+    <string name="zen_sub">Solo llamadas y mensajes. Las demás apps se quedan cerradas.</string>
+    <string name="zen_how_long">¿Durante cuánto tiempo?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d minuto</item>
+        <item quantity="many">%1$d minutos</item>
+        <item quantity="other">%1$d minutos</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d hora</item>
+        <item quantity="many">%1$d horas</item>
+        <item quantity="other">%1$d horas</item>
+    </plurals>
+    <string name="zen_until_off">Hasta que lo desactive</string>
+    <string name="zen_start">Iniciar modo monje</string>
+    <string name="zen_left">Modo monje · termina en %1$s</string>
+    <string name="zen_on">El modo monje está activado</string>
+    <string name="zen_end">Finalizar modo monje</string>
+    <string name="zen_also_allow">Permitir también</string>
+    <string name="zen_also_allow_hint">Por ejemplo, Maps, una app de pagos o una app para estudiar.</string>
+    <string name="zen_note">Ajustes, la pantalla de inicio, el teclado y las llamadas de emergencia siempre funcionan.</string>
+    <string name="zen_toast">Modo monje: ahora solo llamadas y mensajes</string>
+</resources>

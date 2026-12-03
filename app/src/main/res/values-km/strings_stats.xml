@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">7 ថ្ងៃចុងក្រោយ</string>
+    <plurals name="stats_total">
+        <item quantity="other">បានបញ្ឈប់ %1$d ដង</item>
+    </plurals>
+    <string name="stats_top">បញ្ឈប់ច្រើនជាងគេ</string>
+    <string name="stats_monk">មុខងារ Monk៖ %1$s</string>
+    <string name="stats_empty">មិនបានបញ្ឈប់អ្វីទេក្នុងរយៈពេល 7 ថ្ងៃចុងក្រោយ។</string>
+    <string name="stats_private">រក្សាទុកតែនៅលើទូរសព្ទនេះប៉ុណ្ណោះ។ មិនដែលផ្ញើទៅកន្លែងណាឡើយ។</string>
+    <string name="stats_hide">លាក់</string>
+    <string name="stats_reset">កំណត់ឡើងវិញ</string>
+    <string name="stats_hidden">ស្ថិតិត្រូវបានលាក់</string>
+    <string name="stats_show">បង្ហាញ</string>
+    <string name="stats_reset_title">កំណត់ស្ថិតិឡើងវិញ?</string>
+    <string name="stats_reset_body">វានឹងសម្អាតការរាប់ និងពេលវេលាមុខងារ Monk របស់អ្នក។ ការទប់ស្កាត់របស់អ្នកនៅដដែល។</string>
+    <string name="stats_on_hidden">FeedBlock កំពុងបើក</string>
+    <string name="stats_bar_desc">%1$s៖ %2$d</string>
+    <string name="premium_feature_stats">ស្ថិតិប្រចាំសប្តាហ៍ រក្សាទុកតែនៅលើទូរសព្ទរបស់អ្នក</string>
+    <string name="premium_feature_monk">មុខងារ Monk៖ តែការហៅ និងសារប៉ុណ្ណោះ កម្មវិធីផ្សេងទៀតទាំងអស់នៅតែបិទ</string>
+</resources>

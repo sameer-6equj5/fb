@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">मोंक मोड</string>
+    <string name="zen_sub">केवल कॉल आ संदेश। आन सभ एप बन्द रहैत अछि।</string>
+    <string name="zen_how_long">कतेक समय लेल?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d मिनट</item>
+        <item quantity="other">%1$d मिनट</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d घंटा</item>
+        <item quantity="other">%1$d घंटा</item>
+    </plurals>
+    <string name="zen_until_off">जा धरि हम बन्द नहि करी</string>
+    <string name="zen_start">मोंक मोड शुरू करू</string>
+    <string name="zen_left">मोंक मोड · %1$s बाँकी</string>
+    <string name="zen_on">मोंक मोड चालू अछि</string>
+    <string name="zen_end">मोंक मोड बन्द करू</string>
+    <string name="zen_also_allow">इहो सभ चलए दिअ</string>
+    <string name="zen_also_allow_hint">जेना Maps, पेमेंट एप वा पढ़ाइक एप।</string>
+    <string name="zen_note">सेटिंग्स, होम स्क्रीन, कीबोर्ड आ आपातकालीन कॉल सदिखन चलैत अछि।</string>
+    <string name="zen_toast">मोंक मोड: एखन केवल कॉल आ संदेश</string>
+</resources>

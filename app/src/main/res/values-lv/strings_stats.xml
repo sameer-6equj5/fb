@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">Pēdējās 7 dienas</string>
+    <plurals name="stats_total">
+        <item quantity="zero">Apturēts %1$d reižu</item>
+        <item quantity="one">Apturēts %1$d reizi</item>
+        <item quantity="other">Apturēts %1$d reizes</item>
+    </plurals>
+    <string name="stats_top">Visbiežāk apturēts</string>
+    <string name="stats_monk">Mūka režīms: %1$s</string>
+    <string name="stats_empty">Pēdējās 7 dienās nekas nav apturēts.</string>
+    <string name="stats_private">Glabājas tikai šajā tālrunī. Nekad nekur netiek sūtīts.</string>
+    <string name="stats_hide">Paslēpt</string>
+    <string name="stats_reset">Atiestatīt</string>
+    <string name="stats_hidden">Statistika ir paslēpta</string>
+    <string name="stats_show">Rādīt</string>
+    <string name="stats_reset_title">Vai atiestatīt statistiku?</string>
+    <string name="stats_reset_body">Tiks dzēsti tavi skaitītāji un mūka režīma laiks. Tavi bloķējumi paliek tādi, kādi ir.</string>
+    <string name="stats_on_hidden">FeedBlock ir ieslēgts</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_monk">Mūka režīms: tikai zvani un ziņas, visas pārējās lietotnes paliek aizvērtas</string>
+    <string name="premium_feature_stats">Nedēļas statistika, kas glabājas tikai tavā tālrunī</string>
+</resources>

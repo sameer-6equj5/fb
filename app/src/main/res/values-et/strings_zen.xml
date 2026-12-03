@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Mungarežiim</string>
+    <string name="zen_sub">Ainult kõned ja sõnumid. Kõik muud rakendused jäävad suletuks.</string>
+    <string name="zen_how_long">Kui kauaks?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d minut</item>
+        <item quantity="other">%1$d minutit</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d tund</item>
+        <item quantity="other">%1$d tundi</item>
+    </plurals>
+    <string name="zen_until_off">Kuni ise välja lülitan</string>
+    <string name="zen_start">Käivita mungarežiim</string>
+    <string name="zen_left">Mungarežiim · jäänud %1$s</string>
+    <string name="zen_on">Mungarežiim on sees</string>
+    <string name="zen_end">Lõpeta mungarežiim</string>
+    <string name="zen_also_allow">Luba ka</string>
+    <string name="zen_also_allow_hint">Näiteks Maps, makserakendus või õppimisrakendus.</string>
+    <string name="zen_note">Seaded, avakuva, klaviatuur ja hädaabikõned töötavad alati.</string>
+    <string name="zen_toast">Mungarežiim: praegu ainult kõned ja sõnumid</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">Aplicația bancară sau UPI nu se deschide?</string>
+    <string name="guard_done">Gata</string>
+    <string name="keepalive_title">Menține FeedBlock activ</string>
+    <string name="keepalive_battery">Permite rularea în fundal</string>
+    <string name="keepalive_autostart">Permite pornirea automată</string>
+</resources>

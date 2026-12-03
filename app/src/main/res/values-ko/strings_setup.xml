@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">은행 앱이나 UPI 앱이 열리지 않나요?</string>
+    <string name="guard_done">완료</string>
+    <string name="keepalive_title">FeedBlock 계속 실행</string>
+    <string name="keepalive_battery">백그라운드 실행 허용</string>
+    <string name="keepalive_autostart">자동 시작 허용</string>
+</resources>

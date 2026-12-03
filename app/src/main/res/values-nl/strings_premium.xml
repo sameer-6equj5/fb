@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_description_v2">FeedBlock leest de opbouw van schermen in de apps die je kiest om suggestiefeeds te verbergen en Shorts en Reels te sluiten, zodat je zoekt wat je nodig hebt in plaats van te scrollen. Wat het leest, wordt nooit opgeslagen of ergens naartoe gestuurd.</string>
+    <string name="disclosure_body_v2">FeedBlock gebruikt de toegankelijkheidsservice van Android om de opbouw van schermen te lezen in de apps die hier staan, zoals welk tabblad open is, zodat het feeds kan verbergen en Shorts en Reels kan sluiten.\n\nWat het op je scherm leest, wordt nooit opgeslagen of ergens naartoe gestuurd. De gratis versie toont advertenties, die internet en de advertentie-ID van je apparaat gebruiken. Premium heeft geen advertenties. Schermopnamen worden alleen bewaard als je er zelf een start, en verlaten je telefoon alleen als je ze deelt.</string>
+    <string name="footer_v2">Wat FeedBlock op je scherm ziet, verlaat nooit je telefoon.</string>
+    <string name="ad_privacy">Privacykeuzes voor advertenties</string>
+
+    <string name="section_premium">Premium</string>
+    <string name="section_games">Games</string>
+    <string name="section_shopping">Shoppen &amp; eten</string>
+    <string name="f_shop_home_sub">Verbergt aanbevolen producten. Zoeken, winkelwagen en bestellingen werken nog</string>
+    <string name="f_food_home_sub">Verbergt voorgestelde gerechten en aanbiedingen. Zoeken en bestellingen werken nog</string>
+    <string name="premium_title">FeedBlock Premium</string>
+    <string name="premium_pitch">Blijf gefocust, ook op zwakke dagen.</string>
+    <string name="premium_feature_strict">Strikte modus: blokkades kun je niet uitzetten in een zwak moment</string>
+    <string name="premium_feature_exam">Examenmodus: studietijden met games en streaming op slot, plus een aftelling naar je examen</string>
+    <string name="premium_feature_no_ads">Geen advertenties</string>
+    <string name="premium_go">Premium nemen</string>
+    <string name="premium_active">Premium is actief</string>
+    <string name="premium_unavailable">Aankopen werken zodra FeedBlock via Google Play is geïnstalleerd.</string>
+    <string name="premium_yearly">Jaarlijks</string>
+    <string name="premium_monthly">Maandelijks</string>
+    <string name="premium_lifetime">Levenslang</string>
+    <string name="premium_tester">Testversie: Premium ontgrendelen</string>
+    <string name="premium_needed">Onderdeel van Premium</string>
+    <string name="cancel">Annuleren</string>
+    <string name="ok">OK</string>
+
+    <string name="strict_title">Strikte modus</string>
+    <string name="strict_sub">Blokkades kun je toevoegen, maar niet verwijderen</string>
+    <string name="strict_confirm_title">Strikte modus aanzetten?</string>
+    <string name="strict_confirm_body">Zolang de strikte modus aan staat, kun je geen blokkades uitzetten of de examenmodus wijzigen, en voor uitzetten moet je 2 minuten wachten.\n\nDit werkt alleen binnen FeedBlock: de toegankelijkheidsinstellingen van Android blijven in jouw handen.</string>
+    <string name="strict_turn_on">Aanzetten</string>
+    <string name="strict_request_off">Strikte modus uitzetten</string>
+    <string name="strict_waiting">Haal even adem. Je kunt hem uitzetten over %1$d:%2$02d.</string>
+    <string name="strict_ready">Typ dit om de strikte modus uit te zetten: %1$s</string>
+    <string name="strict_phrase">Ik verlies mijn focus</string>
+    <string name="strict_confirm_off">Uitzetten</string>
+    <string name="strict_keep">Aan laten</string>
+    <string name="strict_locked">Vergrendeld door strikte modus</string>
+
+    <string name="exam_title">Examenmodus</string>
+    <string name="exam_sub">Studietijden met afleidingen op slot</string>
+    <string name="exam_name_hint">Naam van examen, bijv. SSC CGL</string>
+    <string name="exam_date">Examendatum</string>
+    <string name="exam_date_pick">Kies een datum</string>
+    <string name="exam_hours">Studietijden</string>
+    <string name="exam_days">Dagen</string>
+    <string name="exam_block_also">Tijdens studietijden ook blokkeren</string>
+    <string name="exam_group_social">Sociale apps</string>
+    <string name="exam_group_short_video">Apps voor korte video\'s &amp; series</string>
+    <string name="exam_group_streaming">Streamingapps</string>
+    <string name="exam_group_games">Games</string>
+    <string name="exam_note">Alle feeds blijven geblokkeerd tijdens studietijden. YouTube blijft open voor colleges.</string>
+    <string name="exam_study_now">Studietijd tot %1$s</string>
+    <string name="exam_day">Examendag. Je kunt het!</string>
+    <plurals name="exam_countdown">
+        <item quantity="one">Nog %1$d dag tot %2$s</item>
+        <item quantity="other">Nog %1$d dagen tot %2$s</item>
+    </plurals>
+    <string name="exam_your_exam">je examen</string>
+</resources>

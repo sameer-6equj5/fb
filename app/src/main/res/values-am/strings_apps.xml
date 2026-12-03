@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">ሁሉንም ምረጥ</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">%1$d መተግበሪያ አግድ</item>
+        <item quantity="other">%1$d መተግበሪያዎችን አግድ</item>
+    </plurals>
+    <string name="custom_block_all">ሁሉንም መተግበሪያዎች አግድ</string>
+    <string name="custom_block_all_sub">ከጥሪዎች እና ከጽሑፍ መልዕክቶች በስተቀር ሁሉም ነገር ይዘጋል</string>
+    <string name="custom_block_all_title">ሁሉም መተግበሪያዎች ይታገዱ?</string>
+    <string name="custom_block_all_body">እያንዳንዱ መተግበሪያ ሲከፈት ይዘጋል። ጥሪዎች፣ መልዕክቶች፣ ቅንብሮች እና የቁልፍ ሰሌዳው አሁንም ይሰራሉ። ይህንን በማንኛውም ጊዜ እዚህ መቀልበስ ይችላሉ።</string>
+    <string name="custom_block_all_confirm">ሁሉንም አግድ</string>
+    <string name="custom_unblock_all">የሁሉንም እገዳ አንሳ</string>
+    <string name="custom_unblock_all_title">የሁሉም መተግበሪያዎች እገዳ ይነሳ?</string>
+    <string name="custom_unblock_all_body">በዚህ ዝርዝር ውስጥ ያለ እያንዳንዱ መተግበሪያ እንደገና ይከፈታል፤ «ሁሉንም መተግበሪያዎች አግድ» ያጠፋቸው መተግበሪያዎችም እንዲሁ።</string>
+</resources>

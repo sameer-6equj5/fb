@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">मोंक मोड</string>
+    <string name="zen_sub">सिर्फ कॉल ते संदेश। बाकी सारे ऐप्प बंद रौंह्दे न।</string>
+    <string name="zen_how_long">किन्ने चिर आस्तै?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d मिंट</item>
+        <item quantity="other">%1$d मिंट</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d घंटा</item>
+        <item quantity="other">%1$d घंटे</item>
+    </plurals>
+    <string name="zen_until_off">जदूं तगर मैं बंद नेईं करां</string>
+    <string name="zen_start">मोंक मोड शुरू करो</string>
+    <string name="zen_left">मोंक मोड · %1$s बाकी</string>
+    <string name="zen_on">मोंक मोड चालू ऐ</string>
+    <string name="zen_end">मोंक मोड बंद करो</string>
+    <string name="zen_also_allow">इनें गी बी इजाजत देओ</string>
+    <string name="zen_also_allow_hint">जियां Maps, पेमेंट ऐप्प जां पढ़ाई दा ऐप्प।</string>
+    <string name="zen_note">सेटिंगां, होम स्क्रीन, कीबोर्ड ते एमरजेंसी कॉल हमेशां चलदे न।</string>
+    <string name="zen_toast">मोंक मोड: हून सिर्फ कॉल ते संदेश</string>
+</resources>

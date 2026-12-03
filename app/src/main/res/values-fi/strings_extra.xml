@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Tila ja päivitykset</string>
+    <string name="f_status_sub">Piilottaa yhteystietojen tilapäivitykset ja kanavat. Chatit ja puhelut toimivat edelleen</string>
+    <string name="shortcut_chats">Chatit</string>
+    <string name="section_custom">Omat sovellukset</string>
+    <string name="custom_intro">Estä mikä tahansa muu sovellus kokonaan. Se sulkeutuu heti avautuessaan.</string>
+    <string name="custom_add">Lisää sovellus</string>
+    <string name="custom_search">Hae sovelluksia</string>
+    <string name="custom_blocked_sub">Estetty kokonaan</string>
+    <string name="custom_remove">Poista</string>
+    <string name="custom_none_left">Ei muita lisättäviä sovelluksia.</string>
+    <string name="custom_note">Asetuksia, puhelinsovellusta ja aloitusnäyttöä ei voi estää, joten et koskaan jää lukkojen taakse.</string>
+</resources>

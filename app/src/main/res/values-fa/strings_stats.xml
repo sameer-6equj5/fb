@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">۷ روز گذشته</string>
+    <plurals name="stats_total">
+        <item quantity="one">%1$d بار متوقف شد</item>
+        <item quantity="other">%1$d بار متوقف شد</item>
+    </plurals>
+    <string name="stats_top">بیشترین توقف</string>
+    <string name="stats_monk">حالت راهب: %1$s</string>
+    <string name="stats_empty">در ۷ روز گذشته چیزی متوقف نشد.</string>
+    <string name="stats_private">فقط روی همین تلفن نگه داشته می‌شود. هرگز به جایی ارسال نمی‌شود.</string>
+    <string name="stats_hide">پنهان کردن</string>
+    <string name="stats_reset">بازنشانی</string>
+    <string name="stats_hidden">آمار پنهان است</string>
+    <string name="stats_show">نمایش</string>
+    <string name="stats_reset_title">آمار بازنشانی شود؟</string>
+    <string name="stats_reset_body">با این کار شمارش‌ها و زمان حالت راهب پاک می‌شود. مسدودسازی‌های شما همان‌طور که هست می‌ماند.</string>
+    <string name="stats_on_hidden">FeedBlock روشن است</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">آمار هفتگی، فقط روی تلفن شما</string>
+    <string name="premium_feature_monk">حالت راهب: فقط تماس‌ها و پیام‌ها، همهٔ برنامه‌های دیگر بسته می‌مانند</string>
+</resources>

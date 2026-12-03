@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">สถานะและอัปเดต</string>
+    <string name="f_status_sub">ซ่อนสถานะของผู้ติดต่อและช่อง แชทและการโทรยังใช้ได้</string>
+    <string name="shortcut_chats">แชท</string>
+    <string name="section_custom">แอปของคุณ</string>
+    <string name="custom_intro">บล็อกแอปอื่นใดก็ได้ทั้งแอป แอปจะปิดทันทีที่เปิด</string>
+    <string name="custom_add">เพิ่มแอป</string>
+    <string name="custom_search">ค้นหาแอป</string>
+    <string name="custom_blocked_sub">บล็อกทั้งแอปแล้ว</string>
+    <string name="custom_remove">นำออก</string>
+    <string name="custom_none_left">ไม่มีแอปอื่นให้เพิ่มแล้ว</string>
+    <string name="custom_note">การตั้งค่า แอปโทรศัพท์ และหน้าจอหลักบล็อกไม่ได้ คุณจึงใช้โทรศัพท์ได้เสมอ</string>
+</resources>

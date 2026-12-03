@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="try_open">و یې ازمویئ: %1$s پرانیزئ</string>
+    <string name="capture_link">کوم څه نه دي بلاک شوي؟</string>
+</resources>

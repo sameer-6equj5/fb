@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">ปิดแอปที่ทำให้เสียสมาธิไว้</string>
+    <string name="lite_setup_title">อีกสองขั้นตอนก็เริ่มได้</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="other">แอปที่ปิดวันนี้</item>
+    </plurals>
+    <string name="lite_keepalive_title">ให้ FeedBlock Lite ทำงานตลอด</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite เปิดอยู่</string>
+    <string name="lite_strict_confirm_body">ขณะที่โหมดเข้มงวดเปิดอยู่ คุณจะปิดการบล็อกหรือเปลี่ยนโหมดสอบไม่ได้ และการปิดโหมดนี้ต้องรอ 2 นาที\n\nโหมดนี้มีผลภายใน FeedBlock Lite เท่านั้น การตั้งค่าของ Android ยังอยู่ในการควบคุมของคุณ</string>
+</resources>

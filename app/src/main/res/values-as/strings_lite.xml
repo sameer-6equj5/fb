@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">মন বিচলিত কৰা এপবোৰ বন্ধ কৰি ৰাখক।</string>
+    <string name="lite_setup_title">আৰম্ভ কৰিবলৈ মাত্ৰ দুটা পদক্ষেপ</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="one">এপ আজি বন্ধ কৰা হ\'ল</item>
+        <item quantity="other">এপ আজি বন্ধ কৰা হ\'ল</item>
+    </plurals>
+    <string name="lite_keepalive_title">FeedBlock Lite চলি থাকিবলৈ দিয়ক</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite অন আছে</string>
+    <string name="lite_strict_confirm_body">কঠোৰ ম\'ড অন থকা সময়ত আপুনি ব্লক অফ কৰিব বা পৰীক্ষা ম\'ড সলনি কৰিব নোৱাৰিব, আৰু ইয়াক অফ কৰিবলৈ 2 মিনিট অপেক্ষা কৰিব লাগিব।\n\nই কেৱল FeedBlock Lite-ৰ ভিতৰতহে কাম কৰে: Android-ৰ নিজা ছেটিং আপোনাৰ নিয়ন্ত্ৰণতে থাকে।</string>
+</resources>

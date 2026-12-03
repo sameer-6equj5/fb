@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Statut et Actus</string>
+    <string name="f_status_sub">Masque les statuts de vos contacts et les chaînes. Les discussions et les appels restent accessibles</string>
+    <string name="shortcut_chats">Discussions</string>
+    <string name="section_custom">Vos applis</string>
+    <string name="custom_intro">Bloquez complètement n\'importe quelle autre appli. Elle se ferme dès qu\'elle s\'ouvre.</string>
+    <string name="custom_add">Ajouter une appli</string>
+    <string name="custom_search">Rechercher des applis</string>
+    <string name="custom_blocked_sub">Bloquée entièrement</string>
+    <string name="custom_remove">Retirer</string>
+    <string name="custom_none_left">Aucune autre appli à ajouter.</string>
+    <string name="custom_note">Les Paramètres, l\'appli Téléphone et l\'écran d\'accueil ne peuvent pas être bloqués : vous gardez toujours l\'accès à votre téléphone.</string>
+</resources>

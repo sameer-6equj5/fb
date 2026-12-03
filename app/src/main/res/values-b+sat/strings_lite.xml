@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lite-only lines derived from this language's existing translations (no new translation). -->
+<resources>
+    <string name="lite_keepalive_title">FeedBlock Lite ᱪᱟᱹᱞᱩ ᱫᱚᱦᱚᱭ ᱢᱮ</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite ᱪᱟᱹᱞᱩ ᱢᱮᱱᱟᱜᱼᱟ</string>
+    <string name="lite_strict_confirm_body">ᱠᱚᱴᱷᱚᱨ ᱢᱳᱰ ᱪᱟᱹᱞᱩ ᱛᱟᱦᱮᱸ ᱚᱠᱛᱚ, ᱟᱢ ᱵᱞᱚᱠ ᱵᱚᱸᱫᱚ ᱥᱮ ᱯᱚᱨᱤᱠᱷᱟ ᱢᱳᱰ ᱵᱚᱫᱚᱞ ᱵᱟᱝ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ, ᱟᱨ ᱵᱚᱸᱫᱚ ᱞᱟᱹᱜᱤᱫ 2 ᱢᱤᱱᱤᱴ ᱛᱟᱹᱝᱜᱤ ᱦᱩᱭᱩᱜᱼᱟ᱾</string>
+</resources>

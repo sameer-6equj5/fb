@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_description_v2">FeedBlock आ नोंथाङा सायखनाय एपफोरनि स्क्रीननि लेआउटखौ फरायो, जेनो सुझाव होनाय फीडफोरखौ दोनखुनो आरो Shorts आरो Reels खौ बन्द खालामनो हायो, आरो नोंथाङा स्क्रल खालामनायनि सोलायै नोंथाङनो गोनांथि जानाय मुवाखौ नागिरनो हायो। बेयो जायखौ फरायो, बेखौ जेब्लाबो दोनजाया आरो जेराबो हरजाया।</string>
+    <string name="disclosure_body_v2">FeedBlock आ बेयाव दिन्थिनाय एपफोरनि स्क्रीननि लेआउटखौ, जेरै माबे टेबआ खेवनाय दं, फरायनो थाखाय Android नि Accessibility सार्भिसखौ बाहायो, जेनो फीडखौ दोनखुनो आरो Shorts आरो Reels खौ बन्द खालामनो हायो।\n\nनोंथाङनि स्क्रीनाव बेयो जायखौ फरायो, बेखौ जेब्लाबो दोनजाया आरो जेराबो हरजाया। फ्री भार्सनआव बिग्यापनफोरखौ दिन्थियो, बेफोरा इन्टारनेट आरो नोंथाङनि डिभाइसनि बिग्यापन ID खौ बाहायो। Premium आव जेबो बिग्यापन गैया। स्क्रीन केप्चारफोरा नोंथाङा गावनो जागायब्लासो दोनजायो, आरो नोंथाङा शेयार खालामब्लासो नोंथाङनि फोननिफ्राय ओंखारो।</string>
+    <string name="footer_v2">नोंथाङनि स्क्रीनाव FeedBlock आ जायखौ नुयो, बेयो जेब्लाबो नोंथाङनि फोननिफ्राय ओंखारा।</string>
+    <string name="ad_privacy">बिग्यापननि प्राइभेसि सायखनाय</string>
+
+    <string name="section_premium">Premium</string>
+    <string name="section_games">गेम</string>
+    <string name="section_shopping">सपिं आरो आदार</string>
+    <string name="f_shop_home_sub">सुझाव होनाय मुवाफोरखौ दोनखुयो। नागिरनाय, कार्ट आरो अर्डारा दाबो हाबा मावो</string>
+    <string name="f_food_home_sub">सुझाव होनाय जाथाय आरो अफारफोरखौ दोनखुयो। नागिरनाय आरो अर्डारा दाबो हाबा मावो</string>
+    <string name="premium_title">FeedBlock Premium</string>
+    <string name="premium_pitch">गोहो गैयि सानफोरावबो मोन थि खालामना थाखो।</string>
+    <string name="premium_feature_strict">स्ट्रिक्ट मड: गोहो गैयि समावबो ब्लकखौ अफ खालामनो हाया</string>
+    <string name="premium_feature_exam">आनजाद मड: फरायनाय समाव गेम आरो स्ट्रिमिं लक, आरो आनजादनि काउन्टडाउन</string>
+    <string name="premium_feature_no_ads">जेबो बिग्यापन गैया</string>
+    <string name="premium_go">Premium ला</string>
+    <string name="premium_active">Premium आ अन दं</string>
+    <string name="premium_unavailable">FeedBlock खौ Google Play निफ्राय इनस्टल खालामब्लासो बायनो हायो।</string>
+    <string name="premium_yearly">बोसोरारि</string>
+    <string name="premium_monthly">दानारि</string>
+    <string name="premium_lifetime">जिउ गासै</string>
+    <string name="premium_tester">टेस्टार बिल्ड: Premium आनलक खालाम</string>
+    <string name="premium_needed">Premium नि बाहागो</string>
+    <string name="cancel">बातिल खालाम</string>
+    <string name="ok">मोजां</string>
+
+    <string name="strict_title">स्ट्रिक्ट मड</string>
+    <string name="strict_sub">ब्लक दाजाबनो हायो, नाथाय बोखारनो हाया</string>
+    <string name="strict_confirm_title">स्ट्रिक्ट मड अन खालामनो?</string>
+    <string name="strict_confirm_body">स्ट्रिक्ट मड अन थानाय समाव, नोंथाङा ब्लकखौ अफ खालामनो एबा आनजाद मडखौ सोलायनो हाया, आरो बेखौ अफ खालामनो थाखाय 2 मिनिट नेथ्रोनांगोन।\n\nबेयो FeedBlock नि सिङावसो हाबा मावो: Android नि गावनि Accessibility सेटिंफोरा नोंथाङनि खान्थियाव थायो।</string>
+    <string name="strict_turn_on">अन खालाम</string>
+    <string name="strict_request_off">स्ट्रिक्ट मड अफ खालाम</string>
+    <string name="strict_waiting">इसे जिराय ला। %1$d:%2$02d उनाव नोंथाङा बेखौ अफ खालामनो हागोन।</string>
+    <string name="strict_ready">स्ट्रिक्ट मड अफ खालामनो थाखाय टाइप खालाम: %1$s</string>
+    <string name="strict_phrase">आंनि मोन गोमागोन</string>
+    <string name="strict_confirm_off">अफ खालाम</string>
+    <string name="strict_keep">अन खालामना दोन</string>
+    <string name="strict_locked">स्ट्रिक्ट मडआ लक खालामनाय</string>
+
+    <string name="exam_title">आनजाद मड</string>
+    <string name="exam_sub">फरायनाय समय, मोन गोमाहोग्रा मुवा लक</string>
+    <string name="exam_name_hint">आनजादनि मुं, जेरै SSC CGL</string>
+    <string name="exam_date">आनजादनि तारिख</string>
+    <string name="exam_date_pick">तारिख सायख</string>
+    <string name="exam_hours">फरायनाय समय</string>
+    <string name="exam_days">सानफोर</string>
+    <string name="exam_block_also">फरायनाय समाव बेफोरखौबो ब्लक खालाम</string>
+    <string name="exam_group_social">सोसियाल एप</string>
+    <string name="exam_group_short_video">सर्ट भिडियो आरो ड्रामा एप</string>
+    <string name="exam_group_streaming">स्ट्रिमिं एप</string>
+    <string name="exam_group_games">गेम</string>
+    <string name="exam_note">फरायनाय समाव गासै फीडआ ब्लक जाना थायो। लेक्चारनि थाखाय YouTube आ खेवना थायो।</string>
+    <string name="exam_study_now">%1$s सिम फरायनाय समय</string>
+    <string name="exam_day">दिनै आनजादनि सान। नोंथाङा हागोन!</string>
+    <plurals name="exam_countdown">
+        <item quantity="one">%2$s सिम %1$d सान बाकि</item>
+        <item quantity="other">%2$s सिम %1$d सान बाकि</item>
+    </plurals>
+    <string name="exam_your_exam">नोंथाङनि आनजाद</string>
+</resources>

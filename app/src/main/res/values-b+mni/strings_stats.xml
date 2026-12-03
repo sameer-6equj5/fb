@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">হৌখিবা নুমিৎ 7</string>
+    <plurals name="stats_total">
+        <item quantity="other">%1$d ক ব্লক তৌখ্রে</item>
+    </plurals>
+    <string name="stats_top">খ্বাইদগী য়াম্না ব্লক তৌখিবা</string>
+    <string name="stats_monk">মংক মোড: %1$s</string>
+    <string name="stats_empty">হৌখিবা নুমিৎ 7দা করিসু ব্লক তৌখিদে।</string>
+    <string name="stats_private">ফোন অসিদা খক্তা থম্লি। কদাইদসু থাদে।</string>
+    <string name="stats_hide">লোৎপা</string>
+    <string name="stats_reset">রিসেট তৌবা</string>
+    <string name="stats_hidden">মশিং লোৎলি</string>
+    <string name="stats_show">উৎপা</string>
+    <string name="stats_reset_title">মশিং রিসেট তৌগদ্রা?</string>
+    <string name="stats_reset_body">মসিনা নহাক্কী মশিং অমসুং মংক মোডগী মতম মুত্থৎকনি। নহাক্কী ব্লকশিং লৈরিবা মতোংদুগুম লৈগনি।</string>
+    <string name="stats_on_hidden">FeedBlock অন ওইরি</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">হপ্তাগী মশিং, নহাক্কী ফোনদা খক্তা</string>
+    <string name="premium_feature_monk">মংক মোড: কোল অমসুং মেসেজশিং খক্তনি, অতোপ্পা এপ পুম্নমক থিংজিনদুনা লৈগনি</string>
+</resources>

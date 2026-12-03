@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">Τελευταίες 7 ημέρες</string>
+    <plurals name="stats_total">
+        <item quantity="one">Αποκλείστηκε %1$d φορά</item>
+        <item quantity="other">Αποκλείστηκαν %1$d φορές</item>
+    </plurals>
+    <string name="stats_top">Αποκλείστηκαν συχνότερα</string>
+    <string name="stats_monk">Λειτουργία μοναχού: %1$s</string>
+    <string name="stats_empty">Δεν αποκλείστηκε τίποτα τις τελευταίες 7 ημέρες.</string>
+    <string name="stats_private">Αποθηκεύονται μόνο σε αυτό το τηλέφωνο. Δεν στέλνονται ποτέ πουθενά.</string>
+    <string name="stats_hide">Απόκρυψη</string>
+    <string name="stats_reset">Επαναφορά</string>
+    <string name="stats_hidden">Τα στατιστικά είναι κρυφά</string>
+    <string name="stats_show">Εμφάνιση</string>
+    <string name="stats_reset_title">Επαναφορά στατιστικών;</string>
+    <string name="stats_reset_body">Έτσι διαγράφονται οι μετρήσεις σας και ο χρόνος στη λειτουργία μοναχού. Οι αποκλεισμοί σας μένουν ως έχουν.</string>
+    <string name="stats_on_hidden">Το FeedBlock είναι ενεργό</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">Εβδομαδιαία στατιστικά, αποθηκευμένα μόνο στο τηλέφωνό σας</string>
+    <string name="premium_feature_monk">Λειτουργία μοναχού: μόνο κλήσεις και μηνύματα, όλες οι άλλες εφαρμογές μένουν κλειστές</string>
+</resources>

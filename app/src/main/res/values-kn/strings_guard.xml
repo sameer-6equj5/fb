@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">ಆ್ಯಪ್ ಬ್ಲಾಕಿಂಗ್</string>
+    <string name="guard_body">ಆ್ಯಕ್ಸೆಸಿಬಿಲಿಟಿ ಇಲ್ಲದೆಯೇ ಇಡೀ ಆ್ಯಪ್‌ಗಳನ್ನು ಮುಚ್ಚುತ್ತದೆ, ಹಾಗಾಗಿ ಬ್ಯಾಂಕ್ ಮತ್ತು UPI ಆ್ಯಪ್‌ಗಳು ಕೆಲಸ ಮಾಡುತ್ತಲೇ ಇರುತ್ತವೆ. ಇದಕ್ಕೆ Reels ಅಥವಾ Shorts ಮರೆಮಾಡಲು ಆಗುವುದಿಲ್ಲ.</string>
+    <string name="guard_step_usage">ಬಳಕೆ ಪ್ರವೇಶವನ್ನು ಅನುಮತಿಸಿ</string>
+    <string name="guard_step_overlay">ಇತರ ಆ್ಯಪ್‌ಗಳ ಮೇಲೆ ಪ್ರದರ್ಶಿಸಲು ಅನುಮತಿಸಿ</string>
+    <string name="guard_on">ಆನ್ ಆಗಿದೆ. ಆ್ಯಕ್ಸೆಸಿಬಿಲಿಟಿ ಆಫ್ ಆಗಿದ್ದರೂ ಬ್ಲಾಕ್ ಮಾಡಿದ ಆ್ಯಪ್‌ಗಳು ಮುಚ್ಚಿಯೇ ಇರುತ್ತವೆ.</string>
+    <string name="guard_standby">ಸಿದ್ಧವಾಗಿದೆ. ಆ್ಯಕ್ಸೆಸಿಬಿಲಿಟಿ ಆಫ್ ಆದಾಗಲೆಲ್ಲಾ ಇದು ಕೆಲಸ ವಹಿಸಿಕೊಳ್ಳುತ್ತದೆ.</string>
+    <string name="guard_disclosure_title">ಬಳಕೆ ಆ್ಯಕ್ಸೆಸ್</string>
+    <string name="guard_disclosure_body">ನೀವು ಬ್ಲಾಕ್ ಮಾಡಿದ ಆ್ಯಪ್‌ಗಳನ್ನು ಮುಚ್ಚಲು, ಈಗ ಯಾವ ಆ್ಯಪ್ ತೆರೆದಿದೆ ಎಂದು FeedBlock Lite ನೋಡುತ್ತದೆ. ಇದು ನಿಮ್ಮ ಆ್ಯಪ್ ಇತಿಹಾಸವನ್ನು ಇಟ್ಟುಕೊಳ್ಳುವುದಿಲ್ಲ, ಮತ್ತು ಏನೂ ನಿಮ್ಮ ಫೋನ್‌ನಿಂದ ಹೊರಗೆ ಹೋಗುವುದಿಲ್ಲ.\n\nಮುಂದಿನ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ FeedBlock Lite ಅನ್ನು ಹುಡುಕಿ, ಅನುಮತಿಸಿ.</string>
+    <string name="guard_continue">ಮುಂದುವರಿಯಿರಿ</string>
+    <string name="guard_blocked_title">%1$s ಬ್ಲಾಕ್ ಆಗಿದೆ</string>
+    <string name="guard_blocked_body">ಈ ಆ್ಯಪ್ ಅನ್ನು ಮುಚ್ಚಿಡಲು ನೀವೇ ಆಯ್ಕೆ ಮಾಡಿದ್ದೀರಿ.</string>
+    <string name="guard_go_home">ಹೋಮ್ ಸ್ಕ್ರೀನ್‌ಗೆ ಹೋಗಿ</string>
+    <string name="guard_channel">ಆ್ಯಪ್ ಬ್ಲಾಕಿಂಗ್</string>
+    <string name="guard_notification">ಬ್ಲಾಕ್ ಮಾಡಿದ ಆ್ಯಪ್‌ಗಳನ್ನು ಮುಚ್ಚಿಡಲಾಗುತ್ತಿದೆ</string>
+    <string name="guard_bank_hint">ಆ್ಯಕ್ಸೆಸಿಬಿಲಿಟಿ ಆನ್ ಇರುವಾಗ ಬ್ಯಾಂಕ್ ಅಥವಾ UPI ಆ್ಯಪ್‌ಗಳು ತೆರೆಯುತ್ತಿಲ್ಲವೇ? ಬದಲಿಗೆ ಕೆಳಗಿನ ಆ್ಯಪ್ ಬ್ಲಾಕಿಂಗ್ ಬಳಸಿ: ಇದು ಆ್ಯಕ್ಸೆಸಿಬಿಲಿಟಿ ಇಲ್ಲದೆ ಇಡೀ ಆ್ಯಪ್‌ಗಳನ್ನು ಮುಚ್ಚುತ್ತದೆ.</string>
+    <string name="guard_need_engine">ಮೊದಲು ಆ್ಯಕ್ಸೆಸಿಬಿಲಿಟಿ ಅಥವಾ ಆ್ಯಪ್ ಬ್ಲಾಕಿಂಗ್ ಆನ್ ಮಾಡಿ.</string>
+</resources>

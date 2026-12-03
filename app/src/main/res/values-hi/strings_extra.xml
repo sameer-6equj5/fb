@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">स्टेटस और अपडेट</string>
+    <string name="f_status_sub">संपर्कों के स्टेटस और चैनल छिपाता है। चैट और कॉल काम करते रहेंगे</string>
+    <string name="shortcut_chats">चैट</string>
+    <string name="section_custom">आपके ऐप्स</string>
+    <string name="custom_intro">कोई भी दूसरा ऐप पूरी तरह ब्लॉक करें। खुलते ही वह बंद हो जाता है।</string>
+    <string name="custom_add">ऐप जोड़ें</string>
+    <string name="custom_search">ऐप्स खोजें</string>
+    <string name="custom_blocked_sub">पूरी तरह ब्लॉक है</string>
+    <string name="custom_remove">हटाएं</string>
+    <string name="custom_none_left">जोड़ने के लिए कोई और ऐप नहीं है।</string>
+    <string name="custom_note">सेटिंग, फ़ोन ऐप और होम स्क्रीन ब्लॉक नहीं किए जा सकते, ताकि आप हमेशा अपना फ़ोन इस्तेमाल कर सकें।</string>
+</resources>

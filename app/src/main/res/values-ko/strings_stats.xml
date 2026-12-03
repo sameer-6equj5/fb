@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">최근 7일</string>
+    <plurals name="stats_total">
+        <item quantity="other">%1$d번 막음</item>
+    </plurals>
+    <string name="stats_top">가장 많이 막은 항목</string>
+    <string name="stats_monk">수도승 모드: %1$s</string>
+    <string name="stats_empty">최근 7일 동안 막은 항목이 없어요.</string>
+    <string name="stats_private">이 휴대전화에만 저장돼요. 어디로도 절대 전송되지 않아요.</string>
+    <string name="stats_hide">숨기기</string>
+    <string name="stats_reset">초기화</string>
+    <string name="stats_hidden">통계가 숨겨져 있어요</string>
+    <string name="stats_show">표시</string>
+    <string name="stats_reset_title">통계를 초기화할까요?</string>
+    <string name="stats_reset_body">횟수와 수도승 모드 시간이 지워져요. 차단 설정은 그대로 유지돼요.</string>
+    <string name="stats_on_hidden">FeedBlock 사용 중</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">주간 통계, 휴대전화에만 저장</string>
+    <string name="premium_feature_monk">수도승 모드: 통화와 메시지만, 다른 앱은 모두 닫혀 있어요</string>
+</resources>

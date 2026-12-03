@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tagline">스크롤 말고 검색하세요.</string>
+    <string name="status_on">켜짐</string>
+    <string name="status_off">꺼짐</string>
+    <plurals name="blocked_today">
+        <item quantity="other">오늘 차단한 피드</item>
+    </plurals>
+    <string name="setup_title">시작하려면 한 단계만</string>
+    <string name="setup_body">다음 화면에서 FeedBlock을 찾아 켜 주세요.</string>
+    <string name="turn_on">켜기</string>
+    <string name="help_show">스위치가 회색인가요?</string>
+    <string name="help_hide">도움말 숨기기</string>
+    <string name="help_restricted">Play Store 외부에서 설치한 앱은 Android가 이 설정을 차단해요. 허용하려면:\n1. 아래 [앱 정보 열기] 탭\n2. ⋮(오른쪽 위) → [제한된 설정 허용] 탭\n3. 돌아와서 [켜기] 탭</string>
+    <string name="open_app_info">앱 정보 열기</string>
+    <string name="disclosure_title">FeedBlock 작동 방식</string>
+    <string name="agree_continue">동의하고 계속</string>
+    <string name="not_now">나중에</string>
+
+    <string name="section_social">소셜 및 동영상</string>
+    <string name="section_short_video">숏폼 및 드라마 앱</string>
+    <string name="section_streaming">스트리밍</string>
+    <string name="section_tips">도움이 되는 기본 설정</string>
+    <string name="section_tools">차단 개선하기</string>
+    <string name="row_blocked">차단됨</string>
+    <string name="row_whole_app_blocked">앱 전체 차단됨</string>
+    <string name="row_nothing_blocked">차단된 항목 없음</string>
+    <string name="expand">펼치기</string>
+    <string name="collapse">접기</string>
+
+    <string name="tip_youtube_history">시청 기록을 사용 중지하세요(내 페이지 → YouTube의 내 데이터). 그러면 YouTube가 홈에서 동영상을 추천하지 않아요.</string>
+    <string name="tip_youtube_autoplay">동영상 플레이어에서 자동재생을 끄면 다음 동영상이 저절로 시작되지 않아요.</string>
+    <string name="tip_instagram_following">Instagram 로고 → 팔로잉을 탭하면 추천 없이 팔로우하는 계정만 볼 수 있어요.</string>
+    <string name="tip_netflix_autoplay">프로필 → 재생 설정: 미리보기와 다음 회차 자동 재생을 끄세요.</string>
+
+    <string name="capture_title">차단되지 않는 게 있나요?</string>
+    <string name="capture_body">규칙을 추가할 수 있도록 3분 동안 화면 레이아웃을 저장해요. 이름 같은 짧은 라벨이 저장될 수 있어요. 공유를 탭하지 않으면 아무것도 휴대전화 밖으로 나가지 않아요.</string>
+    <string name="capture_running">캡처 중 · %1$d:%2$02d 남음. 앱을 열고 차단해야 할 화면으로 이동하세요.</string>
+    <string name="capture_start">3분 캡처 시작</string>
+    <string name="capture_stop">중지</string>
+    <string name="capture_share">공유 %1$d</string>
+    <string name="capture_delete">캡처 삭제</string>
+    <string name="capture_share_title">캡처 공유</string>
+    <string name="capture_subject">FeedBlock 화면 캡처</string>
+
+    <string name="cover_title">%1$s 숨김</string>
+    <string name="cover_body">필요한 것을 검색하세요.</string>
+    <string name="cover_leave">%1$s 나가기</string>
+    <string name="toast_blocked">%1$s 차단됨</string>
+    <string name="toast_shortcut_missing">%1$s 항목을 찾을 수 없어요. 앱의 자체 버튼을 사용하세요.</string>
+
+    <string name="shortcut_search_in">%1$s에서 검색</string>
+    <string name="shortcut_search">검색</string>
+    <string name="shortcut_subscriptions">구독</string>
+    <string name="shortcut_messages">메시지</string>
+    <string name="shortcut_my_netflix">My Netflix</string>
+
+    <string name="f_whole_app">앱 전체 차단</string>
+    <string name="f_whole_app_sub">%1$s 앱을 아예 열 수 없어요</string>
+    <string name="f_tiktok_whole_sub">TikTok은 전부 피드라서 완전히 차단돼요</string>
+    <string name="f_shorts">Shorts</string>
+    <string name="f_shorts_sub">끝없는 세로 동영상 피드</string>
+    <string name="f_home_suggestions">홈 추천</string>
+    <string name="f_yt_home_sub">홈 피드를 숨겨요. 검색과 구독은 계속 사용할 수 있어요</string>
+    <string name="f_reels">릴스</string>
+    <string name="f_ig_reels_sub">친구가 DM으로 보낸 릴스는 계속 열 수 있어요</string>
+    <string name="f_home_feed">홈 피드</string>
+    <string name="f_ig_home_sub">추천 게시물을 숨겨요. 메시지와 검색은 계속 사용할 수 있어요</string>
+    <string name="f_explore">탐색</string>
+    <string name="f_ig_explore_sub">그리드를 숨겨요. 검색은 계속 사용할 수 있어요</string>
+    <string name="f_reels_video">릴스 및 동영상</string>
+    <string name="f_fb_reels_sub">짧은 동영상과 동영상 탭</string>
+    <string name="f_news_feed">뉴스피드</string>
+    <string name="f_fb_home_sub">피드를 숨겨요. 검색은 계속 사용할 수 있어요</string>
+    <string name="f_spotlight">Spotlight</string>
+    <string name="f_spotlight_sub">채팅과 카메라는 계속 사용할 수 있어요</string>
+    <string name="f_clips">Clips</string>
+    <string name="f_clips_sub">세로형 짧은 동영상 탭</string>
+    <string name="f_nf_home_sub">콘텐츠 줄을 숨겨요. 검색과 My Netflix는 계속 사용할 수 있어요</string>
+    <string name="f_sub_short_dramas_videos">짧은 동영상과 드라마</string>
+    <string name="f_sub_video_feed_live">동영상 피드와 라이브</string>
+    <string name="f_sub_short_drama">숏드라마 에피소드</string>
+    <string name="f_sub_live_calls">이제 주로 라이브 통화와 채팅</string>
+    <string name="f_sub_audio_rooms">이제 주로 라이브 오디오 룸</string>
+</resources>

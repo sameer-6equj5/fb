@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">د اپونو بلاکول</string>
+    <string name="guard_body">له Accessibility پرته بشپړ اپونه تړي، نو د بانک او UPI اپونه کار ته دوام ورکوي. دا Reels یا Shorts نه شي پټولای.</string>
+    <string name="guard_step_usage">Usage access ته اجازه ورکړئ</string>
+    <string name="guard_step_overlay">Display over other apps ته اجازه ورکړئ</string>
+    <string name="guard_on">چالان. بلاک شوي اپونه تړلي پاتې کېږي، حتی که Accessibility بند وي.</string>
+    <string name="guard_standby">چمتو. هر کله چې Accessibility بند وي، دا کار په غاړه اخلي.</string>
+    <string name="guard_disclosure_title">Usage access</string>
+    <string name="guard_disclosure_body">FeedBlock Lite ګوري چې همدا اوس کوم اپ پرانیستی دی، څو هغه وتړي چې تاسو بلاک کړي دي. دا ستاسو د اپونو تاریخچه نه ساتي، او هېڅ شی ستاسو له تلیفون نه وځي.\n\nپه راتلونکي سکرین کې FeedBlock Lite ومومئ او اجازه ورکړئ.</string>
+    <string name="guard_continue">دوام ورکړئ</string>
+    <string name="guard_blocked_title">%1$s بلاک دی</string>
+    <string name="guard_blocked_body">تاسو غوره کړې چې دا اپ تړلی وساتئ.</string>
+    <string name="guard_go_home">اصلي سکرین ته لاړ شئ</string>
+    <string name="guard_channel">د اپونو بلاکول</string>
+    <string name="guard_notification">بلاک شوي اپونه تړلي ساتل کېږي</string>
+    <string name="guard_bank_hint">د بانک یا UPI اپونه د Accessibility د چالان پر مهال نه پرانیستل کېږي؟ پر ځای یې لاندې «د اپونو بلاکول» وکاروئ: دا له هغه پرته بشپړ اپونه تړي.</string>
+    <string name="guard_need_engine">لومړی Accessibility یا «د اپونو بلاکول» چالان کړئ.</string>
+</resources>

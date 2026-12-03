@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">છેલ્લા 7 દિવસ</string>
+    <plurals name="stats_total">
+        <item quantity="one">%1$d વાર રોક્યું</item>
+        <item quantity="other">%1$d વાર રોક્યું</item>
+    </plurals>
+    <string name="stats_top">સૌથી વધુ રોકાયેલું</string>
+    <string name="stats_monk">મોન્ક મોડ: %1$s</string>
+    <string name="stats_empty">છેલ્લા 7 દિવસમાં કંઈ રોકાયું નથી.</string>
+    <string name="stats_private">ફક્ત આ ફોનમાં જ રહે છે. ક્યાંય મોકલાતું નથી.</string>
+    <string name="stats_hide">છુપાવો</string>
+    <string name="stats_reset">રીસેટ કરો</string>
+    <string name="stats_hidden">આંકડા છુપાવેલા છે</string>
+    <string name="stats_show">બતાવો</string>
+    <string name="stats_reset_title">આંકડા રીસેટ કરીએ?</string>
+    <string name="stats_reset_body">આનાથી તમારી ગણતરી અને મોન્ક મોડનો સમય ભૂંસાઈ જશે. તમારા બ્લૉક જેમ છે તેમ જ રહેશે.</string>
+    <string name="stats_on_hidden">FeedBlock ચાલુ છે</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">સાપ્તાહિક આંકડા, ફક્ત તમારા ફોનમાં</string>
+    <string name="premium_feature_monk">મોન્ક મોડ: ફક્ત કૉલ અને મેસેજ, બાકીની બધી ઍપ બંધ રહે છે</string>
+</resources>

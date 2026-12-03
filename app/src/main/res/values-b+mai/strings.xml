@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tagline">खोजू, स्क्रॉल नहि करू।</string>
+    <string name="status_on">चालू</string>
+    <string name="status_off">बन्द</string>
+    <plurals name="blocked_today">
+        <item quantity="one">फीड आइ ब्लॉक भेल</item>
+        <item quantity="other">फीड आइ ब्लॉक भेल</item>
+    </plurals>
+    <string name="setup_title">शुरू करबाक लेल बस एकटा डेग</string>
+    <string name="setup_body">अगिला स्क्रीन पर FeedBlock ताकू आ ओकरा चालू करू।</string>
+    <string name="turn_on">चालू करू</string>
+    <string name="help_show">स्विच धूसर भऽ गेल अछि?</string>
+    <string name="help_hide">सहायता नुकाउ</string>
+    <string name="help_restricted">Play Store सँ बाहर इंस्टॉल कएल एप सभक लेल Android एकरा रोकि दैत अछि। अनुमति देबाक लेल:\n1. नीचाँ “एप जानकारी खोलू” पर टैप करू\n2. ⋮ (ऊपर दहिना) → “Allow restricted settings” पर टैप करू\n3. घुरि कऽ “चालू करू” पर टैप करू</string>
+    <string name="open_app_info">एप जानकारी खोलू</string>
+    <string name="disclosure_title">FeedBlock कोना काज करैत अछि</string>
+    <string name="agree_continue">सहमत छी, आगाँ बढ़ू</string>
+    <string name="not_now">एखन नहि</string>
+
+    <string name="section_social">सोशल आ वीडियो</string>
+    <string name="section_short_video">शॉर्ट वीडियो आ ड्रामा एप</string>
+    <string name="section_streaming">स्ट्रीमिंग</string>
+    <string name="section_tips">एप सभक अपन उपयोगी सेटिंग्स</string>
+    <string name="section_tools">ब्लॉकिंग नीक बनाउ</string>
+    <string name="row_blocked">ब्लॉक अछि</string>
+    <string name="row_whole_app_blocked">पूरा एप ब्लॉक अछि</string>
+    <string name="row_nothing_blocked">किछु ब्लॉक नहि अछि</string>
+    <string name="expand">विस्तार करू</string>
+    <string name="collapse">समेटू</string>
+
+    <string name="tip_youtube_history">देखबाक इतिहास बन्द करू (YouTube मे You → Your data)। तकर बाद YouTube Home पर वीडियो सुझाएब बन्द कऽ दैत अछि।</string>
+    <string name="tip_youtube_autoplay">वीडियो प्लेयर मे Autoplay बन्द करू, जाहि सँ अगिला वीडियो अपने सँ शुरू नहि होअए।</string>
+    <string name="tip_instagram_following">Instagram लोगो → Following पर टैप करू, तखन बिना कोनो सुझावक केवल ओहे अकाउंट देखब जकरा अहाँ फॉलो करैत छी।</string>
+    <string name="tip_netflix_autoplay">Profile → Playback settings: प्रीव्यू आ अगिला एपिसोडक ऑटोप्ले बन्द करू।</string>
+
+    <string name="capture_title">किछु ब्लॉक नहि भेल?</string>
+    <string name="capture_body">3 मिनट धरि स्क्रीनक लेआउट सेव करैत अछि, जाहि सँ नियम जोड़ल जा सकए। नाम सन छोट लेबल सेव भऽ सकैत अछि। जाबत धरि अहाँ “शेयर करू” पर टैप नहि करैत छी, किछुओ अहाँक फोन सँ बाहर नहि जाइत अछि।</string>
+    <string name="capture_running">कैप्चर चालू अछि · %1$d:%2$02d बाँकी। एप आ ओ स्क्रीन सभ खोलू जे ब्लॉक होएबाक चाही।</string>
+    <string name="capture_start">3 मिनटक कैप्चर शुरू करू</string>
+    <string name="capture_stop">रोकू</string>
+    <string name="capture_share">%1$d शेयर करू</string>
+    <string name="capture_delete">कैप्चर मेटाउ</string>
+    <string name="capture_share_title">कैप्चर शेयर करू</string>
+    <string name="capture_subject">FeedBlock स्क्रीन कैप्चर</string>
+
+    <string name="cover_title">%1$s नुकाएल अछि</string>
+    <string name="cover_body">ओ खोजू जे अहाँकेँ चाही।</string>
+    <string name="cover_leave">%1$s सँ बाहर निकलू</string>
+    <string name="toast_blocked">%1$s ब्लॉक भेल</string>
+    <string name="toast_shortcut_missing">%1$s नहि भेटल। एपक अपन बटन प्रयोग करू।</string>
+
+    <string name="shortcut_search_in">%1$s मे खोजू</string>
+    <string name="shortcut_search">खोजू</string>
+    <string name="shortcut_subscriptions">Subscriptions</string>
+    <string name="shortcut_messages">संदेश</string>
+    <string name="shortcut_my_netflix">My Netflix</string>
+
+    <string name="f_whole_app">पूरा एप ब्लॉक करू</string>
+    <string name="f_whole_app_sub">%1$s एकदम नहि खुजत</string>
+    <string name="f_tiktok_whole_sub">TikTok मे सभ किछु फीडे अछि, तेँ ई पूरा ब्लॉक अछि</string>
+    <string name="f_shorts">Shorts</string>
+    <string name="f_shorts_sub">कहियो खतम नहि होमए बला ठाढ़ वीडियो फीड</string>
+    <string name="f_home_suggestions">Home क सुझाव</string>
+    <string name="f_yt_home_sub">Home फीड नुकबैत अछि। सर्च आ Subscriptions एखनो चलैत अछि</string>
+    <string name="f_reels">Reels</string>
+    <string name="f_ig_reels_sub">दोस्त सभ जे Reels DM मे पठबैत छथि से एखनो खुजैत अछि</string>
+    <string name="f_home_feed">Home फीड</string>
+    <string name="f_ig_home_sub">सुझाओल पोस्ट नुकबैत अछि। संदेश आ सर्च एखनो चलैत अछि</string>
+    <string name="f_explore">Explore</string>
+    <string name="f_ig_explore_sub">ग्रिड नुकबैत अछि। सर्च एखनो चलैत अछि</string>
+    <string name="f_reels_video">Reels आ वीडियो</string>
+    <string name="f_fb_reels_sub">छोट वीडियो आ वीडियो टैब</string>
+    <string name="f_news_feed">News Feed</string>
+    <string name="f_fb_home_sub">फीड नुकबैत अछि। सर्च एखनो चलैत अछि</string>
+    <string name="f_spotlight">Spotlight</string>
+    <string name="f_spotlight_sub">चैट आ कैमरा एखनो चलैत अछि</string>
+    <string name="f_clips">Clips</string>
+    <string name="f_clips_sub">ठाढ़ शॉर्ट वीडियोक टैब</string>
+    <string name="f_nf_home_sub">पंक्ति सभ नुकबैत अछि। सर्च आ My Netflix एखनो चलैत अछि</string>
+    <string name="f_sub_short_dramas_videos">छोट वीडियो आ ड्रामा</string>
+    <string name="f_sub_video_feed_live">वीडियो फीड आ लाइव</string>
+    <string name="f_sub_short_drama">छोट ड्रामाक एपिसोड</string>
+    <string name="f_sub_live_calls">आब बेसीतर लाइव कॉल आ चैट</string>
+    <string name="f_sub_audio_rooms">आब बेसीतर लाइव ऑडियो रूम</string>
+</resources>

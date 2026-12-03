@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">应用拦截</string>
+    <string name="guard_body">无需无障碍即可关闭整个应用，这样银行和 UPI 应用都能正常使用。它无法隐藏 Reels 或 Shorts。</string>
+    <string name="guard_step_usage">授予使用情况访问权限</string>
+    <string name="guard_step_overlay">允许显示在其他应用的上层</string>
+    <string name="guard_on">已开启。即使无障碍已关闭，已拦截的应用也会保持关闭。</string>
+    <string name="guard_standby">已就绪。无障碍关闭时会自动接替。</string>
+    <string name="guard_disclosure_title">使用情况访问权限</string>
+    <string name="guard_disclosure_body">FeedBlock Lite 会查看当前打开的是哪个应用，以便关闭你拦截的应用。它不会保存你的应用记录，任何数据都不会离开你的手机。\n\n在下一个页面中找到 FeedBlock Lite 并允许。</string>
+    <string name="guard_continue">继续</string>
+    <string name="guard_blocked_title">%1$s 已拦截</string>
+    <string name="guard_blocked_body">你选择了让这个应用保持关闭。</string>
+    <string name="guard_go_home">返回主屏幕</string>
+    <string name="guard_channel">应用拦截</string>
+    <string name="guard_notification">正在让已拦截的应用保持关闭</string>
+    <string name="guard_bank_hint">开启无障碍后银行或 UPI 应用打不开？请改用下方的“应用拦截”：它无需无障碍即可关闭整个应用。</string>
+    <string name="guard_need_engine">请先开启无障碍或“应用拦截”。</string>
+</resources>

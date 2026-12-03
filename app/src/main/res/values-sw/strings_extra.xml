@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Hali na Taarifa</string>
+    <string name="f_status_sub">Huficha hali za unaowasiliana nao na chaneli. Soga na simu bado vinafanya kazi</string>
+    <string name="shortcut_chats">Soga</string>
+    <string name="section_custom">Programu zako</string>
+    <string name="custom_intro">Zuia programu nyingine yoyote kikamilifu. Hufungwa mara tu inapofunguka.</string>
+    <string name="custom_add">Ongeza programu</string>
+    <string name="custom_search">Tafuta programu</string>
+    <string name="custom_blocked_sub">Imezuiwa kikamilifu</string>
+    <string name="custom_remove">Ondoa</string>
+    <string name="custom_none_left">Hakuna programu nyingine za kuongeza.</string>
+    <string name="custom_note">Mipangilio, programu ya simu na skrini ya kwanza haviwezi kuzuiwa, kwa hivyo hutawahi kufungiwa nje.</string>
+</resources>

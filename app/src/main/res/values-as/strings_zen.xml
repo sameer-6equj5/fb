@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">মংক ম\'ড</string>
+    <string name="zen_sub">কেৱল কল আৰু বাৰ্তা। আন সকলো এপ বন্ধ হৈ থাকে।</string>
+    <string name="zen_how_long">কিমান সময়ৰ বাবে?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d মিনিট</item>
+        <item quantity="other">%1$d মিনিট</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d ঘণ্টা</item>
+        <item quantity="other">%1$d ঘণ্টা</item>
+    </plurals>
+    <string name="zen_until_off">মই অফ নকৰালৈকে</string>
+    <string name="zen_start">মংক ম\'ড আৰম্ভ কৰক</string>
+    <string name="zen_left">মংক ম\'ড · %1$s বাকী</string>
+    <string name="zen_on">মংক ম\'ড অন আছে</string>
+    <string name="zen_end">মংক ম\'ড অফ কৰক</string>
+    <string name="zen_also_allow">এইবোৰৰো অনুমতি দিয়ক</string>
+    <string name="zen_also_allow_hint">যেনে Maps, পেমেণ্ট এপ বা পঢ়াৰ এপ।</string>
+    <string name="zen_note">ছেটিং, হোম স্ক্ৰীন, কীবৰ্ড আৰু জৰুৰীকালীন কল সদায় চলে।</string>
+    <string name="zen_toast">মংক ম\'ড: এতিয়া কেৱল কল আৰু বাৰ্তা</string>
+</resources>

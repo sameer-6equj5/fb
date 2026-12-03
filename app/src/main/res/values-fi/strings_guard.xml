@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">Sovellusten esto</string>
+    <string name="guard_body">Sulkee kokonaisia sovelluksia ilman Esteettömyys-palvelua, joten pankki- ja UPI-sovellukset toimivat edelleen. Se ei voi piilottaa Reels- tai Shorts-videoita.</string>
+    <string name="guard_step_usage">Salli käyttötietojen käyttö</string>
+    <string name="guard_step_overlay">Salli näkyminen muiden sovellusten päällä</string>
+    <string name="guard_on">Päällä. Estetyt sovellukset pysyvät kiinni, vaikka Esteettömyys olisi pois päältä.</string>
+    <string name="guard_standby">Valmiina. Ottaa vastuun aina, kun Esteettömyys on pois päältä.</string>
+    <string name="guard_disclosure_title">Käyttötietojen käyttö</string>
+    <string name="guard_disclosure_body">FeedBlock Lite tarkistaa, mikä sovellus on juuri nyt auki, jotta se voi sulkea estämäsi sovellukset. Se ei säilytä sovellushistoriaasi, eikä mikään lähde puhelimestasi.\n\nEtsi seuraavassa näkymässä FeedBlock Lite ja salli se.</string>
+    <string name="guard_continue">Jatka</string>
+    <string name="guard_blocked_title">%1$s on estetty</string>
+    <string name="guard_blocked_body">Päätit pitää tämän sovelluksen kiinni.</string>
+    <string name="guard_go_home">Siirry aloitusnäytölle</string>
+    <string name="guard_channel">Sovellusten esto</string>
+    <string name="guard_notification">Pidetään estetyt sovellukset kiinni</string>
+    <string name="guard_bank_hint">Eivätkö pankki- tai UPI-sovellukset aukea, kun Esteettömyys on päällä? Käytä sen sijaan alla olevaa Sovellusten estoa: se sulkee kokonaisia sovelluksia ilman sitä.</string>
+    <string name="guard_need_engine">Laita ensin päälle Esteettömyys tai Sovellusten esto.</string>
+</resources>

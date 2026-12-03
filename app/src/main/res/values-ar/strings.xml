@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tagline">ابحث، ولا تمرّر.</string>
+    <string name="status_on">مفعّل</string>
+    <string name="status_off">متوقف</string>
+    <plurals name="blocked_today">
+        <item quantity="zero">خلاصة محظورة اليوم</item>
+        <item quantity="one">خلاصة محظورة اليوم</item>
+        <item quantity="two">خلاصتان محظورتان اليوم</item>
+        <item quantity="few">خلاصات محظورة اليوم</item>
+        <item quantity="many">خلاصة محظورة اليوم</item>
+        <item quantity="other">خلاصة محظورة اليوم</item>
+    </plurals>
+    <string name="setup_title">خطوة واحدة للبدء</string>
+    <string name="setup_body">في الشاشة التالية، ابحث عن FeedBlock وفعّله.</string>
+    <string name="turn_on">تفعيل</string>
+    <string name="help_show">المفتاح باهت؟</string>
+    <string name="help_hide">إخفاء المساعدة</string>
+    <string name="help_restricted">يحظر Android هذا الإعداد للتطبيقات المثبّتة من خارج Play Store. للسماح به:\n1. انقر على فتح معلومات التطبيق أدناه\n2. انقر على ⋮ (أعلى اليسار) → السماح بالإعدادات المحظورة\n3. ارجع وانقر على تفعيل</string>
+    <string name="open_app_info">فتح معلومات التطبيق</string>
+    <string name="disclosure_title">كيف يعمل FeedBlock</string>
+    <string name="agree_continue">موافقة ومتابعة</string>
+    <string name="not_now">ليس الآن</string>
+
+    <string name="section_social">التواصل الاجتماعي والفيديو</string>
+    <string name="section_short_video">تطبيقات الفيديو القصير والمسلسلات</string>
+    <string name="section_streaming">البث</string>
+    <string name="section_tips">إعدادات مدمجة مفيدة</string>
+    <string name="section_tools">تحسين الحظر</string>
+    <string name="row_blocked">محظور</string>
+    <string name="row_whole_app_blocked">التطبيق محظور بالكامل</string>
+    <string name="row_nothing_blocked">لا شيء محظور</string>
+    <string name="expand">توسيع</string>
+    <string name="collapse">تصغير</string>
+
+    <string name="tip_youtube_history">أوقف سجل المشاهدة (أنت → بياناتك في YouTube). عندها يتوقف YouTube عن اقتراح الفيديوهات في الصفحة الرئيسية.</string>
+    <string name="tip_youtube_autoplay">أوقف التشغيل التلقائي في مشغّل الفيديو، حتى لا يبدأ الفيديو التالي من تلقاء نفسه.</string>
+    <string name="tip_instagram_following">انقر على شعار Instagram → المتابَعون لترى الحسابات التي تتابعها فقط، دون اقتراحات.</string>
+    <string name="tip_netflix_autoplay">الملف الشخصي → إعدادات التشغيل: أوقف التشغيل التلقائي للمعاينات وللحلقة التالية.</string>
+
+    <string name="capture_title">هل هناك شيء لم يُحظر؟</string>
+    <string name="capture_body">يحفظ تخطيطات الشاشة لمدة 3 دقائق لكي تُضاف قاعدة. قد تُحفظ تسميات قصيرة كالأسماء. لا يغادر أي شيء هاتفك ما لم تنقر على مشاركة.</string>
+    <string name="capture_running">جارٍ التسجيل · يتبقى %1$d:%2$02d. افتح التطبيق والشاشات التي يجب حظرها.</string>
+    <string name="capture_start">بدء تسجيل لمدة 3 دقائق</string>
+    <string name="capture_stop">إيقاف</string>
+    <string name="capture_share">مشاركة %1$d</string>
+    <string name="capture_delete">حذف التسجيلات</string>
+    <string name="capture_share_title">مشاركة التسجيلات</string>
+    <string name="capture_subject">تسجيلات شاشة FeedBlock</string>
+
+    <string name="cover_title">تم إخفاء %1$s</string>
+    <string name="cover_body">ابحث عمّا تحتاجه.</string>
+    <string name="cover_leave">مغادرة %1$s</string>
+    <string name="toast_blocked">تم حظر %1$s</string>
+    <string name="toast_shortcut_missing">تعذّر العثور على %1$s. استخدم الزر الموجود في التطبيق.</string>
+
+    <string name="shortcut_search_in">البحث في %1$s</string>
+    <string name="shortcut_search">بحث</string>
+    <string name="shortcut_subscriptions">الاشتراكات</string>
+    <string name="shortcut_messages">الرسائل</string>
+    <string name="shortcut_my_netflix">My Netflix</string>
+
+    <string name="f_whole_app">حظر التطبيق بالكامل</string>
+    <string name="f_whole_app_sub">لا يمكن فتح %1$s إطلاقًا</string>
+    <string name="f_tiktok_whole_sub">TikTok كله خلاصة، لذا يُحظر بالكامل</string>
+    <string name="f_shorts">Shorts</string>
+    <string name="f_shorts_sub">خلاصة الفيديوهات العمودية التي لا تنتهي</string>
+    <string name="f_home_suggestions">اقتراحات الصفحة الرئيسية</string>
+    <string name="f_yt_home_sub">يخفي خلاصة الصفحة الرئيسية. يظل البحث والاشتراكات متاحين</string>
+    <string name="f_reels">ريلز</string>
+    <string name="f_ig_reels_sub">يمكنك فتح ريلز التي يرسلها لك الأصدقاء في الرسائل</string>
+    <string name="f_home_feed">خلاصة الصفحة الرئيسية</string>
+    <string name="f_ig_home_sub">يخفي المنشورات المقترحة. تظل الرسائل والبحث متاحة</string>
+    <string name="f_explore">استكشاف</string>
+    <string name="f_ig_explore_sub">يخفي الشبكة. يظل البحث متاحًا</string>
+    <string name="f_reels_video">ريلز والفيديو</string>
+    <string name="f_fb_reels_sub">الفيديوهات القصيرة وعلامة تبويب الفيديو</string>
+    <string name="f_news_feed">آخر الأخبار</string>
+    <string name="f_fb_home_sub">يخفي الخلاصة. يظل البحث متاحًا</string>
+    <string name="f_spotlight">Spotlight</string>
+    <string name="f_spotlight_sub">تظل الدردشات والكاميرا متاحة</string>
+    <string name="f_clips">Clips</string>
+    <string name="f_clips_sub">علامة تبويب الفيديوهات القصيرة العمودية</string>
+    <string name="f_nf_home_sub">يخفي الصفوف. يظل البحث وMy Netflix متاحين</string>
+    <string name="f_sub_short_dramas_videos">فيديوهات قصيرة ومسلسلات</string>
+    <string name="f_sub_video_feed_live">خلاصة الفيديو والبث المباشر</string>
+    <string name="f_sub_short_drama">حلقات مسلسلات قصيرة</string>
+    <string name="f_sub_live_calls">أصبح الآن غالبًا مكالمات مباشرة ودردشة</string>
+    <string name="f_sub_audio_rooms">أصبح الآن غالبًا غرفًا صوتية مباشرة</string>
+</resources>

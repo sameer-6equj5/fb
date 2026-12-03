@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">סטטוס ועדכונים</string>
+    <string name="f_status_sub">מסתיר סטטוסים של אנשי קשר וערוצים. הצ׳אטים והשיחות ממשיכים לעבוד</string>
+    <string name="shortcut_chats">צ׳אטים</string>
+    <string name="section_custom">האפליקציות שלכם</string>
+    <string name="custom_intro">חסמו לגמרי כל אפליקציה אחרת. היא נסגרת ברגע שהיא נפתחת.</string>
+    <string name="custom_add">הוספת אפליקציה</string>
+    <string name="custom_search">חיפוש אפליקציות</string>
+    <string name="custom_blocked_sub">חסומה לגמרי</string>
+    <string name="custom_remove">הסרה</string>
+    <string name="custom_none_left">אין עוד אפליקציות להוסיף.</string>
+    <string name="custom_note">אי אפשר לחסום את ההגדרות, את אפליקציית הטלפון ואת מסך הבית, כך שלעולם לא תישארו נעולים בחוץ.</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">Банкарска или UPI апликација неће да се отвори?</string>
+    <string name="guard_done">Готово</string>
+    <string name="keepalive_title">Нека FeedBlock остане активан</string>
+    <string name="keepalive_battery">Дозволи рад у позадини</string>
+    <string name="keepalive_autostart">Дозволи аутоматско покретање</string>
+</resources>

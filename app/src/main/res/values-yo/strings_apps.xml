@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Yan gbogbo rẹ̀</string>
+    <plurals name="custom_block_n">
+        <item quantity="other">Dènà áàpù %1$d</item>
+    </plurals>
+    <string name="custom_block_all">Dènà gbogbo áàpù</string>
+    <string name="custom_block_all_sub">Ohun gbogbo yóò pa dé àyàfi ìpè àti àtẹ̀jíṣẹ́</string>
+    <string name="custom_block_all_title">Ṣé kí a dènà gbogbo áàpù?</string>
+    <string name="custom_block_all_body">Gbogbo áàpù yóò pa dé ní kété tó bá ṣí. Ìpè, ìfiránṣẹ́, Settings àti kííbọ́ọ̀dù yóò máa ṣiṣẹ́. O lè yí èyí padà níbí nígbàkigbà.</string>
+    <string name="custom_block_all_confirm">Dènà gbogbo rẹ̀</string>
+    <string name="custom_unblock_all">Yọ gbogbo ìdènà kúrò</string>
+    <string name="custom_unblock_all_title">Ṣé kí a yọ ìdènà kúrò lórí gbogbo áàpù?</string>
+    <string name="custom_unblock_all_body">Gbogbo áàpù inú àtòkọ yìí yóò tún ṣí, bẹ́ẹ̀ náà ni àwọn áàpù tí Dènà gbogbo áàpù pa.</string>
+</resources>

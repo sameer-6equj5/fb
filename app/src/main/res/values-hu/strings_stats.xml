@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">Elmúlt 7 nap</string>
+    <plurals name="stats_total">
+        <item quantity="one">%1$d alkalommal leállítva</item>
+        <item quantity="other">%1$d alkalommal leállítva</item>
+    </plurals>
+    <string name="stats_top">Legtöbbször leállítva</string>
+    <string name="stats_monk">Szerzetes mód: %1$s</string>
+    <string name="stats_empty">Az elmúlt 7 napban semmit sem kellett leállítani.</string>
+    <string name="stats_private">Csak ezen a telefonon tárolódik. Soha, sehova nem küldjük el.</string>
+    <string name="stats_hide">Elrejtés</string>
+    <string name="stats_reset">Nullázás</string>
+    <string name="stats_hidden">A statisztika rejtve van</string>
+    <string name="stats_show">Megjelenítés</string>
+    <string name="stats_reset_title">Nullázod a statisztikát?</string>
+    <string name="stats_reset_body">Ez törli a számlálókat és a szerzetes módban töltött időt. A letiltásaid változatlanok maradnak.</string>
+    <string name="stats_on_hidden">A FeedBlock be van kapcsolva</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">Heti statisztika, csak a telefonodon tárolva</string>
+    <string name="premium_feature_monk">Szerzetes mód: csak hívások és üzenetek, minden más alkalmazás zárva marad</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Chế độ Monk</string>
+    <string name="zen_sub">Chỉ cuộc gọi và tin nhắn. Mọi ứng dụng khác đều đóng.</string>
+    <string name="zen_how_long">Trong bao lâu?</string>
+    <plurals name="zen_minutes">
+        <item quantity="other">%1$d phút</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="other">%1$d giờ</item>
+    </plurals>
+    <string name="zen_until_off">Đến khi tôi tắt</string>
+    <string name="zen_start">Bắt đầu chế độ Monk</string>
+    <string name="zen_left">Chế độ Monk · còn %1$s</string>
+    <string name="zen_on">Chế độ Monk đang bật</string>
+    <string name="zen_end">Kết thúc chế độ Monk</string>
+    <string name="zen_also_allow">Cho phép thêm</string>
+    <string name="zen_also_allow_hint">Ví dụ: Maps, ứng dụng thanh toán hoặc ứng dụng học tập.</string>
+    <string name="zen_note">Cài đặt, màn hình chính, bàn phím và cuộc gọi khẩn cấp luôn hoạt động.</string>
+    <string name="zen_toast">Chế độ Monk: lúc này chỉ có cuộc gọi và tin nhắn</string>
+</resources>

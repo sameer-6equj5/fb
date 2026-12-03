@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_description_v2">FeedBlock ਤੁਹਾਡੀਆਂ ਚੁਣੀਆਂ ਐਪਾਂ ਵਿੱਚ ਸੁਝਾਅ ਵਾਲੀਆਂ ਫ਼ੀਡਾਂ ਲੁਕਾਉਣ ਅਤੇ Shorts ਤੇ Reels ਬੰਦ ਕਰਨ ਲਈ ਸਕ੍ਰੀਨਾਂ ਦਾ ਲੇਆਉਟ ਪੜ੍ਹਦਾ ਹੈ, ਤਾਂ ਜੋ ਤੁਸੀਂ ਸਕ੍ਰੋਲ ਕਰਨ ਦੀ ਬਜਾਏ ਉਹ ਖੋਜੋ ਜਿਸ ਦੀ ਲੋੜ ਹੈ। ਇਹ ਜੋ ਪੜ੍ਹਦਾ ਹੈ, ਉਹ ਨਾ ਕਦੇ ਸਟੋਰ ਹੁੰਦਾ ਹੈ ਅਤੇ ਨਾ ਕਿਤੇ ਭੇਜਿਆ ਜਾਂਦਾ ਹੈ।</string>
+    <string name="disclosure_body_v2">FeedBlock ਇੱਥੇ ਦਿੱਤੀਆਂ ਐਪਾਂ ਵਿੱਚ ਸਕ੍ਰੀਨਾਂ ਦਾ ਲੇਆਉਟ ਪੜ੍ਹਨ ਲਈ Android ਦੀ ਪਹੁੰਚਯੋਗਤਾ ਸੇਵਾ ਵਰਤਦਾ ਹੈ, ਜਿਵੇਂ ਕਿ ਕਿਹੜੀ ਟੈਬ ਖੁੱਲ੍ਹੀ ਹੈ, ਤਾਂ ਜੋ ਇਹ ਫ਼ੀਡਾਂ ਲੁਕਾ ਸਕੇ ਅਤੇ Shorts ਤੇ Reels ਬੰਦ ਕਰ ਸਕੇ।\n\nਤੁਹਾਡੀ ਸਕ੍ਰੀਨ \'ਤੇ ਇਹ ਜੋ ਪੜ੍ਹਦਾ ਹੈ, ਉਹ ਨਾ ਕਦੇ ਸਟੋਰ ਹੁੰਦਾ ਹੈ ਅਤੇ ਨਾ ਕਿਤੇ ਭੇਜਿਆ ਜਾਂਦਾ ਹੈ। ਮੁਫ਼ਤ ਵਰਜ਼ਨ ਵਿੱਚ ਇਸ਼ਤਿਹਾਰ ਦਿਖਦੇ ਹਨ, ਜੋ ਇੰਟਰਨੈੱਟ ਅਤੇ ਤੁਹਾਡੇ ਡੀਵਾਈਸ ਦੀ ਇਸ਼ਤਿਹਾਰ ID ਵਰਤਦੇ ਹਨ। Premium ਵਿੱਚ ਕੋਈ ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ। ਸਕ੍ਰੀਨ ਕੈਪਚਰ ਸਿਰਫ਼ ਉਦੋਂ ਸੇਵ ਹੁੰਦੇ ਹਨ ਜਦੋਂ ਤੁਸੀਂ ਖ਼ੁਦ ਸ਼ੁਰੂ ਕਰੋ, ਅਤੇ ਤੁਹਾਡੇ ਫ਼ੋਨ ਤੋਂ ਬਾਹਰ ਤਾਂ ਹੀ ਜਾਂਦੇ ਹਨ ਜੇ ਤੁਸੀਂ ਸਾਂਝੇ ਕਰੋ।</string>
+    <string name="footer_v2">FeedBlock ਤੁਹਾਡੀ ਸਕ੍ਰੀਨ \'ਤੇ ਜੋ ਦੇਖਦਾ ਹੈ, ਉਹ ਕਦੇ ਵੀ ਤੁਹਾਡੇ ਫ਼ੋਨ ਤੋਂ ਬਾਹਰ ਨਹੀਂ ਜਾਂਦਾ।</string>
+    <string name="ad_privacy">ਇਸ਼ਤਿਹਾਰ ਪਰਦੇਦਾਰੀ ਚੋਣਾਂ</string>
+
+    <string name="section_premium">Premium</string>
+    <string name="section_games">ਗੇਮਾਂ</string>
+    <string name="section_shopping">ਸ਼ਾਪਿੰਗ ਅਤੇ ਖਾਣਾ</string>
+    <string name="f_shop_home_sub">ਸੁਝਾਏ ਉਤਪਾਦ ਲੁਕਾਉਂਦਾ ਹੈ। ਖੋਜ, ਕਾਰਟ ਅਤੇ ਆਰਡਰ ਚੱਲਦੇ ਰਹਿਣਗੇ</string>
+    <string name="f_food_home_sub">ਸੁਝਾਏ ਪਕਵਾਨ ਅਤੇ ਆਫ਼ਰ ਲੁਕਾਉਂਦਾ ਹੈ। ਖੋਜ ਅਤੇ ਆਰਡਰ ਚੱਲਦੇ ਰਹਿਣਗੇ</string>
+    <string name="premium_title">FeedBlock Premium</string>
+    <string name="premium_pitch">ਮਨ ਕਮਜ਼ੋਰ ਹੋਵੇ, ਤਾਂ ਵੀ ਧਿਆਨ ਟਿਕਿਆ ਰਹੇ।</string>
+    <string name="premium_feature_strict">ਸਖ਼ਤ ਮੋਡ: ਕਮਜ਼ੋਰ ਪਲ ਵਿੱਚ ਵੀ ਬਲਾਕ ਬੰਦ ਨਹੀਂ ਕੀਤੇ ਜਾ ਸਕਦੇ</string>
+    <string name="premium_feature_exam">ਪ੍ਰੀਖਿਆ ਮੋਡ: ਪੜ੍ਹਾਈ ਦੇ ਘੰਟਿਆਂ ਦੌਰਾਨ ਗੇਮਾਂ ਅਤੇ ਸਟ੍ਰੀਮਿੰਗ ਲਾਕ, ਨਾਲ ਹੀ ਪ੍ਰੀਖਿਆ ਦੀ ਉਲਟੀ ਗਿਣਤੀ</string>
+    <string name="premium_feature_no_ads">ਕੋਈ ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ</string>
+    <string name="premium_go">Premium ਲਓ</string>
+    <string name="premium_active">Premium ਚਾਲੂ ਹੈ</string>
+    <string name="premium_unavailable">FeedBlock ਨੂੰ Google Play ਤੋਂ ਸਥਾਪਤ ਕਰਨ \'ਤੇ ਹੀ ਖਰੀਦਦਾਰੀ ਹੋ ਸਕਦੀ ਹੈ।</string>
+    <string name="premium_yearly">ਸਾਲਾਨਾ</string>
+    <string name="premium_monthly">ਮਹੀਨਾਵਾਰ</string>
+    <string name="premium_lifetime">ਲਾਈਫ਼ਟਾਈਮ</string>
+    <string name="premium_tester">ਟੈਸਟਰ ਬਿਲਡ: Premium ਅਨਲਾਕ ਕਰੋ</string>
+    <string name="premium_needed">Premium ਦਾ ਹਿੱਸਾ</string>
+    <string name="cancel">ਰੱਦ ਕਰੋ</string>
+    <string name="ok">ਠੀਕ ਹੈ</string>
+
+    <string name="strict_title">ਸਖ਼ਤ ਮੋਡ</string>
+    <string name="strict_sub">ਬਲਾਕ ਜੋੜੇ ਜਾ ਸਕਦੇ ਹਨ, ਹਟਾਏ ਨਹੀਂ ਜਾ ਸਕਦੇ</string>
+    <string name="strict_confirm_title">ਸਖ਼ਤ ਮੋਡ ਚਾਲੂ ਕਰਨਾ ਹੈ?</string>
+    <string name="strict_confirm_body">ਸਖ਼ਤ ਮੋਡ ਚਾਲੂ ਹੋਣ \'ਤੇ ਤੁਸੀਂ ਨਾ ਬਲਾਕ ਬੰਦ ਕਰ ਸਕਦੇ ਹੋ ਅਤੇ ਨਾ ਹੀ ਪ੍ਰੀਖਿਆ ਮੋਡ ਬਦਲ ਸਕਦੇ ਹੋ, ਅਤੇ ਇਸ ਨੂੰ ਬੰਦ ਕਰਨ ਲਈ 2 ਮਿੰਟ ਉਡੀਕ ਕਰਨੀ ਪੈਂਦੀ ਹੈ।\n\nਇਹ ਸਿਰਫ਼ FeedBlock ਦੇ ਅੰਦਰ ਕੰਮ ਕਰਦਾ ਹੈ: Android ਦੀਆਂ ਆਪਣੀਆਂ ਪਹੁੰਚਯੋਗਤਾ ਸੈਟਿੰਗਾਂ ਤੁਹਾਡੇ ਕੰਟਰੋਲ ਵਿੱਚ ਹੀ ਰਹਿੰਦੀਆਂ ਹਨ।</string>
+    <string name="strict_turn_on">ਚਾਲੂ ਕਰੋ</string>
+    <string name="strict_request_off">ਸਖ਼ਤ ਮੋਡ ਬੰਦ ਕਰੋ</string>
+    <string name="strict_waiting">ਇੱਕ ਲੰਮਾ ਸਾਹ ਲਓ। ਤੁਸੀਂ ਇਸ ਨੂੰ %1$d:%2$02d ਬਾਅਦ ਬੰਦ ਕਰ ਸਕੋਗੇ।</string>
+    <string name="strict_ready">ਸਖ਼ਤ ਮੋਡ ਬੰਦ ਕਰਨ ਲਈ ਟਾਈਪ ਕਰੋ: %1$s</string>
+    <string name="strict_phrase">ਮੇਰਾ ਧਿਆਨ ਭਟਕੇਗਾ</string>
+    <string name="strict_confirm_off">ਬੰਦ ਕਰੋ</string>
+    <string name="strict_keep">ਚਾਲੂ ਰਹਿਣ ਦਿਓ</string>
+    <string name="strict_locked">ਸਖ਼ਤ ਮੋਡ ਕਾਰਨ ਲਾਕ ਹੈ</string>
+
+    <string name="exam_title">ਪ੍ਰੀਖਿਆ ਮੋਡ</string>
+    <string name="exam_sub">ਪੜ੍ਹਾਈ ਦੇ ਘੰਟੇ, ਧਿਆਨ ਭਟਕਾਉਣ ਵਾਲੀਆਂ ਚੀਜ਼ਾਂ ਲਾਕ</string>
+    <string name="exam_name_hint">ਪ੍ਰੀਖਿਆ ਦਾ ਨਾਮ, ਜਿਵੇਂ SSC CGL</string>
+    <string name="exam_date">ਪ੍ਰੀਖਿਆ ਦੀ ਤਾਰੀਖ</string>
+    <string name="exam_date_pick">ਤਾਰੀਖ ਚੁਣੋ</string>
+    <string name="exam_hours">ਪੜ੍ਹਾਈ ਦੇ ਘੰਟੇ</string>
+    <string name="exam_days">ਦਿਨ</string>
+    <string name="exam_block_also">ਪੜ੍ਹਾਈ ਦੇ ਘੰਟਿਆਂ ਦੌਰਾਨ ਇਹ ਵੀ ਬਲਾਕ ਕਰੋ</string>
+    <string name="exam_group_social">ਸੋਸ਼ਲ ਐਪਾਂ</string>
+    <string name="exam_group_short_video">ਛੋਟੇ ਵੀਡੀਓ ਅਤੇ ਡਰਾਮਾ ਐਪਾਂ</string>
+    <string name="exam_group_streaming">ਸਟ੍ਰੀਮਿੰਗ ਐਪਾਂ</string>
+    <string name="exam_group_games">ਗੇਮਾਂ</string>
+    <string name="exam_note">ਪੜ੍ਹਾਈ ਦੇ ਘੰਟਿਆਂ ਦੌਰਾਨ ਹਰ ਫ਼ੀਡ ਬਲਾਕ ਰਹਿੰਦੀ ਹੈ। ਲੈਕਚਰਾਂ ਲਈ YouTube ਖੁੱਲ੍ਹਾ ਰਹਿੰਦਾ ਹੈ।</string>
+    <string name="exam_study_now">%1$s ਤੱਕ ਪੜ੍ਹਾਈ ਦਾ ਸਮਾਂ</string>
+    <string name="exam_day">ਅੱਜ ਪ੍ਰੀਖਿਆ ਹੈ। ਤੁਸੀਂ ਕਰ ਲਓਗੇ!</string>
+    <plurals name="exam_countdown">
+        <item quantity="one">%2$s ਵਿੱਚ %1$d ਦਿਨ ਬਾਕੀ</item>
+        <item quantity="other">%2$s ਵਿੱਚ %1$d ਦਿਨ ਬਾਕੀ</item>
+    </plurals>
+    <string name="exam_your_exam">ਤੁਹਾਡੀ ਪ੍ਰੀਖਿਆ</string>
+</resources>

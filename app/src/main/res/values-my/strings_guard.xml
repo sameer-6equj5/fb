@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">အက်ပ်ပိတ်ခြင်း</string>
+    <string name="guard_body">အများသုံးနိုင်မှု မလိုဘဲ အက်ပ်တစ်ခုလုံးကို ပိတ်ပေးသဖြင့် ဘဏ်နှင့် UPI အက်ပ်များ ဆက်အလုပ်လုပ်ပါသည်။ Reels သို့မဟုတ် Shorts ကို မဖျောက်နိုင်ပါ။</string>
+    <string name="guard_step_usage">သုံးစွဲမှုကို ဝင်ကြည့်ခွင့် ပေးရန်</string>
+    <string name="guard_step_overlay">အခြားအက်ပ်များပေါ်တွင် ပြသခွင့် ပေးရန်</string>
+    <string name="guard_on">ဖွင့်ထားသည်။ အများသုံးနိုင်မှု ပိတ်ထားလျှင်ပင် ပိတ်ဆို့ထားသည့်အက်ပ်များ ပိတ်လျက် ရှိနေပါမည်။</string>
+    <string name="guard_standby">အသင့်ဖြစ်ပါပြီ။ အများသုံးနိုင်မှု ပိတ်သည့်အခါတိုင်း တာဝန်ယူပါမည်။</string>
+    <string name="guard_disclosure_title">သုံးစွဲမှုကို ဝင်ကြည့်ခွင့်</string>
+    <string name="guard_disclosure_body">သင်ပိတ်ဆို့ထားသည့်အက်ပ်များကို ပိတ်ရန် FeedBlock Lite သည် ယခုဖွင့်ထားသည့်အက်ပ်ကို စစ်ဆေးပါသည်။ သင့်အက်ပ်မှတ်တမ်းကို မသိမ်းပါ၊ မည်သည့်အရာမျှ သင့်ဖုန်းမှ အပြင်သို့ မထွက်ပါ။\n\nနောက်စခရင်တွင် FeedBlock Lite ကို ရှာပြီး ခွင့်ပြုပါ။</string>
+    <string name="guard_continue">ရှေ့ဆက်ရန်</string>
+    <string name="guard_blocked_title">%1$s ကို ပိတ်ထားသည်</string>
+    <string name="guard_blocked_body">ဤအက်ပ်ကို ပိတ်ထားရန် သင် ရွေးချယ်ထားပါသည်။</string>
+    <string name="guard_go_home">ပင်မစခရင်သို့ သွားရန်</string>
+    <string name="guard_channel">အက်ပ်ပိတ်ခြင်း</string>
+    <string name="guard_notification">ပိတ်ဆို့ထားသည့်အက်ပ်များကို ပိတ်လျက် ထားနေသည်</string>
+    <string name="guard_bank_hint">အများသုံးနိုင်မှု ဖွင့်ထားစဉ် ဘဏ် သို့မဟုတ် UPI အက်ပ်များ မပွင့်ဘူးလား။ အောက်ရှိ အက်ပ်ပိတ်ခြင်းကို အစားသုံးပါ- ၎င်းသည် အများသုံးနိုင်မှု မလိုဘဲ အက်ပ်တစ်ခုလုံးကို ပိတ်ပေးပါသည်။</string>
+    <string name="guard_need_engine">အများသုံးနိုင်မှု သို့မဟုတ် အက်ပ်ပိတ်ခြင်းကို ဦးစွာ ဖွင့်ပါ။</string>
+</resources>

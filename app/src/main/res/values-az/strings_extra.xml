@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Status və Yeniliklər</string>
+    <string name="f_status_sub">Kontaktların statuslarını və kanalları gizlədir. Söhbətlər və zənglər işləməyə davam edir</string>
+    <string name="shortcut_chats">Söhbətlər</string>
+    <string name="section_custom">Tətbiqləriniz</string>
+    <string name="custom_intro">İstənilən başqa tətbiqi tam bloklayın. Açılan kimi bağlanır.</string>
+    <string name="custom_add">Tətbiq əlavə edin</string>
+    <string name="custom_search">Tətbiq axtarın</string>
+    <string name="custom_blocked_sub">Tam bloklanıb</string>
+    <string name="custom_remove">Silin</string>
+    <string name="custom_none_left">Əlavə etmək üçün başqa tətbiq yoxdur.</string>
+    <string name="custom_note">Ayarları, telefon tətbiqini və əsas ekranı bloklamaq olmur, ona görə telefonunuza girişiniz heç vaxt bağlanmır.</string>
+</resources>

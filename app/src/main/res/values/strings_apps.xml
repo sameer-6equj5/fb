@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- English source for picking several apps and "Block all apps". Translations: values-xx/strings_apps.xml. -->
+<resources>
+    <string name="custom_select_all">Select all</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">Block %1$d app</item>
+        <item quantity="other">Block %1$d apps</item>
+    </plurals>
+    <string name="custom_block_all">Block all apps</string>
+    <string name="custom_block_all_sub">Everything closes except calls and texts</string>
+    <string name="custom_block_all_title">Block all apps?</string>
+    <string name="custom_block_all_body">Every app closes when opened. Calls, messages, Settings and the keyboard still work. You can undo this here any time.</string>
+    <string name="custom_block_all_confirm">Block all</string>
+    <string name="custom_unblock_all">Unblock all</string>
+    <string name="custom_unblock_all_title">Unblock all apps?</string>
+    <string name="custom_unblock_all_body">Every app in this list will open again, and so will the apps that Block all apps switched off.</string>
+</resources>

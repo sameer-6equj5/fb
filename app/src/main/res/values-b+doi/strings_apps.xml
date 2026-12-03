@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">सारे चुनो</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">%1$d ऐप्प ब्लॉक करो</item>
+        <item quantity="other">%1$d ऐप्प ब्लॉक करो</item>
+    </plurals>
+    <string name="custom_block_all">सारे ऐप्प ब्लॉक करो</string>
+    <string name="custom_block_all_sub">कॉल ते संदेशें दे सिवा सब किश बंद होई जंदा ऐ</string>
+    <string name="custom_block_all_title">सारे ऐप्प ब्लॉक करने न?</string>
+    <string name="custom_block_all_body">हर ऐप्प खुलदे गै बंद होई जंदा ऐ। कॉल, संदेश, सेटिंगां ते कीबोर्ड चलदे रौंह्दे न। तुस कदें बी इत्थूं इसगी बापस बदली सकदे ओ।</string>
+    <string name="custom_block_all_confirm">सारे ब्लॉक करो</string>
+    <string name="custom_unblock_all">सारे अनब्लॉक करो</string>
+    <string name="custom_unblock_all_title">सारे ऐप्प अनब्लॉक करने न?</string>
+    <string name="custom_unblock_all_body">इस लिस्ट दा हर ऐप्प फ्ही खुलग, ते “सारे ऐप्प ब्लॉक करो” ने जेह्ड़े ऐप्प बंद कीते हे, ओह् बी खुलङन।</string>
+</resources>

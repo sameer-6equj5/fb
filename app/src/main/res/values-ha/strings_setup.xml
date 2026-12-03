@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">Manhajar banki ko UPI ba ta buɗewa?</string>
+    <string name="guard_done">An gama</string>
+    <string name="keepalive_title">A bar FeedBlock yana aiki</string>
+    <string name="keepalive_battery">Ba da izinin aiki a bayan fage</string>
+    <string name="keepalive_autostart">Ba da izinin farawa da kansa</string>
+</resources>

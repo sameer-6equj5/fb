@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">गतानि 7 दिनानि</string>
+    <plurals name="stats_total">
+        <item quantity="one">%1$d वारं निरुद्धम्</item>
+        <item quantity="other">%1$d वारं निरुद्धम्</item>
+    </plurals>
+    <string name="stats_top">अधिकतमं निरुद्धम्</string>
+    <string name="stats_monk">मुनि-विधा – %1$s</string>
+    <string name="stats_empty">गतेषु 7 दिनेषु किमपि न निरुद्धम्।</string>
+    <string name="stats_private">केवलम् अस्यां दूरवाण्याम् एव रक्ष्यते। कुत्रापि न प्रेष्यते।</string>
+    <string name="stats_hide">गोपयतु</string>
+    <string name="stats_reset">रीसेट् करोतु</string>
+    <string name="stats_hidden">साङ्ख्यिकी गोपिता अस्ति</string>
+    <string name="stats_show">दर्शयतु</string>
+    <string name="stats_reset_title">साङ्ख्यिकीं रीसेट् करोतु वा?</string>
+    <string name="stats_reset_body">अनेन भवतः गणनाः मुनि-विधायाः समयः च अपनीयन्ते। भवतः अवरोधाः यथावत् तिष्ठन्ति।</string>
+    <string name="stats_on_hidden">FeedBlock सक्रियम् अस्ति</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">साप्ताहिकी साङ्ख्यिकी, केवलं भवतः दूरवाण्याम्</string>
+    <string name="premium_feature_monk">मुनि-विधा – केवलं कॉल् सन्देशाः च, अन्यानि सर्वाणि एप्स् पिहितानि तिष्ठन्ति</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Status i novosti</string>
+    <string name="f_status_sub">Skriva statuse kontakata i kanale. Chatovi i pozivi i dalje rade</string>
+    <string name="shortcut_chats">Chatovi</string>
+    <string name="section_custom">Tvoje aplikacije</string>
+    <string name="custom_intro">Potpuno blokiraj bilo koju drugu aplikaciju. Zatvara se čim se otvori.</string>
+    <string name="custom_add">Dodaj aplikaciju</string>
+    <string name="custom_search">Pretraži aplikacije</string>
+    <string name="custom_blocked_sub">Potpuno blokirano</string>
+    <string name="custom_remove">Ukloni</string>
+    <string name="custom_none_left">Nema drugih aplikacija za dodavanje.</string>
+    <string name="custom_note">Postavke, aplikacija Telefon i početni zaslon ne mogu se blokirati, pa ti telefon uvijek ostaje dostupan.</string>
+</resources>

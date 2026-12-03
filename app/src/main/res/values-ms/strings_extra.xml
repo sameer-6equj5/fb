@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Status &amp; Kemas kini</string>
+    <string name="f_status_sub">Menyembunyikan status kenalan dan saluran. Sembang dan panggilan masih berfungsi</string>
+    <string name="shortcut_chats">Sembang</string>
+    <string name="section_custom">Apl anda</string>
+    <string name="custom_intro">Sekat sepenuhnya mana-mana apl lain. Ia tertutup sebaik sahaja dibuka.</string>
+    <string name="custom_add">Tambah apl</string>
+    <string name="custom_search">Cari apl</string>
+    <string name="custom_blocked_sub">Disekat sepenuhnya</string>
+    <string name="custom_remove">Alih keluar</string>
+    <string name="custom_none_left">Tiada apl lain untuk ditambah.</string>
+    <string name="custom_note">Tetapan, apl Telefon dan skrin utama tidak boleh disekat, jadi anda sentiasa boleh menggunakan telefon anda.</string>
+</resources>

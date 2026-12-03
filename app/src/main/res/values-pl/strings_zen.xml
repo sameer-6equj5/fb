@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Tryb mnicha</string>
+    <string name="zen_sub">Tylko połączenia i wiadomości. Wszystkie inne aplikacje pozostają zamknięte.</string>
+    <string name="zen_how_long">Na jak długo?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d minuta</item>
+        <item quantity="few">%1$d minuty</item>
+        <item quantity="many">%1$d minut</item>
+        <item quantity="other">%1$d minuty</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d godzina</item>
+        <item quantity="few">%1$d godziny</item>
+        <item quantity="many">%1$d godzin</item>
+        <item quantity="other">%1$d godziny</item>
+    </plurals>
+    <string name="zen_until_off">Dopóki go nie wyłączę</string>
+    <string name="zen_start">Uruchom tryb mnicha</string>
+    <string name="zen_left">Tryb mnicha · zostało %1$s</string>
+    <string name="zen_on">Tryb mnicha jest włączony</string>
+    <string name="zen_end">Zakończ tryb mnicha</string>
+    <string name="zen_also_allow">Zezwól też na</string>
+    <string name="zen_also_allow_hint">Na przykład Mapy, aplikacja do płatności albo do nauki.</string>
+    <string name="zen_note">Ustawienia, ekran główny, klawiatura i połączenia alarmowe zawsze działają.</string>
+    <string name="zen_toast">Tryb mnicha: teraz tylko połączenia i wiadomości</string>
+</resources>

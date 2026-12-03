@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- English source for the stats card (premium). Translations: values-xx/strings_stats.xml. -->
+<resources>
+    <string name="stats_title">Last 7 days</string>
+    <plurals name="stats_total">
+        <item quantity="one">Stopped %1$d time</item>
+        <item quantity="other">Stopped %1$d times</item>
+    </plurals>
+    <string name="stats_top">Stopped most</string>
+    <!-- %1$s is a duration such as "3 hours 20 minutes"; "Monk mode" is the mode's name (see zen_title). -->
+    <string name="stats_monk">Monk mode: %1$s</string>
+    <string name="stats_empty">Nothing stopped in the last 7 days.</string>
+    <string name="stats_private">Kept only on this phone. Never sent anywhere.</string>
+    <string name="stats_hide">Hide</string>
+    <string name="stats_reset">Reset</string>
+    <string name="stats_hidden">Stats are hidden</string>
+    <string name="stats_show">Show</string>
+    <string name="stats_reset_title">Reset stats?</string>
+    <string name="stats_reset_body">This clears your counts and Monk mode time. Your blocks stay as they are.</string>
+    <!-- Shown on the main card instead of today's count while stats are hidden. -->
+    <string name="stats_on_hidden">FeedBlock is on</string>
+    <!-- Accessibility label for one bar of the chart: %1$s is a weekday, %2$d a count. -->
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_monk">Monk mode: only calls and messages, every other app stays closed</string>
+    <string name="premium_feature_stats">Weekly stats, kept only on your phone</string>
+</resources>

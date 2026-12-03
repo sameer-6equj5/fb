@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Status &amp; Aktuelles</string>
+    <string name="f_status_sub">Blendet den Status deiner Kontakte und Kanäle aus. Chats und Anrufe funktionieren weiter</string>
+    <string name="shortcut_chats">Chats</string>
+    <string name="section_custom">Deine Apps</string>
+    <string name="custom_intro">Blockiere jede andere App komplett. Sie schließt sich, sobald sie geöffnet wird.</string>
+    <string name="custom_add">App hinzufügen</string>
+    <string name="custom_search">Apps suchen</string>
+    <string name="custom_blocked_sub">Komplett blockiert</string>
+    <string name="custom_remove">Entfernen</string>
+    <string name="custom_none_left">Keine weiteren Apps zum Hinzufügen.</string>
+    <string name="custom_note">Einstellungen, die Telefon-App und der Startbildschirm lassen sich nicht blockieren, damit du dich nie aussperrst.</string>
+</resources>

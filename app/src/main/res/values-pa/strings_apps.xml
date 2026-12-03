@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">ਸਭ ਚੁਣੋ</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">%1$d ਐਪ ਬਲਾਕ ਕਰੋ</item>
+        <item quantity="other">%1$d ਐਪਾਂ ਬਲਾਕ ਕਰੋ</item>
+    </plurals>
+    <string name="custom_block_all">ਸਾਰੀਆਂ ਐਪਾਂ ਬਲਾਕ ਕਰੋ</string>
+    <string name="custom_block_all_sub">ਕਾਲਾਂ ਅਤੇ ਸੁਨੇਹਿਆਂ ਨੂੰ ਛੱਡ ਕੇ ਸਭ ਕੁਝ ਬੰਦ ਹੋ ਜਾਂਦਾ ਹੈ</string>
+    <string name="custom_block_all_title">ਕੀ ਸਾਰੀਆਂ ਐਪਾਂ ਬਲਾਕ ਕਰਨੀਆਂ ਹਨ?</string>
+    <string name="custom_block_all_body">ਹਰ ਐਪ ਖੁੱਲ੍ਹਦੇ ਹੀ ਬੰਦ ਹੋ ਜਾਵੇਗੀ। ਕਾਲਾਂ, ਸੁਨੇਹੇ, ਸੈਟਿੰਗਾਂ ਅਤੇ ਕੀ-ਬੋਰਡ ਕੰਮ ਕਰਦੇ ਰਹਿਣਗੇ। ਤੁਸੀਂ ਕਦੇ ਵੀ ਇੱਥੋਂ ਇਸ ਨੂੰ ਹਟਾ ਸਕਦੇ ਹੋ।</string>
+    <string name="custom_block_all_confirm">ਸਭ ਬਲਾਕ ਕਰੋ</string>
+    <string name="custom_unblock_all">ਸਭ ਅਨਬਲਾਕ ਕਰੋ</string>
+    <string name="custom_unblock_all_title">ਕੀ ਸਾਰੀਆਂ ਐਪਾਂ ਅਨਬਲਾਕ ਕਰਨੀਆਂ ਹਨ?</string>
+    <string name="custom_unblock_all_body">ਇਸ ਸੂਚੀ ਦੀ ਹਰ ਐਪ ਮੁੜ ਖੁੱਲ੍ਹੇਗੀ, ਅਤੇ ਉਹ ਐਪਾਂ ਵੀ ਜੋ “ਸਾਰੀਆਂ ਐਪਾਂ ਬਲਾਕ ਕਰੋ” ਨੇ ਬੰਦ ਕੀਤੀਆਂ ਸਨ।</string>
+</resources>

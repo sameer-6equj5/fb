@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Selectează tot</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">Blochează %1$d aplicație</item>
+        <item quantity="few">Blochează %1$d aplicații</item>
+        <item quantity="other">Blochează %1$d de aplicații</item>
+    </plurals>
+    <string name="custom_block_all">Blochează toate aplicațiile</string>
+    <string name="custom_block_all_sub">Se închide tot, în afară de apeluri și mesaje</string>
+    <string name="custom_block_all_title">Blochezi toate aplicațiile?</string>
+    <string name="custom_block_all_body">Fiecare aplicație se închide când e deschisă. Apelurile, mesajele, Setările și tastatura funcționează în continuare. Poți anula asta de aici oricând.</string>
+    <string name="custom_block_all_confirm">Blochează toate</string>
+    <string name="custom_unblock_all">Deblochează toate</string>
+    <string name="custom_unblock_all_title">Deblochezi toate aplicațiile?</string>
+    <string name="custom_unblock_all_body">Fiecare aplicație din această listă se va deschide din nou, la fel și aplicațiile oprite de „Blochează toate aplicațiile”.</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">স্ট্যাটাস ও আপডেট</string>
+    <string name="f_status_sub">কন্টাক্টদের স্ট্যাটাস ও চ্যানেল লুকিয়ে দেয়। চ্যাট ও কল কাজ করবে</string>
+    <string name="shortcut_chats">চ্যাট</string>
+    <string name="section_custom">আপনার অ্যাপ</string>
+    <string name="custom_intro">অন্য যেকোনো অ্যাপ পুরোপুরি ব্লক করুন। খোলামাত্রই এটি বন্ধ হয়ে যায়।</string>
+    <string name="custom_add">অ্যাপ যোগ করুন</string>
+    <string name="custom_search">অ্যাপ সার্চ করুন</string>
+    <string name="custom_blocked_sub">পুরোপুরি ব্লক করা আছে</string>
+    <string name="custom_remove">সরান</string>
+    <string name="custom_none_left">যোগ করার মতো আর কোনো অ্যাপ নেই।</string>
+    <string name="custom_note">সেটিংস, ফোন অ্যাপ আর হোম স্ক্রিন ব্লক করা যায় না, তাই আপনি সবসময় নিজের ফোন ব্যবহার করতে পারবেন।</string>
+</resources>

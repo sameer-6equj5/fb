@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FeedBlock mark: a search bar, and the feed fading away beneath it. Search, don't scroll. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFFFF" android:pathData="M37,32H71A8,8 0,0 1 79,40V40A8,8 0,0 1 71,48H37A8,8 0,0 1 29,40V40A8,8 0,0 1 37,32Z" />
+    <path android:strokeColor="#FF4A3DE0" android:strokeWidth="2.1" android:pathData="M35.8,40A3.7,3.7 0,1 1 43.2,40A3.7,3.7 0,1 1 35.8,40Z" />
+    <path android:fillColor="#FF4A3DE0" android:pathData="M41.42,43.48L43.72,45.78A1.1,1.1 0,0 0 45.28,44.22L42.98,41.92A1.1,1.1 0,0 0 41.42,43.48Z" />
+    <path android:fillColor="#964A3DE0" android:pathData="M49.4,36.5H49.4A0.9,0.9 0,0 1 50.3,37.4V42.6A0.9,0.9 0,0 1 49.4,43.5H49.4A0.9,0.9 0,0 1 48.5,42.6V37.4A0.9,0.9 0,0 1 49.4,36.5Z" />
+    <path android:fillColor="#80FFFFFF" android:pathData="M32.75,56H75.25A3.75,3.75 0,0 1 79,59.75V59.75A3.75,3.75 0,0 1 75.25,63.5H32.75A3.75,3.75 0,0 1 29,59.75V59.75A3.75,3.75 0,0 1 32.75,56Z" />
+    <path android:fillColor="#33FFFFFF" android:pathData="M32.75,69.5H57.25A3.75,3.75 0,0 1 61,73.25V73.25A3.75,3.75 0,0 1 57.25,77H32.75A3.75,3.75 0,0 1 29,73.25V73.25A3.75,3.75 0,0 1 32.75,69.5Z" />
+</vector>

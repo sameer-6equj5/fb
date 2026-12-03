@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">ॲप ब्लॉकिंग</string>
+    <string name="guard_body">Accessibility बगर पुराय ॲपां बंद करता, देखून बँक आनी UPI ॲपां चालू उरतात. तें Reels वा Shorts लिपोवंक शकना.</string>
+    <string name="guard_step_usage">Usage access ची परवानगी दियात</string>
+    <string name="guard_step_overlay">Display over other apps ची परवानगी दियात</string>
+    <string name="guard_on">चालू. Accessibility बंद आसतना लेगीत ब्लॉक केल्लीं ॲपां बंद उरतात.</string>
+    <string name="guard_standby">तयार. Accessibility बंद जाता तेन्ना हें काम आपल्या हातांत घेता.</string>
+    <string name="guard_disclosure_title">Usage access</string>
+    <string name="guard_disclosure_body">तुमी ब्लॉक केल्लीं ॲपां बंद करपाक, FeedBlock Lite आतां खंयचें ॲप उगडें आसा तें पळयता. तें तुमचो ॲप इतिहास दवरिना, आनी कांयच तुमच्या फोना भायर वचना.\n\nफुडल्या स्क्रीनार FeedBlock Lite सोदून ताका परवानगी दियात.</string>
+    <string name="guard_continue">फुडें वचात</string>
+    <string name="guard_blocked_title">%1$s ब्लॉक केलां</string>
+    <string name="guard_blocked_body">तुमी हें ॲप बंद दवरपाचें वेंचलां.</string>
+    <string name="guard_go_home">होम स्क्रीनार वचात</string>
+    <string name="guard_channel">ॲप ब्लॉकिंग</string>
+    <string name="guard_notification">ब्लॉक केल्लीं ॲपां बंद दवरता</string>
+    <string name="guard_bank_hint">Accessibility चालू आसतना बँक वा UPI ॲपां उगडनात? ताचे बदला सकयल ॲप ब्लॉकिंग वापरात: तें Accessibility बगर पुराय ॲपां बंद करता.</string>
+    <string name="guard_need_engine">पयलीं Accessibility वा ॲप ब्लॉकिंग चालू करात.</string>
+</resources>

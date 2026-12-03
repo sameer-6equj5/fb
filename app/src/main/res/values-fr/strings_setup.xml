@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">L\'appli bancaire ou UPI ne s\'ouvre pas ?</string>
+    <string name="guard_done">Terminé</string>
+    <string name="keepalive_title">Garder FeedBlock actif</string>
+    <string name="keepalive_battery">Autoriser l\'exécution en arrière-plan</string>
+    <string name="keepalive_autostart">Autoriser le démarrage automatique</string>
+</resources>

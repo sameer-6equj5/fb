@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">Neatveras bankas vai UPI lietotne?</string>
+    <string name="guard_done">Gatavs</string>
+    <string name="keepalive_title">Lai FeedBlock turpinātu darboties</string>
+    <string name="keepalive_battery">Atļaut darbību fonā</string>
+    <string name="keepalive_autostart">Atļaut automātisko palaišanu</string>
+</resources>

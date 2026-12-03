@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Shared by both apps. Each app's blocking engine is declared in its own manifest:
+  src/full (FeedBlock: Accessibility) and src/lite (FeedBlock Lite: Usage access + overlay).
+  Internet is used only for ads (free version) and for checking Premium purchases.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- One-tap "let FeedBlock run in the background": a blocker that gets killed stops blocking. -->
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+
+    <!-- Lets FeedBlock read these apps' own translations of tab names (see LabelTranslator).
+         Keep in sync with Rules.kt; FeedMatcherTest checks this. -->
+    <queries>
+        <package android:name="app.morphe.android.youtube" />
+        <package android:name="app.revanced.android.youtube" />
+        <package android:name="com.amazon.avod.thirdpartyclient" />
+        <package android:name="com.amazon.mShop.android.shopping" />
+        <package android:name="com.application.zomato" />
+        <package android:name="com.cbs.app" />
+        <package android:name="com.dd.doordash" />
+        <package android:name="com.disney.disneyplus" />
+        <package android:name="com.dts.freefiremax" />
+        <package android:name="com.dts.freefireth" />
+        <package android:name="com.einnovation.temu" />
+        <package android:name="com.eterno.shortvideos" />
+        <package android:name="com.facebook.katana" />
+        <package android:name="com.flipkart.android" />
+        <package android:name="com.google.android.youtube" />
+        <package android:name="com.grofers.customerapp" />
+        <package android:name="com.hulu.plus" />
+        <package android:name="com.instagram.android" />
+        <package android:name="com.king.candycrushsaga" />
+        <package android:name="com.ludo.king" />
+        <package android:name="com.meesho.supply" />
+        <package android:name="com.mobile.legends" />
+        <package android:name="com.mxtech.videoplayer.ad" />
+        <package android:name="com.myntra.android" />
+        <package android:name="com.netflix.mediaclient" />
+        <package android:name="com.newleaf.app.android.victor" />
+        <package android:name="com.peacocktv.peacockandroid" />
+        <package android:name="com.pubg.imobile" />
+        <package android:name="com.roblox.client" />
+        <package android:name="com.snapchat.android" />
+        <package android:name="com.ss.android.ugc.aweme" />
+        <package android:name="com.ss.android.ugc.trill" />
+        <package android:name="com.tencent.ig" />
+        <package android:name="com.ubercab.eats" />
+        <package android:name="com.vlv.aravali.reels" />
+        <package android:name="com.wbd.stream" />
+        <package android:name="com.whatsapp" />
+        <package android:name="com.whatsapp.w4b" />
+        <package android:name="com.zeptoconsumerapp" />
+        <package android:name="com.zhiliaoapp.musically" />
+        <package android:name="in.amazon.mShop.android.shopping" />
+        <package android:name="in.mohalla.sharechat" />
+        <package android:name="in.mohalla.video" />
+        <package android:name="in.startv.hotstar" />
+        <package android:name="in.swiggy.android" />
+        <package android:name="io.chingari.app" />
+        <!-- Lists apps with a launcher icon for "Your apps" (no access to all packages). -->
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.HOME" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.DIAL" />
+        </intent>
+        <!-- Call screens (Monk mode must never close an incoming or emergency call). -->
+        <intent>
+            <action android:name="android.telecom.InCallService" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/no_backup"
+        android:fullBackupContent="false"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.FeedBlock">
+
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="${admobAppId}" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

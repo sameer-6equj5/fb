@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tagline">തിരയൂ, സ്ക്രോൾ ചെയ്യേണ്ട.</string>
+    <string name="status_on">ഓൺ</string>
+    <string name="status_off">ഓഫ്</string>
+    <plurals name="blocked_today">
+        <item quantity="one">ഫീഡ് ഇന്ന് ബ്ലോക്ക് ചെയ്തു</item>
+        <item quantity="other">ഫീഡുകൾ ഇന്ന് ബ്ലോക്ക് ചെയ്തു</item>
+    </plurals>
+    <string name="setup_title">തുടങ്ങാൻ ഒരു ഘട്ടം മാത്രം</string>
+    <string name="setup_body">അടുത്ത സ്ക്രീനിൽ FeedBlock കണ്ടെത്തി അത് ഓണാക്കുക.</string>
+    <string name="turn_on">ഓണാക്കുക</string>
+    <string name="help_show">സ്വിച്ച് ഗ്രേ ആയിരിക്കുകയാണോ?</string>
+    <string name="help_hide">സഹായം മറയ്ക്കുക</string>
+    <string name="help_restricted">Play Store-ന് പുറത്തുനിന്ന് ഇൻസ്റ്റാൾ ചെയ്ത ആപ്പുകൾക്ക് Android ഇത് തടയുന്നു. അനുവദിക്കാൻ:\n1. താഴെയുള്ള ആപ്പ് വിവരം തുറക്കുക ടാപ്പ് ചെയ്യുക\n2. ⋮ (മുകളിൽ വലതുവശത്ത്) → നിയന്ത്രിത ക്രമീകരണം അനുവദിക്കൂ ടാപ്പ് ചെയ്യുക\n3. തിരികെ വന്ന് ഓണാക്കുക ടാപ്പ് ചെയ്യുക</string>
+    <string name="open_app_info">ആപ്പ് വിവരം തുറക്കുക</string>
+    <string name="disclosure_title">FeedBlock എങ്ങനെ പ്രവർത്തിക്കുന്നു</string>
+    <string name="agree_continue">സമ്മതിച്ച് തുടരുക</string>
+    <string name="not_now">ഇപ്പോൾ വേണ്ട</string>
+
+    <string name="section_social">സോഷ്യൽ &amp; വീഡിയോ</string>
+    <string name="section_short_video">ഷോർട്ട് വീഡിയോ &amp; ഡ്രാമ ആപ്പുകൾ</string>
+    <string name="section_streaming">സ്ട്രീമിംഗ്</string>
+    <string name="section_tips">സഹായകരമായ ബിൽറ്റ്-ഇൻ ക്രമീകരണങ്ങൾ</string>
+    <string name="section_tools">ബ്ലോക്കിംഗ് മെച്ചപ്പെടുത്തുക</string>
+    <string name="row_blocked">ബ്ലോക്ക് ചെയ്തു</string>
+    <string name="row_whole_app_blocked">ആപ്പ് മുഴുവനായും ബ്ലോക്ക് ചെയ്തു</string>
+    <string name="row_nothing_blocked">ഒന്നും ബ്ലോക്ക് ചെയ്തിട്ടില്ല</string>
+    <string name="expand">വികസിപ്പിക്കുക</string>
+    <string name="collapse">ചുരുക്കുക</string>
+
+    <string name="tip_youtube_history">കണ്ട ചരിത്രം ഓഫാക്കുക (YouTube-ൽ നിങ്ങൾ → YouTube-ലെ നിങ്ങളുടെ ഡാറ്റ). അതോടെ ഹോമിൽ YouTube വീഡിയോകൾ നിർദ്ദേശിക്കുന്നത് നിർത്തും.</string>
+    <string name="tip_youtube_autoplay">വീഡിയോ പ്ലേയറിൽ ഓട്ടോപ്ലേ ഓഫാക്കുക, അപ്പോൾ അടുത്ത വീഡിയോ തനിയെ തുടങ്ങില്ല.</string>
+    <string name="tip_instagram_following">Instagram ലോഗോ → ഫോളോ ചെയ്യുന്നവ ടാപ്പ് ചെയ്യുക. നിങ്ങൾ ഫോളോ ചെയ്യുന്ന അക്കൗണ്ടുകൾ മാത്രം കാണാം, നിർദ്ദേശങ്ങളൊന്നുമില്ല.</string>
+    <string name="tip_netflix_autoplay">പ്രൊഫൈൽ → പ്ലേബാക്ക് ക്രമീകരണം: പ്രിവ്യൂകളുടെയും അടുത്ത എപ്പിസോഡിന്റെയും ഓട്ടോപ്ലേ ഓഫാക്കുക.</string>
+
+    <string name="capture_title">എന്തെങ്കിലും ബ്ലോക്ക് ആയില്ലേ?</string>
+    <string name="capture_body">ഒരു നിയമം ചേർക്കാനായി 3 മിനിറ്റ് സ്ക്രീൻ ലേഔട്ടുകൾ സേവ് ചെയ്യുന്നു. പേരുകൾ പോലുള്ള ചെറിയ ലേബലുകൾ സേവ് ആയേക്കാം. നിങ്ങൾ പങ്കിടുക ടാപ്പ് ചെയ്യാതെ ഒന്നും ഫോണിന് പുറത്തുപോകില്ല.</string>
+    <string name="capture_running">ക്യാപ്ചർ ചെയ്യുന്നു · %1$d:%2$02d ബാക്കി. ആപ്പും ബ്ലോക്ക് ചെയ്യേണ്ട സ്ക്രീനുകളും തുറക്കുക.</string>
+    <string name="capture_start">3 മിനിറ്റ് ക്യാപ്ചർ ആരംഭിക്കുക</string>
+    <string name="capture_stop">നിർത്തുക</string>
+    <string name="capture_share">%1$d പങ്കിടുക</string>
+    <string name="capture_delete">ക്യാപ്ചറുകൾ ഇല്ലാതാക്കുക</string>
+    <string name="capture_share_title">ക്യാപ്ചറുകൾ പങ്കിടുക</string>
+    <string name="capture_subject">FeedBlock സ്ക്രീൻ ക്യാപ്ചറുകൾ</string>
+
+    <string name="cover_title">%1$s മറച്ചു</string>
+    <string name="cover_body">നിങ്ങൾക്ക് വേണ്ടത് തിരയൂ.</string>
+    <string name="cover_leave">%1$s വിടുക</string>
+    <string name="toast_blocked">%1$s ബ്ലോക്ക് ചെയ്തു</string>
+    <string name="toast_shortcut_missing">%1$s കണ്ടെത്താനായില്ല. ആപ്പിലെ സ്വന്തം ബട്ടൺ ഉപയോഗിക്കുക.</string>
+
+    <string name="shortcut_search_in">%1$s-ൽ തിരയുക</string>
+    <string name="shortcut_search">തിരയുക</string>
+    <string name="shortcut_subscriptions">സബ്‌സ്ക്രിപ്ഷനുകൾ</string>
+    <string name="shortcut_messages">സന്ദേശങ്ങൾ</string>
+    <string name="shortcut_my_netflix">My Netflix</string>
+
+    <string name="f_whole_app">ആപ്പ് മുഴുവനായും ബ്ലോക്ക് ചെയ്യുക</string>
+    <string name="f_whole_app_sub">%1$s ഒട്ടും തുറക്കാനാകില്ല</string>
+    <string name="f_tiktok_whole_sub">TikTok മുഴുവനും ഫീഡ് ആയതിനാൽ, അത് പൂർണ്ണമായി ബ്ലോക്ക് ചെയ്യുന്നു</string>
+    <string name="f_shorts">Shorts</string>
+    <string name="f_shorts_sub">അവസാനമില്ലാത്ത വെർട്ടിക്കൽ വീഡിയോ ഫീഡ്</string>
+    <string name="f_home_suggestions">ഹോം നിർദ്ദേശങ്ങൾ</string>
+    <string name="f_yt_home_sub">ഹോം ഫീഡ് മറയ്ക്കുന്നു. തിരയലും സബ്‌സ്ക്രിപ്ഷനുകളും പ്രവർത്തിക്കും</string>
+    <string name="f_reels">Reels</string>
+    <string name="f_ig_reels_sub">സുഹൃത്തുക്കൾ DM-ൽ അയയ്ക്കുന്ന Reels ഇപ്പോഴും തുറക്കും</string>
+    <string name="f_home_feed">ഹോം ഫീഡ്</string>
+    <string name="f_ig_home_sub">നിർദ്ദേശിച്ച പോസ്റ്റുകൾ മറയ്ക്കുന്നു. സന്ദേശങ്ങളും തിരയലും പ്രവർത്തിക്കും</string>
+    <string name="f_explore">Explore</string>
+    <string name="f_ig_explore_sub">ഗ്രിഡ് മറയ്ക്കുന്നു. തിരയൽ പ്രവർത്തിക്കും</string>
+    <string name="f_reels_video">Reels &amp; വീഡിയോ</string>
+    <string name="f_fb_reels_sub">ഷോർട്ട് വീഡിയോകളും വീഡിയോ ടാബും</string>
+    <string name="f_news_feed">News Feed</string>
+    <string name="f_fb_home_sub">ഫീഡ് മറയ്ക്കുന്നു. തിരയൽ പ്രവർത്തിക്കും</string>
+    <string name="f_spotlight">Spotlight</string>
+    <string name="f_spotlight_sub">ചാറ്റുകളും ക്യാമറയും പ്രവർത്തിക്കും</string>
+    <string name="f_clips">Clips</string>
+    <string name="f_clips_sub">വെർട്ടിക്കൽ ഷോർട്ട് വീഡിയോ ടാബ്</string>
+    <string name="f_nf_home_sub">നിരകൾ മറയ്ക്കുന്നു. തിരയലും My Netflix-ഉം പ്രവർത്തിക്കും</string>
+    <string name="f_sub_short_dramas_videos">ഷോർട്ട് വീഡിയോകളും ഡ്രാമകളും</string>
+    <string name="f_sub_video_feed_live">വീഡിയോ ഫീഡും ലൈവും</string>
+    <string name="f_sub_short_drama">ഷോർട്ട് ഡ്രാമ എപ്പിസോഡുകൾ</string>
+    <string name="f_sub_live_calls">ഇപ്പോൾ കൂടുതലും ലൈവ് കോളുകളും ചാറ്റും</string>
+    <string name="f_sub_audio_rooms">ഇപ്പോൾ കൂടുതലും ലൈവ് ഓഡിയോ റൂമുകൾ</string>
+</resources>

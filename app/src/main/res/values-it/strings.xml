@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tagline">Cerca, non scorrere.</string>
+    <string name="status_on">Attivo</string>
+    <string name="status_off">Disattivato</string>
+    <plurals name="blocked_today">
+        <item quantity="one">feed bloccato oggi</item>
+        <item quantity="many">feed bloccati oggi</item>
+        <item quantity="other">feed bloccati oggi</item>
+    </plurals>
+    <string name="setup_title">Un passaggio per iniziare</string>
+    <string name="setup_body">Nella schermata successiva, trova FeedBlock e attivalo.</string>
+    <string name="turn_on">Attiva</string>
+    <string name="help_show">Interruttore in grigio?</string>
+    <string name="help_hide">Nascondi aiuto</string>
+    <string name="help_restricted">Android blocca questa opzione per le app installate al di fuori del Play Store. Per consentirla:\n1. Tocca Apri Info app qui sotto\n2. Tocca ⋮ (in alto a destra) → Consenti impostazioni con limitazioni\n3. Torna qui e tocca Attiva</string>
+    <string name="open_app_info">Apri Info app</string>
+    <string name="disclosure_title">Come funziona FeedBlock</string>
+    <string name="agree_continue">Accetta e continua</string>
+    <string name="not_now">Non ora</string>
+
+    <string name="section_social">Social e video</string>
+    <string name="section_short_video">App di video brevi e mini-serie</string>
+    <string name="section_streaming">Streaming</string>
+    <string name="section_tips">Impostazioni delle app che aiutano</string>
+    <string name="section_tools">Migliora il blocco</string>
+    <string name="row_blocked">Bloccato</string>
+    <string name="row_whole_app_blocked">Intera app bloccata</string>
+    <string name="row_nothing_blocked">Nessun blocco</string>
+    <string name="expand">Espandi</string>
+    <string name="collapse">Comprimi</string>
+
+    <string name="tip_youtube_history">Disattiva la cronologia visualizzazioni (Tu → I tuoi dati in YouTube). Così YouTube smette di suggerire video nella Home.</string>
+    <string name="tip_youtube_autoplay">Disattiva la riproduzione automatica nel player, così il video successivo non parte da solo.</string>
+    <string name="tip_instagram_following">Tocca il logo di Instagram → Persone che segui per vedere solo gli account che segui, senza suggerimenti.</string>
+    <string name="tip_netflix_autoplay">Profilo → Impostazioni di riproduzione: disattiva la riproduzione automatica di anteprime ed episodio successivo.</string>
+
+    <string name="capture_title">Qualcosa non viene bloccato?</string>
+    <string name="capture_body">Salva per 3 minuti la struttura delle schermate, così si può aggiungere una regola. Possono essere salvate brevi etichette come i nomi. Nulla lascia il telefono a meno che tu non tocchi Condividi.</string>
+    <string name="capture_running">Acquisizione · mancano %1$d:%2$02d. Apri l\'app e le schermate da bloccare.</string>
+    <string name="capture_start">Avvia acquisizione di 3 min</string>
+    <string name="capture_stop">Interrompi</string>
+    <string name="capture_share">Condividi %1$d</string>
+    <string name="capture_delete">Elimina acquisizioni</string>
+    <string name="capture_share_title">Condividi acquisizioni</string>
+    <string name="capture_subject">Acquisizioni dello schermo di FeedBlock</string>
+
+    <string name="cover_title">Nascosto: %1$s</string>
+    <string name="cover_body">Cerca quello che ti serve.</string>
+    <string name="cover_leave">Esci da %1$s</string>
+    <string name="toast_blocked">Bloccato: %1$s</string>
+    <string name="toast_shortcut_missing">Impossibile trovare «%1$s». Usa il pulsante dell\'app.</string>
+
+    <string name="shortcut_search_in">Cerca su %1$s</string>
+    <string name="shortcut_search">Cerca</string>
+    <string name="shortcut_subscriptions">Iscrizioni</string>
+    <string name="shortcut_messages">Messaggi</string>
+    <string name="shortcut_my_netflix">Il mio Netflix</string>
+
+    <string name="f_whole_app">Blocca l\'intera app</string>
+    <string name="f_whole_app_sub">Non potrai aprire %1$s</string>
+    <string name="f_tiktok_whole_sub">TikTok è tutto feed, quindi viene bloccato del tutto</string>
+    <string name="f_shorts">Shorts</string>
+    <string name="f_shorts_sub">Il feed infinito di video verticali</string>
+    <string name="f_home_suggestions">Suggerimenti nella Home</string>
+    <string name="f_yt_home_sub">Nasconde il feed della Home. Ricerca e iscrizioni funzionano ancora</string>
+    <string name="f_reels">Reels</string>
+    <string name="f_ig_reels_sub">I Reels che ti mandano gli amici nei messaggi si aprono ancora</string>
+    <string name="f_home_feed">Feed della Home</string>
+    <string name="f_ig_home_sub">Nasconde i post suggeriti. Messaggi e ricerca funzionano ancora</string>
+    <string name="f_explore">Esplora</string>
+    <string name="f_ig_explore_sub">Nasconde la griglia. La ricerca funziona ancora</string>
+    <string name="f_reels_video">Reels e video</string>
+    <string name="f_fb_reels_sub">Video brevi e la scheda Video</string>
+    <string name="f_news_feed">Sezione Notizie</string>
+    <string name="f_fb_home_sub">Nasconde il feed. La ricerca funziona ancora</string>
+    <string name="f_spotlight">Spotlight</string>
+    <string name="f_spotlight_sub">Chat e fotocamera funzionano ancora</string>
+    <string name="f_clips">Clips</string>
+    <string name="f_clips_sub">La scheda dei video brevi verticali</string>
+    <string name="f_nf_home_sub">Nasconde le righe. Ricerca e Il mio Netflix funzionano ancora</string>
+    <string name="f_sub_short_dramas_videos">Video brevi e mini-serie</string>
+    <string name="f_sub_video_feed_live">Feed video e live</string>
+    <string name="f_sub_short_drama">Episodi di mini-serie</string>
+    <string name="f_sub_live_calls">Ora soprattutto chiamate e chat dal vivo</string>
+    <string name="f_sub_audio_rooms">Ora soprattutto stanze audio dal vivo</string>
+</resources>

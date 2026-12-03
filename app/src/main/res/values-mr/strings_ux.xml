@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="try_open">करून पहा: %1$s उघडा</string>
+    <string name="capture_link">काही ब्लॉक झाले नाही?</string>
+</resources>

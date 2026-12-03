@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Munkemodus</string>
+    <string name="zen_sub">Bare anrop og meldinger. Alle andre apper holdes lukket.</string>
+    <string name="zen_how_long">Hvor lenge?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d minutt</item>
+        <item quantity="other">%1$d minutter</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d time</item>
+        <item quantity="other">%1$d timer</item>
+    </plurals>
+    <string name="zen_until_off">Til jeg slår den av</string>
+    <string name="zen_start">Start munkemodus</string>
+    <string name="zen_left">Munkemodus · %1$s igjen</string>
+    <string name="zen_on">Munkemodus er på</string>
+    <string name="zen_end">Avslutt munkemodus</string>
+    <string name="zen_also_allow">Tillat også</string>
+    <string name="zen_also_allow_hint">For eksempel Maps, en betalingsapp eller en studieapp.</string>
+    <string name="zen_note">Innstillinger, startskjermen, tastaturet og nødanrop fungerer alltid.</string>
+    <string name="zen_toast">Munkemodus: bare anrop og meldinger akkurat nå</string>
+</resources>

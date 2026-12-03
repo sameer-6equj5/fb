@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tagline">தேடுங்கள், ஸ்க்ரோல் செய்யாதீர்கள்.</string>
+    <string name="status_on">ஆன்</string>
+    <string name="status_off">ஆஃப்</string>
+    <plurals name="blocked_today">
+        <item quantity="one">ஃபீடு இன்று தடுக்கப்பட்டது</item>
+        <item quantity="other">ஃபீடுகள் இன்று தடுக்கப்பட்டன</item>
+    </plurals>
+    <string name="setup_title">தொடங்க ஒரே ஒரு படி</string>
+    <string name="setup_body">அடுத்த திரையில் FeedBlock-ஐக் கண்டுபிடித்து ஆன் செய்யுங்கள்.</string>
+    <string name="turn_on">ஆன் செய்</string>
+    <string name="help_show">ஸ்விட்ச் சாம்பல் நிறத்தில் உள்ளதா?</string>
+    <string name="help_hide">உதவியை மறை</string>
+    <string name="help_restricted">Play Store-க்கு வெளியே நிறுவப்பட்ட ஆப்ஸுக்கு Android இதைத் தடுக்கிறது. அனுமதிக்க:\n1. கீழே உள்ள ஆப்ஸ் தகவலைத் திற என்பதைத் தட்டவும்\n2. ⋮ (மேலே வலதுபுறம்) → கட்டுப்படுத்தப்பட்ட அமைப்புகளை அனுமதித்தல் என்பதைத் தட்டவும்\n3. திரும்பி வந்து ஆன் செய் என்பதைத் தட்டவும்</string>
+    <string name="open_app_info">ஆப்ஸ் தகவலைத் திற</string>
+    <string name="disclosure_title">FeedBlock எப்படிச் செயல்படுகிறது</string>
+    <string name="agree_continue">ஏற்றுத் தொடர்க</string>
+    <string name="not_now">இப்போது வேண்டாம்</string>
+
+    <string name="section_social">சமூக ஊடகம் &amp; வீடியோ</string>
+    <string name="section_short_video">குறு வீடியோ &amp; டிராமா ஆப்ஸ்</string>
+    <string name="section_streaming">ஸ்ட்ரீமிங்</string>
+    <string name="section_tips">உதவும் உள்ளமைந்த அமைப்புகள்</string>
+    <string name="section_tools">தடுப்பதை மேம்படுத்துங்கள்</string>
+    <string name="row_blocked">தடுக்கப்பட்டது</string>
+    <string name="row_whole_app_blocked">முழு ஆப்ஸும் தடுக்கப்பட்டது</string>
+    <string name="row_nothing_blocked">எதுவும் தடுக்கப்படவில்லை</string>
+    <string name="expand">விரி</string>
+    <string name="collapse">சுருக்கு</string>
+
+    <string name="tip_youtube_history">பார்த்த வரலாற்றை ஆஃப் செய்யுங்கள் (YouTube-இல் நீங்கள் → YouTube-இல் உங்கள் தரவு). அதன் பிறகு முகப்பில் YouTube வீடியோக்களைப் பரிந்துரைக்காது.</string>
+    <string name="tip_youtube_autoplay">வீடியோ பிளேயரில் ஆட்டோபிளேயை ஆஃப் செய்யுங்கள். அப்போது அடுத்த வீடியோ தானாகத் தொடங்காது.</string>
+    <string name="tip_instagram_following">Instagram லோகோ → பின்தொடர்பவை என்பதைத் தட்டுங்கள். நீங்கள் பின்தொடரும் கணக்குகள் மட்டுமே தெரியும், பரிந்துரைகள் இருக்காது.</string>
+    <string name="tip_netflix_autoplay">சுயவிவரம் → பிளேபேக் அமைப்புகள்: முன்னோட்டங்கள், அடுத்த எபிசோடு ஆகியவற்றின் ஆட்டோபிளேயை ஆஃப் செய்யுங்கள்.</string>
+
+    <string name="capture_title">ஏதாவது தடுக்கப்படவில்லையா?</string>
+    <string name="capture_body">விதியைச் சேர்ப்பதற்காக, திரை அமைப்புகளை 3 நிமிடங்களுக்குச் சேமிக்கும். பெயர்கள் போன்ற சிறிய லேபிள்கள் சேமிக்கப்படலாம். நீங்கள் பகிர் என்பதைத் தட்டினால் தவிர, எதுவும் உங்கள் ஃபோனை விட்டு வெளியே செல்லாது.</string>
+    <string name="capture_running">கேப்சர் நடக்கிறது · %1$d:%2$02d மீதம். ஆப்ஸையும், தடுக்கப்பட வேண்டிய திரைகளையும் திறங்கள்.</string>
+    <string name="capture_start">3 நிமிட கேப்சரைத் தொடங்கு</string>
+    <string name="capture_stop">நிறுத்து</string>
+    <string name="capture_share">%1$d-ஐப் பகிர்</string>
+    <string name="capture_delete">கேப்சர்களை நீக்கு</string>
+    <string name="capture_share_title">கேப்சர்களைப் பகிர்</string>
+    <string name="capture_subject">FeedBlock ஸ்கிரீன் கேப்சர்கள்</string>
+
+    <string name="cover_title">%1$s மறைக்கப்பட்டது</string>
+    <string name="cover_body">உங்களுக்குத் தேவையானதைத் தேடுங்கள்.</string>
+    <string name="cover_leave">%1$s-இலிருந்து வெளியேறு</string>
+    <string name="toast_blocked">%1$s தடுக்கப்பட்டது</string>
+    <string name="toast_shortcut_missing">%1$s கிடைக்கவில்லை. ஆப்ஸின் சொந்தப் பட்டனைப் பயன்படுத்துங்கள்.</string>
+
+    <string name="shortcut_search_in">%1$s-இல் தேடு</string>
+    <string name="shortcut_search">தேடு</string>
+    <string name="shortcut_subscriptions">சந்தாக்கள்</string>
+    <string name="shortcut_messages">மெசேஜ்கள்</string>
+    <string name="shortcut_my_netflix">My Netflix</string>
+
+    <string name="f_whole_app">முழு ஆப்ஸையும் தடு</string>
+    <string name="f_whole_app_sub">%1$s-ஐத் திறக்கவே முடியாது</string>
+    <string name="f_tiktok_whole_sub">TikTok முழுவதுமே ஃபீடு என்பதால், அது முழுமையாகத் தடுக்கப்படுகிறது</string>
+    <string name="f_shorts">Shorts</string>
+    <string name="f_shorts_sub">முடிவில்லாத செங்குத்து வீடியோ ஃபீடு</string>
+    <string name="f_home_suggestions">முகப்புப் பரிந்துரைகள்</string>
+    <string name="f_yt_home_sub">முகப்பு ஃபீடை மறைக்கும். தேடலும் சந்தாக்களும் வழக்கம்போல் செயல்படும்</string>
+    <string name="f_reels">Reels</string>
+    <string name="f_ig_reels_sub">நண்பர்கள் DM-இல் அனுப்பும் Reels வழக்கம்போல் திறக்கும்</string>
+    <string name="f_home_feed">முகப்பு ஃபீடு</string>
+    <string name="f_ig_home_sub">பரிந்துரைக்கப்பட்ட போஸ்ட்களை மறைக்கும். மெசேஜ்களும் தேடலும் வழக்கம்போல் செயல்படும்</string>
+    <string name="f_explore">Explore</string>
+    <string name="f_ig_explore_sub">கட்டத்தை மறைக்கும். தேடல் வழக்கம்போல் செயல்படும்</string>
+    <string name="f_reels_video">Reels &amp; வீடியோ</string>
+    <string name="f_fb_reels_sub">குறு வீடியோக்களும் வீடியோ டேபும்</string>
+    <string name="f_news_feed">News Feed</string>
+    <string name="f_fb_home_sub">ஃபீடை மறைக்கும். தேடல் வழக்கம்போல் செயல்படும்</string>
+    <string name="f_spotlight">Spotlight</string>
+    <string name="f_spotlight_sub">சாட்டும் கேமராவும் வழக்கம்போல் செயல்படும்</string>
+    <string name="f_clips">Clips</string>
+    <string name="f_clips_sub">செங்குத்து குறு வீடியோ டேப்</string>
+    <string name="f_nf_home_sub">வரிசைகளை மறைக்கும். தேடலும் My Netflix-உம் வழக்கம்போல் செயல்படும்</string>
+    <string name="f_sub_short_dramas_videos">குறு வீடியோக்களும் டிராமாக்களும்</string>
+    <string name="f_sub_video_feed_live">வீடியோ ஃபீடும் லைவ்வும்</string>
+    <string name="f_sub_short_drama">குறு டிராமா எபிசோடுகள்</string>
+    <string name="f_sub_live_calls">இப்போது பெரும்பாலும் லைவ் அழைப்புகளும் சாட்டும்</string>
+    <string name="f_sub_audio_rooms">இப்போது பெரும்பாலும் லைவ் ஆடியோ ரூம்கள்</string>
+</resources>

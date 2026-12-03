@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Seleziona tutto</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">Blocca %1$d app</item>
+        <item quantity="many">Blocca %1$d di app</item>
+        <item quantity="other">Blocca %1$d app</item>
+    </plurals>
+    <string name="custom_block_all">Blocca tutte le app</string>
+    <string name="custom_block_all_sub">Si chiude tutto tranne chiamate e messaggi</string>
+    <string name="custom_block_all_title">Bloccare tutte le app?</string>
+    <string name="custom_block_all_body">Ogni app si chiude appena si apre. Chiamate, messaggi, Impostazioni e tastiera continuano a funzionare. Puoi annullare tutto qui in qualsiasi momento.</string>
+    <string name="custom_block_all_confirm">Blocca tutte</string>
+    <string name="custom_unblock_all">Sblocca tutte</string>
+    <string name="custom_unblock_all_title">Sbloccare tutte le app?</string>
+    <string name="custom_unblock_all_body">Ogni app di questo elenco si riaprirà, e così anche le app disattivate da «Blocca tutte le app».</string>
+</resources>

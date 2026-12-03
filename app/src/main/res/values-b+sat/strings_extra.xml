@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Status &amp; Updates</string>
+    <string name="f_status_sub">ᱠᱚᱱᱴᱮᱠᱴ ᱠᱚᱣᱟᱜ Status ᱟᱨ Channels ᱩᱠᱩᱭᱟ᱾ ᱪᱮᱴ ᱟᱨ ᱠᱚᱞ ᱱᱤᱛᱚᱜ ᱦᱚᱸ ᱠᱟᱹᱢᱤᱭᱟ</string>
+    <string name="shortcut_chats">Chats</string>
+    <string name="section_custom">ᱟᱢᱟᱜ ᱮᱯ ᱠᱚ</string>
+    <string name="custom_intro">ᱮᱴᱟᱜ ᱡᱟᱦᱟᱱ ᱮᱯ ᱯᱩᱨᱟᱹ ᱵᱞᱚᱠ ᱢᱮ᱾ ᱡᱷᱤᱡᱽ ᱥᱟᱶᱛᱮ ᱜᱮ ᱵᱚᱸᱫᱚᱜᱼᱟ᱾</string>
+    <string name="custom_add">ᱢᱤᱫᱴᱟᱹᱝ ᱮᱯ ᱥᱮᱞᱮᱫ ᱢᱮ</string>
+    <string name="custom_search">ᱮᱯ ᱥᱮᱸᱫᱽᱨᱟ ᱢᱮ</string>
+    <string name="custom_blocked_sub">ᱯᱩᱨᱟᱹ ᱵᱞᱚᱠ ᱟᱠᱟᱱᱟ</string>
+    <string name="custom_remove">ᱚᱪᱚᱜ ᱢᱮ</string>
+    <string name="custom_none_left">ᱥᱮᱞᱮᱫ ᱞᱟᱹᱜᱤᱫ ᱮᱴᱟᱜ ᱮᱯ ᱵᱟᱹᱱᱩᱜᱼᱟ᱾</string>
+    <string name="custom_note">ᱥᱮᱴᱤᱝ ᱠᱚ, ᱯᱷᱚᱱ ᱮᱯ ᱟᱨ ᱦᱚᱢ ᱥᱠᱨᱤᱱ ᱵᱞᱚᱠ ᱵᱟᱝ ᱦᱩᱭ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ, ᱚᱱᱟᱛᱮ ᱟᱢ ᱡᱚᱛᱚ ᱚᱠᱛᱚ ᱟᱢᱟᱜ ᱯᱷᱚᱱ ᱵᱮᱵᱷᱟᱨ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ᱾</string>
+</resources>

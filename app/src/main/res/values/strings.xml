@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  English source text. Translations live in values-xx/strings.xml with the same names.
+  Brand names (FeedBlock, YouTube, Instagram, ...) are never translated.
+  Placeholders like %1$s and %1$d must be kept exactly.
+-->
+<resources>
+
+    <!-- Home screen -->
+    <string name="tagline">Search, don\'t scroll.</string>
+    <string name="status_on">On</string>
+    <string name="status_off">Off</string>
+    <plurals name="blocked_today">
+        <item quantity="one">feed blocked today</item>
+        <item quantity="other">feeds blocked today</item>
+    </plurals>
+    <string name="setup_title">One step to start</string>
+    <string name="setup_body">On the next screen, find FeedBlock and switch it on.</string>
+    <string name="turn_on">Turn on</string>
+    <string name="help_show">Switch greyed out?</string>
+    <string name="help_hide">Hide help</string>
+    <string name="help_restricted">Android blocks this for apps installed outside the Play Store. To allow it:\n1. Tap Open App info below\n2. Tap ⋮ (top right) → Allow restricted settings\n3. Come back and tap Turn on</string>
+    <string name="open_app_info">Open App info</string>
+    <string name="disclosure_title">How FeedBlock works</string>
+    <string name="agree_continue">Agree &amp; continue</string>
+    <string name="not_now">Not now</string>
+
+    <!-- Sections and rows -->
+    <string name="section_social">Social &amp; video</string>
+    <string name="section_short_video">Short video &amp; drama apps</string>
+    <string name="section_streaming">Streaming</string>
+    <string name="section_tips">Built-in settings that help</string>
+    <string name="section_tools">Improve blocking</string>
+    <string name="row_blocked">Blocked</string>
+    <string name="row_whole_app_blocked">Whole app blocked</string>
+    <string name="row_nothing_blocked">Nothing blocked</string>
+    <string name="expand">Expand</string>
+    <string name="collapse">Collapse</string>
+
+    <!-- Tips -->
+    <string name="tip_youtube_history">Turn off watch history (You → Your data in YouTube). YouTube then stops suggesting videos on Home.</string>
+    <string name="tip_youtube_autoplay">Turn off Autoplay in the video player, so the next video doesn\'t start on its own.</string>
+    <string name="tip_instagram_following">Tap the Instagram logo → Following to see only accounts you follow, with no suggestions.</string>
+    <string name="tip_netflix_autoplay">Profile → Playback settings: turn off autoplay of previews and of the next episode.</string>
+
+    <!-- Screen capture -->
+    <string name="capture_title">Something not blocked?</string>
+    <string name="capture_body">Saves screen layouts for 3 minutes so a rule can be added. Short labels like names may be saved. Nothing leaves your phone unless you tap Share.</string>
+    <string name="capture_running">Capturing · %1$d:%2$02d left. Open the app and the screens that should be blocked.</string>
+    <string name="capture_start">Start 3-min capture</string>
+    <string name="capture_stop">Stop</string>
+    <string name="capture_share">Share %1$d</string>
+    <string name="capture_delete">Delete captures</string>
+    <string name="capture_share_title">Share captures</string>
+    <string name="capture_subject">FeedBlock screen captures</string>
+
+    <!-- Cover card shown over a feed, and toasts -->
+    <string name="cover_title">%1$s hidden</string>
+    <string name="cover_body">Search for what you need.</string>
+    <string name="cover_leave">Leave %1$s</string>
+    <string name="toast_blocked">%1$s blocked</string>
+    <string name="toast_shortcut_missing">Couldn\'t find %1$s. Use the app\'s own button.</string>
+
+    <!-- Cover shortcuts. %1$s is an app name. -->
+    <string name="shortcut_search_in">Search %1$s</string>
+    <string name="shortcut_search">Search</string>
+    <string name="shortcut_subscriptions">Subscriptions</string>
+    <string name="shortcut_messages">Messages</string>
+    <string name="shortcut_my_netflix">My Netflix</string>
+
+    <!-- Blocking switches. %1$s is an app name. -->
+    <string name="f_whole_app">Block the whole app</string>
+    <string name="f_whole_app_sub">Can\'t open %1$s at all</string>
+    <string name="f_tiktok_whole_sub">TikTok is all feed, so it\'s blocked fully</string>
+    <string name="f_shorts">Shorts</string>
+    <string name="f_shorts_sub">The endless vertical video feed</string>
+    <string name="f_home_suggestions">Home suggestions</string>
+    <string name="f_yt_home_sub">Hides the Home feed. Search and subscriptions still work</string>
+    <string name="f_reels">Reels</string>
+    <string name="f_ig_reels_sub">Reels friends send you in DMs still open</string>
+    <string name="f_home_feed">Home feed</string>
+    <string name="f_ig_home_sub">Hides suggested posts. Messages and search still work</string>
+    <string name="f_explore">Explore</string>
+    <string name="f_ig_explore_sub">Hides the grid. Search still works</string>
+    <string name="f_reels_video">Reels &amp; Video</string>
+    <string name="f_fb_reels_sub">Short videos and the Video tab</string>
+    <string name="f_news_feed">News Feed</string>
+    <string name="f_fb_home_sub">Hides the feed. Search still works</string>
+    <string name="f_spotlight">Spotlight</string>
+    <string name="f_spotlight_sub">Chats and camera still work</string>
+    <string name="f_clips">Clips</string>
+    <string name="f_clips_sub">The vertical short-video tab</string>
+    <string name="f_nf_home_sub">Hides the rows. Search and My Netflix still work</string>
+    <string name="f_sub_short_dramas_videos">Short videos and dramas</string>
+    <string name="f_sub_video_feed_live">Video feed and live</string>
+    <string name="f_sub_short_drama">Short drama episodes</string>
+    <string name="f_sub_live_calls">Now mostly live calls and chat</string>
+    <string name="f_sub_audio_rooms">Now mostly live audio rooms</string>
+</resources>

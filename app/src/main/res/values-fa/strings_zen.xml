@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">حالت راهب</string>
+    <string name="zen_sub">فقط تماس‌ها و پیام‌ها. همهٔ برنامه‌های دیگر بسته می‌مانند.</string>
+    <string name="zen_how_long">برای چه مدت؟</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d دقیقه</item>
+        <item quantity="other">%1$d دقیقه</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d ساعت</item>
+        <item quantity="other">%1$d ساعت</item>
+    </plurals>
+    <string name="zen_until_off">تا وقتی خاموشش کنم</string>
+    <string name="zen_start">شروع حالت راهب</string>
+    <string name="zen_left">حالت راهب · %1$s مانده</string>
+    <string name="zen_on">حالت راهب روشن است</string>
+    <string name="zen_end">پایان حالت راهب</string>
+    <string name="zen_also_allow">این‌ها هم مجاز باشند</string>
+    <string name="zen_also_allow_hint">مثلاً نقشه، یک برنامهٔ پرداخت یا یک برنامهٔ آموزشی.</string>
+    <string name="zen_note">تنظیمات، صفحهٔ اصلی، صفحه‌کلید و تماس‌های اضطراری همیشه کار می‌کنند.</string>
+    <string name="zen_toast">حالت راهب: فعلاً فقط تماس‌ها و پیام‌ها</string>
+</resources>

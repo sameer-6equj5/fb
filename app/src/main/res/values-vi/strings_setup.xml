@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">Ứng dụng ngân hàng hoặc UPI không mở được?</string>
+    <string name="guard_done">Xong</string>
+    <string name="keepalive_title">Giữ FeedBlock luôn chạy</string>
+    <string name="keepalive_battery">Cho phép chạy trong nền</string>
+    <string name="keepalive_autostart">Cho phép tự khởi động</string>
+</resources>

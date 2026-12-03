@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">Sekatan apl</string>
+    <string name="guard_body">Menutup seluruh apl tanpa Kebolehaksesan, supaya apl bank dan UPI terus berfungsi. Ia tidak boleh menyembunyikan Reels atau Shorts.</string>
+    <string name="guard_step_usage">Benarkan akses penggunaan</string>
+    <string name="guard_step_overlay">Benarkan paparan di atas apl lain</string>
+    <string name="guard_on">Hidup. Apl yang disekat kekal tertutup, walaupun Kebolehaksesan dimatikan.</string>
+    <string name="guard_standby">Sedia. Mengambil alih setiap kali Kebolehaksesan dimatikan.</string>
+    <string name="guard_disclosure_title">Akses penggunaan</string>
+    <string name="guard_disclosure_body">FeedBlock Lite menyemak apl yang sedang dibuka, untuk menutup apl yang anda sekat. Ia tidak menyimpan sejarah apl anda, dan tiada apa-apa yang keluar dari telefon anda.\n\nPada skrin seterusnya, cari FeedBlock Lite dan benarkannya.</string>
+    <string name="guard_continue">Teruskan</string>
+    <string name="guard_blocked_title">%1$s disekat</string>
+    <string name="guard_blocked_body">Anda memilih untuk memastikan apl ini kekal tertutup.</string>
+    <string name="guard_go_home">Pergi ke skrin utama</string>
+    <string name="guard_channel">Sekatan apl</string>
+    <string name="guard_notification">Memastikan apl yang disekat kekal tertutup</string>
+    <string name="guard_bank_hint">Apl bank atau UPI tidak mahu dibuka semasa Kebolehaksesan hidup? Gunakan Sekatan apl di bawah: ia menutup seluruh apl tanpa Kebolehaksesan.</string>
+    <string name="guard_need_engine">Hidupkan Kebolehaksesan atau Sekatan apl dahulu.</string>
+</resources>

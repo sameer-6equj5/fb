@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">Posledních 7 dní</string>
+    <plurals name="stats_total">
+        <item quantity="one">Zastaveno %1$dkrát</item>
+        <item quantity="few">Zastaveno %1$dkrát</item>
+        <item quantity="many">Zastaveno %1$dkrát</item>
+        <item quantity="other">Zastaveno %1$dkrát</item>
+    </plurals>
+    <string name="stats_top">Nejčastěji zastaveno</string>
+    <string name="stats_monk">Režim mnicha: %1$s</string>
+    <string name="stats_empty">Za posledních 7 dní nebylo nic zastaveno.</string>
+    <string name="stats_private">Uloženo jen v tomto telefonu. Nikdy se nikam neodesílá.</string>
+    <string name="stats_hide">Skrýt</string>
+    <string name="stats_reset">Vynulovat</string>
+    <string name="stats_hidden">Statistiky jsou skryté</string>
+    <string name="stats_show">Zobrazit</string>
+    <string name="stats_reset_title">Vynulovat statistiky?</string>
+    <string name="stats_reset_body">Tím smažete své počty a čas v režimu mnicha. Vaše blokování zůstanou, jak jsou.</string>
+    <string name="stats_on_hidden">FeedBlock je zapnutý</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">Týdenní statistiky, uložené jen ve vašem telefonu</string>
+    <string name="premium_feature_monk">Režim mnicha: jen hovory a zprávy, ostatní aplikace zůstanou zavřené</string>
+</resources>

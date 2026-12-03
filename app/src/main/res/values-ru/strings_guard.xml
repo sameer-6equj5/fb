@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">Блокировка приложений</string>
+    <string name="guard_body">Закрывает приложения целиком без специальных возможностей, чтобы банковские и UPI-приложения продолжали работать. Скрывать Reels и Shorts не может.</string>
+    <string name="guard_step_usage">Разрешить доступ к данным об использовании</string>
+    <string name="guard_step_overlay">Разрешить показ поверх других приложений</string>
+    <string name="guard_on">Включена. Заблокированные приложения остаются закрытыми, даже когда специальные возможности выключены.</string>
+    <string name="guard_standby">Наготове. Берёт блокировку на себя, когда специальные возможности выключены.</string>
+    <string name="guard_disclosure_title">Доступ к данным об использовании</string>
+    <string name="guard_disclosure_body">FeedBlock Lite проверяет, какое приложение открыто сейчас, чтобы закрывать те, что вы заблокировали. Он не хранит историю приложений, и ничего не покидает ваш телефон.\n\nНа следующем экране найдите FeedBlock Lite и разрешите доступ.</string>
+    <string name="guard_continue">Продолжить</string>
+    <string name="guard_blocked_title">Заблокировано: %1$s</string>
+    <string name="guard_blocked_body">Вы решили держать это приложение закрытым.</string>
+    <string name="guard_go_home">На главный экран</string>
+    <string name="guard_channel">Блокировка приложений</string>
+    <string name="guard_notification">Заблокированные приложения остаются закрытыми</string>
+    <string name="guard_bank_hint">Банковские или UPI-приложения не открываются при включённых специальных возможностях? Используйте вместо этого функцию «Блокировка приложений» ниже: она закрывает приложения целиком без специальных возможностей.</string>
+    <string name="guard_need_engine">Сначала включите специальные возможности или функцию «Блокировка приложений».</string>
+</resources>

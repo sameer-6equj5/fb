@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">ध्यान भड्काउने एपहरू बन्द राख्नुहोस्।</string>
+    <string name="lite_setup_title">सुरु गर्न दुईवटा मात्र चरण</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="one">एप आज रोकियो</item>
+        <item quantity="other">एपहरू आज रोकिए</item>
+    </plurals>
+    <string name="lite_keepalive_title">FeedBlock Lite चलिरहन दिनुहोस्</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite अन छ</string>
+    <string name="lite_strict_confirm_body">कडा मोड अन हुँदा तपाईं ब्लकहरू अफ गर्न वा परीक्षा मोड बदल्न सक्नुहुन्न, र यसलाई अफ गर्न 2 मिनेट पर्खनुपर्छ।\n\nयो FeedBlock Lite भित्र मात्र काम गर्छ: Android का आफ्नै सेटिङहरू तपाईंकै नियन्त्रणमा रहन्छन्।</string>
+</resources>

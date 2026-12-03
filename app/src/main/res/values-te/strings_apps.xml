@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">అన్నీ ఎంచుకోండి</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">%1$d యాప్‌ను బ్లాక్ చేయండి</item>
+        <item quantity="other">%1$d యాప్‌లను బ్లాక్ చేయండి</item>
+    </plurals>
+    <string name="custom_block_all">అన్ని యాప్‌లను బ్లాక్ చేయండి</string>
+    <string name="custom_block_all_sub">కాల్స్, మెసేజ్‌లు తప్ప అన్నీ మూసుకుంటాయి</string>
+    <string name="custom_block_all_title">అన్ని యాప్‌లను బ్లాక్ చేయాలా?</string>
+    <string name="custom_block_all_body">ప్రతి యాప్ తెరుచుకోగానే మూసుకుంటుంది. కాల్స్, మెసేజ్‌లు, సెట్టింగ్‌లు, కీబోర్డ్ పని చేస్తూనే ఉంటాయి. మీరు ఎప్పుడైనా ఇక్కడ దీన్ని రద్దు చేయవచ్చు.</string>
+    <string name="custom_block_all_confirm">అన్నీ బ్లాక్ చేయండి</string>
+    <string name="custom_unblock_all">అన్నీ అన్‌బ్లాక్ చేయండి</string>
+    <string name="custom_unblock_all_title">అన్ని యాప్‌లను అన్‌బ్లాక్ చేయాలా?</string>
+    <string name="custom_unblock_all_body">ఈ జాబితాలోని ప్రతి యాప్ మళ్లీ తెరుచుకుంటుంది, “అన్ని యాప్‌లను బ్లాక్ చేయండి” ఆఫ్ చేసిన యాప్‌లు కూడా.</string>
+</resources>

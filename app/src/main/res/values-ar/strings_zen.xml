@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">وضع الراهب</string>
+    <string name="zen_sub">المكالمات والرسائل فقط. تبقى كل التطبيقات الأخرى مغلقة.</string>
+    <string name="zen_how_long">لأي مدة؟</string>
+    <plurals name="zen_minutes">
+        <item quantity="zero">%1$d دقيقة</item>
+        <item quantity="one">%1$d دقيقة</item>
+        <item quantity="two">%1$d دقيقتان</item>
+        <item quantity="few">%1$d دقائق</item>
+        <item quantity="many">%1$d دقيقة</item>
+        <item quantity="other">%1$d دقيقة</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="zero">%1$d ساعة</item>
+        <item quantity="one">%1$d ساعة</item>
+        <item quantity="two">%1$d ساعتان</item>
+        <item quantity="few">%1$d ساعات</item>
+        <item quantity="many">%1$d ساعة</item>
+        <item quantity="other">%1$d ساعة</item>
+    </plurals>
+    <string name="zen_until_off">حتى أوقفه</string>
+    <string name="zen_start">بدء وضع الراهب</string>
+    <string name="zen_left">وضع الراهب · يتبقى %1$s</string>
+    <string name="zen_on">وضع الراهب مفعّل</string>
+    <string name="zen_end">إنهاء وضع الراهب</string>
+    <string name="zen_also_allow">السماح أيضًا</string>
+    <string name="zen_also_allow_hint">مثلًا الخرائط أو تطبيق دفع أو تطبيق للدراسة.</string>
+    <string name="zen_note">تعمل الإعدادات والشاشة الرئيسية ولوحة المفاتيح ومكالمات الطوارئ دائمًا.</string>
+    <string name="zen_toast">وضع الراهب: المكالمات والرسائل فقط الآن</string>
+</resources>

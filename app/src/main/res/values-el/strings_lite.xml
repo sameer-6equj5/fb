@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">Οι εφαρμογές που σας αποσπούν μένουν κλειστές.</string>
+    <string name="lite_setup_title">Δύο βήματα για να ξεκινήσετε</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="one">εφαρμογή έκλεισε σήμερα</item>
+        <item quantity="other">εφαρμογές έκλεισαν σήμερα</item>
+    </plurals>
+    <string name="lite_keepalive_title">Διατήρηση του FeedBlock Lite σε λειτουργία</string>
+    <string name="lite_stats_on_hidden">Το FeedBlock Lite είναι ενεργό</string>
+    <string name="lite_strict_confirm_body">Όσο η αυστηρή λειτουργία είναι ενεργή, δεν μπορείτε να απενεργοποιήσετε αποκλεισμούς ή να αλλάξετε τη λειτουργία εξετάσεων, και για να την απενεργοποιήσετε χρειάζεται αναμονή 2 λεπτών.\n\nΙσχύει μόνο μέσα στο FeedBlock Lite: οι ρυθμίσεις του Android παραμένουν στον έλεγχό σας.</string>
+</resources>

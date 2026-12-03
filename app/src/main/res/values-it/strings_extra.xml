@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Stato e aggiornamenti</string>
+    <string name="f_status_sub">Nasconde gli stati dei contatti e i canali. Chat e chiamate funzionano ancora</string>
+    <string name="shortcut_chats">Chat</string>
+    <string name="section_custom">Le tue app</string>
+    <string name="custom_intro">Blocca completamente qualsiasi altra app. Si chiude appena si apre.</string>
+    <string name="custom_add">Aggiungi un\'app</string>
+    <string name="custom_search">Cerca app</string>
+    <string name="custom_blocked_sub">Bloccata del tutto</string>
+    <string name="custom_remove">Rimuovi</string>
+    <string name="custom_none_left">Nessun\'altra app da aggiungere.</string>
+    <string name="custom_note">Impostazioni, l\'app Telefono e la schermata Home non si possono bloccare, così puoi sempre usare il telefono.</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">යෙදුම් අවහිර කිරීම</string>
+    <string name="guard_body">ප්‍රවේශ්‍යතාව නැතිව සම්පූර්ණ යෙදුම් වසයි, එබැවින් බැංකු සහ UPI යෙදුම් දිගටම ක්‍රියා කරයි. එයට Reels හෝ Shorts සැඟවිය නොහැක.</string>
+    <string name="guard_step_usage">භාවිත ප්‍රවේශයට ඉඩ දෙන්න</string>
+    <string name="guard_step_overlay">වෙනත් යෙදුම්වලට උඩින් සංදර්ශනයට ඉඩ දෙන්න</string>
+    <string name="guard_on">සක්‍රියයි. ප්‍රවේශ්‍යතාව අක්‍රිය වුවත් අවහිර කළ යෙදුම් වැසී පවතී.</string>
+    <string name="guard_standby">සූදානම්. ප්‍රවේශ්‍යතාව අක්‍රියව ඇති සෑම විටම මෙය වැඩ භාර ගනී.</string>
+    <string name="guard_disclosure_title">භාවිත ප්‍රවේශය</string>
+    <string name="guard_disclosure_body">ඔබ අවහිර කළ යෙදුම් වැසීමට, මේ මොහොතේ විවෘතව ඇත්තේ කුමන යෙදුමදැයි FeedBlock Lite පරීක්ෂා කරයි. එය ඔබේ යෙදුම් ඉතිහාසය තබා නොගනී, කිසිවක් ඔබේ දුරකථනයෙන් පිටතට නොයයි.\n\nඊළඟ තිරයේ FeedBlock Lite සොයා එයට ඉඩ දෙන්න.</string>
+    <string name="guard_continue">ඉදිරියට යන්න</string>
+    <string name="guard_blocked_title">%1$s අවහිර කර ඇත</string>
+    <string name="guard_blocked_body">ඔබ මෙම යෙදුම වසා තැබීමට තෝරා ඇත.</string>
+    <string name="guard_go_home">මුල් තිරයට යන්න</string>
+    <string name="guard_channel">යෙදුම් අවහිර කිරීම</string>
+    <string name="guard_notification">අවහිර කළ යෙදුම් වසා තබමින්</string>
+    <string name="guard_bank_hint">ප්‍රවේශ්‍යතාව සක්‍රියව තිබෙන විට බැංකු හෝ UPI යෙදුම් විවෘත නොවේද? ඒ වෙනුවට පහළ ඇති “යෙදුම් අවහිර කිරීම” භාවිත කරන්න: එය ප්‍රවේශ්‍යතාව නැතිව සම්පූර්ණ යෙදුම් වසයි.</string>
+    <string name="guard_need_engine">පළමුව ප්‍රවේශ්‍යතාව හෝ “යෙදුම් අවහිර කිරීම” සක්‍රිය කරන්න.</string>
+</resources>

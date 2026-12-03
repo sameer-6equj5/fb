@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">ᱪᱟᱞᱟᱣ ᱮᱱ 7 ᱢᱟᱦᱟᱸ</string>
+    <plurals name="stats_total">
+        <item quantity="one">%1$d ᱡᱮᱠᱷᱟ ᱵᱞᱚᱠ ᱮᱱᱟ</item>
+        <item quantity="two">%1$d ᱡᱮᱠᱷᱟ ᱵᱞᱚᱠ ᱮᱱᱟ</item>
+        <item quantity="other">%1$d ᱡᱮᱠᱷᱟ ᱵᱞᱚᱠ ᱮᱱᱟ</item>
+    </plurals>
+    <string name="stats_top">ᱡᱟᱹᱥᱛᱤ ᱵᱞᱚᱠ ᱟᱠᱟᱱ</string>
+    <string name="stats_monk">ᱢᱚᱝᱠ ᱢᱳᱰ: %1$s</string>
+    <string name="stats_empty">ᱪᱟᱞᱟᱣ ᱮᱱ 7 ᱢᱟᱦᱟᱸ ᱨᱮ ᱪᱮᱫ ᱦᱚᱸ ᱵᱟᱝ ᱵᱞᱚᱠ ᱮᱱᱟ᱾</string>
+    <string name="stats_private">ᱱᱚᱶᱟ ᱯᱷᱚᱱ ᱨᱮ ᱜᱮ ᱫᱚᱦᱚ ᱢᱮᱱᱟᱜᱼᱟ᱾ ᱡᱟᱦᱟᱸᱛᱮ ᱦᱚᱸ ᱵᱟᱝ ᱠᱩᱞᱚᱜᱼᱟ᱾</string>
+    <string name="stats_hide">ᱩᱠᱩ ᱢᱮ</string>
+    <string name="stats_reset">ᱨᱤᱥᱮᱴ ᱢᱮ</string>
+    <string name="stats_hidden">ᱞᱮᱠᱷᱟ ᱩᱠᱩ ᱢᱮᱱᱟᱜᱼᱟ</string>
+    <string name="stats_show">ᱩᱫᱩᱜ ᱢᱮ</string>
+    <string name="stats_reset_title">ᱞᱮᱠᱷᱟ ᱨᱤᱥᱮᱴ ᱢᱮ?</string>
+    <string name="stats_reset_body">ᱱᱚᱶᱟ ᱫᱚ ᱟᱢᱟᱜ ᱞᱮᱠᱷᱟ ᱟᱨ ᱢᱚᱝᱠ ᱢᱳᱰ ᱨᱮᱱᱟᱜ ᱚᱠᱛᱚ ᱢᱮᱴᱟᱣᱟ᱾ ᱟᱢᱟᱜ ᱵᱞᱚᱠ ᱫᱚ ᱡᱮᱞᱮᱠᱟ ᱢᱮᱱᱟᱜᱼᱟ ᱚᱱᱟ ᱞᱮᱠᱟ ᱜᱮ ᱛᱟᱦᱮᱸᱱᱟ᱾</string>
+    <string name="stats_on_hidden">FeedBlock ᱪᱟᱹᱞᱩ ᱢᱮᱱᱟᱜᱼᱟ</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">ᱦᱟᱯᱛᱟ ᱞᱮᱠᱷᱟ, ᱟᱢᱟᱜ ᱯᱷᱚᱱ ᱨᱮ ᱜᱮ ᱫᱚᱦᱚ</string>
+    <string name="premium_feature_monk">ᱢᱚᱝᱠ ᱢᱳᱰ: ᱥᱩᱢᱩᱝ ᱠᱚᱞ ᱟᱨ ᱢᱮᱥᱮᱡᱽ ᱠᱚ, ᱮᱴᱟᱜ ᱡᱚᱛᱚ ᱮᱯ ᱠᱚ ᱵᱚᱸᱫᱚ ᱜᱮ ᱛᱟᱦᱮᱸᱱᱟ</string>
+</resources>

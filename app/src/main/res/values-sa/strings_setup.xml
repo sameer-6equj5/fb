@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">बैंक्-UPI-एप् न उद्घाट्यते वा?</string>
+    <string name="guard_done">सम्पन्नम्</string>
+    <string name="keepalive_title">FeedBlock सक्रियं रक्षतु</string>
+    <string name="keepalive_battery">पृष्ठभूमौ चालनस्य अनुमतिं ददातु</string>
+    <string name="keepalive_autostart">Auto-start-अनुमतिं ददातु</string>
+</resources>

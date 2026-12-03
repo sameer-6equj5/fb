@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">स्टेटस आणि अपडेट</string>
+    <string name="f_status_sub">संपर्कांचे स्टेटस आणि चॅनेल लपवते. चॅट आणि कॉल चालू राहतात</string>
+    <string name="shortcut_chats">चॅट</string>
+    <string name="section_custom">तुमची अ‍ॅप्स</string>
+    <string name="custom_intro">इतर कोणतेही अ‍ॅप पूर्णपणे ब्लॉक करा. ते उघडताच बंद होते.</string>
+    <string name="custom_add">अ‍ॅप जोडा</string>
+    <string name="custom_search">अ‍ॅप्स शोधा</string>
+    <string name="custom_blocked_sub">पूर्णपणे ब्लॉक केले</string>
+    <string name="custom_remove">काढा</string>
+    <string name="custom_none_left">जोडण्यासाठी आणखी अ‍ॅप्स नाहीत.</string>
+    <string name="custom_note">सेटिंग्ज, फोन अ‍ॅप आणि होम स्क्रीन ब्लॉक करता येत नाहीत, त्यामुळे तुम्ही नेहमी तुमचा फोन वापरू शकता.</string>
+</resources>

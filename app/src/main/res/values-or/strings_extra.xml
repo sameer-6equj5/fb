@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Status &amp; Updates</string>
+    <string name="f_status_sub">କଣ୍ଟାକ୍ଟଙ୍କ Status ଓ Channels ଲୁଚାଏ। ଚାଟ ଓ କଲ କାମ କରିବ</string>
+    <string name="shortcut_chats">Chats</string>
+    <string name="section_custom">ଆପଣଙ୍କ ଆପ</string>
+    <string name="custom_intro">ଅନ୍ୟ ଯେକୌଣସି ଆପକୁ ସମ୍ପୂର୍ଣ୍ଣ ବ୍ଲକ କରନ୍ତୁ। ଖୋଲିବା ମାତ୍ରେ ଏହା ବନ୍ଦ ହୋଇଯାଏ।</string>
+    <string name="custom_add">ଆପ ଯୋଡ଼ନ୍ତୁ</string>
+    <string name="custom_search">ଆପ ଖୋଜନ୍ତୁ</string>
+    <string name="custom_blocked_sub">ସମ୍ପୂର୍ଣ୍ଣ ବ୍ଲକ କରାଯାଇଛି</string>
+    <string name="custom_remove">ହଟାନ୍ତୁ</string>
+    <string name="custom_none_left">ଯୋଡ଼ିବା ପାଇଁ ଆଉ କୌଣସି ଆପ ନାହିଁ।</string>
+    <string name="custom_note">ସେଟିଂସ, ଫୋନ ଆପ ଓ ହୋମ ସ୍କ୍ରିନକୁ ବ୍ଲକ କରାଯାଇପାରିବ ନାହିଁ, ତେଣୁ ଆପଣ ସବୁବେଳେ ନିଜ ଫୋନ ବ୍ୟବହାର କରିପାରିବେ।</string>
+</resources>

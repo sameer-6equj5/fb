@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Status va yangilanishlar</string>
+    <string name="f_status_sub">Kontaktlarning statuslari va kanallarni yashiradi. Chatlar va qoʻngʻiroqlar ishlayveradi</string>
+    <string name="shortcut_chats">Chatlar</string>
+    <string name="section_custom">Ilovalaringiz</string>
+    <string name="custom_intro">Istalgan boshqa ilovani toʻliq bloklang. U ochilgan zahoti yopiladi.</string>
+    <string name="custom_add">Ilova qoʻshish</string>
+    <string name="custom_search">Ilovalarni qidirish</string>
+    <string name="custom_blocked_sub">Toʻliq bloklangan</string>
+    <string name="custom_remove">Olib tashlash</string>
+    <string name="custom_none_left">Qoʻshish uchun boshqa ilova yoʻq.</string>
+    <string name="custom_note">Sozlamalar, telefon ilovasi va bosh ekranni bloklab boʻlmaydi, shuning uchun telefoningizga kira olmay qolmaysiz.</string>
+</resources>

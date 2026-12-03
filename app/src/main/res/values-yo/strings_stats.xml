@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">Ọjọ́ 7 tó kọjá</string>
+    <plurals name="stats_total">
+        <item quantity="other">A dá a dúró nígbà %1$d</item>
+    </plurals>
+    <string name="stats_top">Èyí tí a dá dúró jù</string>
+    <string name="stats_monk">Ipò Monk: %1$s</string>
+    <string name="stats_empty">A kò dá nǹkan kan dúró ní ọjọ́ 7 tó kọjá.</string>
+    <string name="stats_private">Orí fóònù yìí nìkan la tọ́jú rẹ̀ sí. A kì í fi ránṣẹ́ sí ibikíbi láéláé.</string>
+    <string name="stats_hide">Fi pamọ́</string>
+    <string name="stats_reset">Tún bẹ̀rẹ̀</string>
+    <string name="stats_hidden">A ti fi àwọn ìṣirò pamọ́</string>
+    <string name="stats_show">Fi hàn</string>
+    <string name="stats_reset_title">Ṣé kí a tún àwọn ìṣirò bẹ̀rẹ̀?</string>
+    <string name="stats_reset_body">Èyí yóò pa àwọn ìkà rẹ àti àkókò Ipò Monk rẹ́. Àwọn ìdènà rẹ yóò wà bí wọ́n ṣe wà.</string>
+    <string name="stats_on_hidden">FeedBlock wà ní títàn</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_monk">Ipò Monk: ìpè àti ìfiránṣẹ́ nìkan, gbogbo áàpù mìíràn wà ní pípadé</string>
+    <string name="premium_feature_stats">Àwọn ìṣirò ọ̀sẹ̀, tí a tọ́jú sórí fóònù rẹ nìkan</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">Ostatnie 7 dni</string>
+    <plurals name="stats_total">
+        <item quantity="one">Zatrzymano %1$d raz</item>
+        <item quantity="few">Zatrzymano %1$d razy</item>
+        <item quantity="many">Zatrzymano %1$d razy</item>
+        <item quantity="other">Zatrzymano %1$d raza</item>
+    </plurals>
+    <string name="stats_top">Najczęściej zatrzymywane</string>
+    <string name="stats_monk">Tryb mnicha: %1$s</string>
+    <string name="stats_empty">W ostatnich 7 dniach nic nie zatrzymano.</string>
+    <string name="stats_private">Zapisane tylko na tym telefonie. Nigdy nie są nigdzie wysyłane.</string>
+    <string name="stats_hide">Ukryj</string>
+    <string name="stats_reset">Resetuj</string>
+    <string name="stats_hidden">Statystyki są ukryte</string>
+    <string name="stats_show">Pokaż</string>
+    <string name="stats_reset_title">Zresetować statystyki?</string>
+    <string name="stats_reset_body">To usunie twoje liczniki i czas w trybie mnicha. Twoje blokady zostaną bez zmian.</string>
+    <string name="stats_on_hidden">FeedBlock jest włączony</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">Tygodniowe statystyki, zapisane tylko na twoim telefonie</string>
+    <string name="premium_feature_monk">Tryb mnicha: tylko połączenia i wiadomości, wszystkie inne aplikacje pozostają zamknięte</string>
+</resources>

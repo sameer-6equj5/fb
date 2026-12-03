@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Durum ve Güncellemeler</string>
+    <string name="f_status_sub">Kişilerin durumlarını ve kanalları gizler. Sohbetler ve aramalar çalışmaya devam eder</string>
+    <string name="shortcut_chats">Sohbetler</string>
+    <string name="section_custom">Uygulamalarınız</string>
+    <string name="custom_intro">Başka herhangi bir uygulamayı tamamen engelleyin. Açıldığı anda kapanır.</string>
+    <string name="custom_add">Uygulama ekle</string>
+    <string name="custom_search">Uygulama ara</string>
+    <string name="custom_blocked_sub">Tamamen engellendi</string>
+    <string name="custom_remove">Kaldır</string>
+    <string name="custom_none_left">Eklenecek başka uygulama yok.</string>
+    <string name="custom_note">Ayarlar, Telefon uygulaması ve ana ekran engellenemez, böylece telefonunuza her zaman erişebilirsiniz.</string>
+</resources>

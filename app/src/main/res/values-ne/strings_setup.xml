@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">बैंक वा UPI एप खुल्दैन?</string>
+    <string name="guard_done">सकियो</string>
+    <string name="keepalive_title">FeedBlock चलिरहन दिनुहोस्</string>
+    <string name="keepalive_battery">ब्याकग्राउन्डमा चल्ने अनुमति दिनुहोस्</string>
+    <string name="keepalive_autostart">Auto-start को अनुमति दिनुहोस्</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">Senaste 7 dagarna</string>
+    <plurals name="stats_total">
+        <item quantity="one">Stoppat %1$d gång</item>
+        <item quantity="other">Stoppat %1$d gånger</item>
+    </plurals>
+    <string name="stats_top">Oftast stoppat</string>
+    <string name="stats_monk">Munkläge: %1$s</string>
+    <string name="stats_empty">Inget har stoppats de senaste 7 dagarna.</string>
+    <string name="stats_private">Sparas bara på den här telefonen. Skickas aldrig någonstans.</string>
+    <string name="stats_hide">Dölj</string>
+    <string name="stats_reset">Nollställ</string>
+    <string name="stats_hidden">Statistiken är dold</string>
+    <string name="stats_show">Visa</string>
+    <string name="stats_reset_title">Nollställa statistiken?</string>
+    <string name="stats_reset_body">Det rensar dina siffror och din tid i munkläge. Dina blockeringar ligger kvar som de är.</string>
+    <string name="stats_on_hidden">FeedBlock är på</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">Veckostatistik, sparas bara på din telefon</string>
+    <string name="premium_feature_monk">Munkläge: bara samtal och meddelanden, alla andra appar förblir stängda</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">Bank eba UPI app open ongya?</string>
+    <string name="guard_done">Paikha</string>
+    <string name="keepalive_title">FeedBlock-no chalai tongthokdi</string>
+    <string name="keepalive_battery">Background-o chalaina allow khwlaidi</string>
+    <string name="keepalive_autostart">Auto-start allow khwlaidi</string>
+</resources>

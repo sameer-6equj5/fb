@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Trạng thái và cập nhật</string>
+    <string name="f_status_sub">Ẩn trạng thái của người liên hệ và kênh. Đoạn chat và cuộc gọi vẫn hoạt động</string>
+    <string name="shortcut_chats">Đoạn chat</string>
+    <string name="section_custom">Ứng dụng của bạn</string>
+    <string name="custom_intro">Chặn hoàn toàn bất kỳ ứng dụng nào khác. Ứng dụng sẽ đóng ngay khi vừa mở.</string>
+    <string name="custom_add">Thêm ứng dụng</string>
+    <string name="custom_search">Tìm ứng dụng</string>
+    <string name="custom_blocked_sub">Đã chặn hoàn toàn</string>
+    <string name="custom_remove">Gỡ</string>
+    <string name="custom_none_left">Không còn ứng dụng nào khác để thêm.</string>
+    <string name="custom_note">Không thể chặn Cài đặt, ứng dụng Điện thoại và màn hình chính, nên bạn luôn dùng được điện thoại.</string>
+</resources>

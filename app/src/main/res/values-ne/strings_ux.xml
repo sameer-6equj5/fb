@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="try_open">चलाएर हेर्नुहोस्: %1$s खोल्नुहोस्</string>
+    <string name="capture_link">केही ब्लक भएन?</string>
+</resources>

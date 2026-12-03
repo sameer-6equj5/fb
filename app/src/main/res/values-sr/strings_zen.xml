@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Монашки режим</string>
+    <string name="zen_sub">Само позиви и поруке. Све остале апликације остају затворене.</string>
+    <string name="zen_how_long">Колико дуго?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d минут</item>
+        <item quantity="few">%1$d минута</item>
+        <item quantity="other">%1$d минута</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d сат</item>
+        <item quantity="few">%1$d сата</item>
+        <item quantity="other">%1$d сати</item>
+    </plurals>
+    <string name="zen_until_off">Док га не искључим</string>
+    <string name="zen_start">Покрени монашки режим</string>
+    <string name="zen_left">Монашки режим · још %1$s</string>
+    <string name="zen_on">Монашки режим је укључен</string>
+    <string name="zen_end">Заврши монашки режим</string>
+    <string name="zen_also_allow">Дозволи и</string>
+    <string name="zen_also_allow_hint">На пример Мапе, апликацију за плаћање или апликацију за учење.</string>
+    <string name="zen_note">Подешавања, почетни екран, тастатура и хитни позиви увек раде.</string>
+    <string name="zen_toast">Монашки режим: тренутно само позиви и поруке</string>
+</resources>

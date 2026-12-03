@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">앱 차단</string>
+    <string name="guard_body">접근성 없이 앱 전체를 닫기 때문에 은행 앱과 UPI 앱이 계속 작동해요. 릴스나 Shorts는 숨길 수 없어요.</string>
+    <string name="guard_step_usage">사용 정보 접근 허용</string>
+    <string name="guard_step_overlay">다른 앱 위에 표시 허용</string>
+    <string name="guard_on">켜짐. 접근성이 꺼져 있어도 차단한 앱은 계속 닫혀 있어요.</string>
+    <string name="guard_standby">준비됨. 접근성이 꺼지면 대신 작동해요.</string>
+    <string name="guard_disclosure_title">사용 정보 접근</string>
+    <string name="guard_disclosure_body">FeedBlock Lite는 차단한 앱을 닫기 위해 지금 열려 있는 앱을 확인해요. 앱 사용 기록은 저장하지 않고, 어떤 정보도 휴대전화 밖으로 나가지 않아요.\n\n다음 화면에서 FeedBlock Lite를 찾아 허용해 주세요.</string>
+    <string name="guard_continue">계속</string>
+    <string name="guard_blocked_title">%1$s 차단됨</string>
+    <string name="guard_blocked_body">이 앱은 닫아 두기로 했어요.</string>
+    <string name="guard_go_home">홈 화면으로 이동</string>
+    <string name="guard_channel">앱 차단</string>
+    <string name="guard_notification">차단한 앱을 닫아 두는 중</string>
+    <string name="guard_bank_hint">접근성이 켜져 있으면 은행 앱이나 UPI 앱이 열리지 않나요? 대신 아래의 앱 차단을 사용하세요. 접근성 없이 앱 전체를 닫아요.</string>
+    <string name="guard_need_engine">먼저 접근성이나 앱 차단을 켜 주세요.</string>
+</resources>

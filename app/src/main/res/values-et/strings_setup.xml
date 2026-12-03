@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">Panga- või UPI-rakendus ei avane?</string>
+    <string name="guard_done">Valmis</string>
+    <string name="keepalive_title">Hoia FeedBlock töös</string>
+    <string name="keepalive_battery">Luba taustal töötamine</string>
+    <string name="keepalive_autostart">Luba automaatkäivitus</string>
+</resources>

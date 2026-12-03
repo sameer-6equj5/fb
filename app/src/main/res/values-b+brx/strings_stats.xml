@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">जोबथा 7 सान</string>
+    <plurals name="stats_total">
+        <item quantity="one">%1$d खेप ब्लक जाबाय</item>
+        <item quantity="other">%1$d खेप ब्लक जाबाय</item>
+    </plurals>
+    <string name="stats_top">बांसिन ब्लक जानाय</string>
+    <string name="stats_monk">मोंक मड: %1$s</string>
+    <string name="stats_empty">जोबथा 7 सानाव जेबो ब्लक जायाखै।</string>
+    <string name="stats_private">बे फोनाव लासे थायो। जेराबो हरजाया।</string>
+    <string name="stats_hide">दोनखु</string>
+    <string name="stats_reset">रिसेट खालाम</string>
+    <string name="stats_hidden">हिसाबफोरखौ दोनखुनाय</string>
+    <string name="stats_show">दिन्थि</string>
+    <string name="stats_reset_title">हिसाबफोरखौ रिसेट खालामनो?</string>
+    <string name="stats_reset_body">बेयो नोंथाङनि हिसाब आरो मोंक मडनि समखौ बोखारगोन। नोंथाङनि ब्लकफोरा जेरै दं बेयैनो थागोन।</string>
+    <string name="stats_on_hidden">FeedBlock अन जादों</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">हाबथा फारि हिसाब, नोंथाङनि फोनाव लासे थायो</string>
+    <string name="premium_feature_monk">मोंक मड: सिर्फ कल आरो मेसेज, गुबुन गासै एपआ बन्द जाना थायो</string>
+</resources>

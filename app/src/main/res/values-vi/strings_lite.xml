@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">Giữ các ứng dụng gây xao nhãng luôn đóng.</string>
+    <string name="lite_setup_title">Chỉ hai bước để bắt đầu</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="other">ứng dụng đã đóng hôm nay</item>
+    </plurals>
+    <string name="lite_keepalive_title">Giữ FeedBlock Lite luôn chạy</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite đang bật</string>
+    <string name="lite_strict_confirm_body">Khi chế độ nghiêm ngặt đang bật, bạn không thể tắt chặn hoặc thay đổi chế độ ôn thi, và muốn tắt chế độ này phải chờ 2 phút.\n\nChế độ này chỉ có tác dụng trong FeedBlock Lite: phần cài đặt của Android vẫn do bạn kiểm soát.</string>
+</resources>

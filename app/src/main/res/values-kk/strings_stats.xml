@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">Соңғы 7 күн</string>
+    <plurals name="stats_total">
+        <item quantity="one">%1$d рет тоқтатылды</item>
+        <item quantity="other">%1$d рет тоқтатылды</item>
+    </plurals>
+    <string name="stats_top">Ең көп тоқтатылғандар</string>
+    <string name="stats_monk">Монах режимі: %1$s</string>
+    <string name="stats_empty">Соңғы 7 күнде ештеңе тоқтатылмады.</string>
+    <string name="stats_private">Тек осы телефонда сақталады. Ешқашан ешқайда жіберілмейді.</string>
+    <string name="stats_hide">Жасыру</string>
+    <string name="stats_reset">Нөлдеу</string>
+    <string name="stats_hidden">Статистика жасырылған</string>
+    <string name="stats_show">Көрсету</string>
+    <string name="stats_reset_title">Статистика нөлденсін бе?</string>
+    <string name="stats_reset_body">Бұл санақтарыңыз бен Монах режимінің уақытын өшіреді. Бұғаттауларыңыз сол күйінде қалады.</string>
+    <string name="stats_on_hidden">FeedBlock қосулы</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_monk">Монах режимі: тек қоңыраулар мен хабарлар, қалған қолданбалардың бәрі жабық тұрады</string>
+    <string name="premium_feature_stats">Тек телефоныңызда сақталатын апталық статистика</string>
+</resources>

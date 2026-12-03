@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">অ্যাপ ব্লকিং</string>
+    <string name="guard_body">অ্যাক্সেসিবিলিটি ছাড়াই পুরো অ্যাপ বন্ধ করে, যাতে ব্যাংক ও UPI অ্যাপ কাজ করতে থাকে। এটি Reels বা Shorts লুকাতে পারে না।</string>
+    <string name="guard_step_usage">ব্যবহারের অ্যাক্সেস দিন</string>
+    <string name="guard_step_overlay">অন্যান্য অ্যাপের উপরে দেখানোর অনুমতি দিন</string>
+    <string name="guard_on">চালু। অ্যাক্সেসিবিলিটি বন্ধ থাকলেও ব্লক করা অ্যাপ বন্ধ থাকে।</string>
+    <string name="guard_standby">প্রস্তুত। অ্যাক্সেসিবিলিটি বন্ধ হলেই এটি দায়িত্ব নেয়।</string>
+    <string name="guard_disclosure_title">ব্যবহারের অ্যাক্সেস</string>
+    <string name="guard_disclosure_body">আপনার ব্লক করা অ্যাপগুলো বন্ধ করতে FeedBlock Lite দেখে এখন কোন অ্যাপ খোলা আছে। এটি আপনার অ্যাপের ইতিহাস রাখে না, আর কিছুই আপনার ফোনের বাইরে যায় না।\n\nপরের স্ক্রিনে FeedBlock Lite খুঁজে অনুমতি দিন।</string>
+    <string name="guard_continue">চালিয়ে যান</string>
+    <string name="guard_blocked_title">%1$s ব্লক করা আছে</string>
+    <string name="guard_blocked_body">আপনি এই অ্যাপটি বন্ধ রাখা বেছে নিয়েছেন।</string>
+    <string name="guard_go_home">হোম স্ক্রিনে যান</string>
+    <string name="guard_channel">অ্যাপ ব্লকিং</string>
+    <string name="guard_notification">ব্লক করা অ্যাপ বন্ধ রাখা হচ্ছে</string>
+    <string name="guard_bank_hint">অ্যাক্সেসিবিলিটি চালু থাকলে ব্যাংক বা UPI অ্যাপ খুলছে না? তার বদলে নিচের অ্যাপ ব্লকিং ব্যবহার করুন: এটি অ্যাক্সেসিবিলিটি ছাড়াই পুরো অ্যাপ বন্ধ করে।</string>
+    <string name="guard_need_engine">আগে অ্যাক্সেসিবিলিটি বা অ্যাপ ব্লকিং চালু করুন।</string>
+</resources>

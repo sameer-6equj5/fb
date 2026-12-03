@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Olek ja värskendused</string>
+    <string name="f_status_sub">Peidab kontaktide olekud ja kanalid. Vestlused ja kõned töötavad edasi</string>
+    <string name="shortcut_chats">Vestlused</string>
+    <string name="section_custom">Sinu rakendused</string>
+    <string name="custom_intro">Blokeeri mis tahes muu rakendus täielikult. See sulgub kohe, kui avaneb.</string>
+    <string name="custom_add">Lisa rakendus</string>
+    <string name="custom_search">Otsi rakendusi</string>
+    <string name="custom_blocked_sub">Täielikult blokeeritud</string>
+    <string name="custom_remove">Eemalda</string>
+    <string name="custom_none_left">Rohkem rakendusi lisada ei ole.</string>
+    <string name="custom_note">Seadeid, telefonirakendust ja avakuva ei saa blokeerida, nii et saad oma telefoni alati kasutada.</string>
+</resources>

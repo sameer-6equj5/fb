@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">మాంక్ మోడ్</string>
+    <string name="zen_sub">కాల్స్, మెసేజ్‌లు మాత్రమే. మిగతా యాప్‌లన్నీ మూసి ఉంటాయి.</string>
+    <string name="zen_how_long">ఎంత సేపు?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d నిమిషం</item>
+        <item quantity="other">%1$d నిమిషాలు</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d గంట</item>
+        <item quantity="other">%1$d గంటలు</item>
+    </plurals>
+    <string name="zen_until_off">నేను ఆఫ్ చేసే వరకు</string>
+    <string name="zen_start">మాంక్ మోడ్ ప్రారంభించండి</string>
+    <string name="zen_left">మాంక్ మోడ్ · %1$s మిగిలి ఉంది</string>
+    <string name="zen_on">మాంక్ మోడ్ ఆన్‌లో ఉంది</string>
+    <string name="zen_end">మాంక్ మోడ్ ముగించండి</string>
+    <string name="zen_also_allow">వీటిని కూడా అనుమతించండి</string>
+    <string name="zen_also_allow_hint">ఉదాహరణకు Maps, పేమెంట్ యాప్ లేదా చదువుకు సంబంధించిన యాప్.</string>
+    <string name="zen_note">సెట్టింగ్‌లు, హోమ్ స్క్రీన్, కీబోర్డ్, ఎమర్జెన్సీ కాల్స్ ఎప్పుడూ పని చేస్తాయి.</string>
+    <string name="zen_toast">మాంక్ మోడ్: ప్రస్తుతం కాల్స్, మెసేజ్‌లు మాత్రమే</string>
+</resources>

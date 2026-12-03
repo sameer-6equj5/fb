@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">7 derniers jours</string>
+    <plurals name="stats_total">
+        <item quantity="one">%1$d arrêt</item>
+        <item quantity="many">%1$d d\'arrêts</item>
+        <item quantity="other">%1$d arrêts</item>
+    </plurals>
+    <string name="stats_top">Le plus d\'arrêts</string>
+    <string name="stats_monk">Mode moine : %1$s</string>
+    <string name="stats_empty">Rien n\'a été arrêté ces 7 derniers jours.</string>
+    <string name="stats_private">Conservées uniquement sur ce téléphone. Jamais envoyées nulle part.</string>
+    <string name="stats_hide">Masquer</string>
+    <string name="stats_reset">Réinitialiser</string>
+    <string name="stats_hidden">Les statistiques sont masquées</string>
+    <string name="stats_show">Afficher</string>
+    <string name="stats_reset_title">Réinitialiser les statistiques ?</string>
+    <string name="stats_reset_body">Cela efface vos compteurs et le temps passé en mode moine. Vos blocages restent tels quels.</string>
+    <string name="stats_on_hidden">FeedBlock est activé</string>
+    <string name="stats_bar_desc">%1$s : %2$d</string>
+    <string name="premium_feature_stats">Statistiques de la semaine, conservées uniquement sur votre téléphone</string>
+    <string name="premium_feature_monk">Mode moine : seulement les appels et les messages, toutes les autres applis restent fermées</string>
+</resources>

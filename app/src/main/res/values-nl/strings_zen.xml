@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Monnikmodus</string>
+    <string name="zen_sub">Alleen bellen en berichten. Alle andere apps blijven dicht.</string>
+    <string name="zen_how_long">Hoelang?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d minuut</item>
+        <item quantity="other">%1$d minuten</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d uur</item>
+        <item quantity="other">%1$d uur</item>
+    </plurals>
+    <string name="zen_until_off">Tot ik hem uitzet</string>
+    <string name="zen_start">Monnikmodus starten</string>
+    <string name="zen_left">Monnikmodus · nog %1$s</string>
+    <string name="zen_on">Monnikmodus staat aan</string>
+    <string name="zen_end">Monnikmodus beëindigen</string>
+    <string name="zen_also_allow">Ook toestaan</string>
+    <string name="zen_also_allow_hint">Bijvoorbeeld Maps, een betaalapp of een studieapp.</string>
+    <string name="zen_note">Instellingen, het startscherm, het toetsenbord en noodoproepen werken altijd.</string>
+    <string name="zen_toast">Monnikmodus: nu alleen bellen en berichten</string>
+</resources>

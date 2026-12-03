@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tagline">Keress, ne görgess.</string>
+    <string name="status_on">Be</string>
+    <string name="status_off">Ki</string>
+    <plurals name="blocked_today">
+        <item quantity="one">hírfolyam letiltva ma</item>
+        <item quantity="other">hírfolyam letiltva ma</item>
+    </plurals>
+    <string name="setup_title">Egy lépés az induláshoz</string>
+    <string name="setup_body">A következő képernyőn keresd meg a FeedBlockot, és kapcsold be.</string>
+    <string name="turn_on">Bekapcsolás</string>
+    <string name="help_show">Szürke a kapcsoló?</string>
+    <string name="help_hide">Súgó elrejtése</string>
+    <string name="help_restricted">Az Android ezt letiltja a nem a Google Playről telepített alkalmazásoknál. Engedélyezés:\n1. Koppints lent az Alkalmazásinformáció megnyitása gombra\n2. Koppints a ⋮ ikonra (jobbra fent) → Korlátozott beállítások engedélyezése\n3. Gyere vissza, és koppints a Bekapcsolás gombra</string>
+    <string name="open_app_info">Alkalmazásinformáció megnyitása</string>
+    <string name="disclosure_title">Így működik a FeedBlock</string>
+    <string name="agree_continue">Elfogadom és tovább</string>
+    <string name="not_now">Most nem</string>
+
+    <string name="section_social">Közösségi média és videó</string>
+    <string name="section_short_video">Rövidvideó- és minisorozat-alkalmazások</string>
+    <string name="section_streaming">Streaming</string>
+    <string name="section_tips">Hasznos beépített beállítások</string>
+    <string name="section_tools">Letiltás javítása</string>
+    <string name="row_blocked">Letiltva</string>
+    <string name="row_whole_app_blocked">Teljes alkalmazás letiltva</string>
+    <string name="row_nothing_blocked">Semmi sincs letiltva</string>
+    <string name="expand">Kibontás</string>
+    <string name="collapse">Összecsukás</string>
+
+    <string name="tip_youtube_history">Kapcsold ki a megtekintési előzményeket (Te → Adataid a YouTube-on). Így a YouTube nem ajánl többé videókat a Kezdőlapon.</string>
+    <string name="tip_youtube_autoplay">Kapcsold ki a lejátszóban az Automatikus lejátszást, hogy a következő videó ne induljon el magától.</string>
+    <string name="tip_instagram_following">Koppints az Instagram logóra → Követett, így csak azokat a fiókokat látod, amelyeket követsz, ajánlások nélkül.</string>
+    <string name="tip_netflix_autoplay">Profil → Lejátszási beállítások: kapcsold ki az előzetesek és a következő epizód automatikus lejátszását.</string>
+
+    <string name="capture_title">Valami nincs letiltva?</string>
+    <string name="capture_body">3 percig menti a képernyők elrendezését, hogy szabályt lehessen hozzáadni. Rövid címkék, például nevek, is mentésre kerülhetnek. Semmi sem hagyja el a telefont, amíg nem koppintasz a Megosztás gombra.</string>
+    <string name="capture_running">Rögzítés · még %1$d:%2$02d. Nyisd meg az alkalmazást és a letiltandó képernyőket.</string>
+    <string name="capture_start">3 perces rögzítés indítása</string>
+    <string name="capture_stop">Leállítás</string>
+    <string name="capture_share">Megosztás (%1$d)</string>
+    <string name="capture_delete">Felvételek törlése</string>
+    <string name="capture_share_title">Felvételek megosztása</string>
+    <string name="capture_subject">FeedBlock képernyőfelvételek</string>
+
+    <string name="cover_title">Elrejtve: %1$s</string>
+    <string name="cover_body">Arra keress, amire szükséged van.</string>
+    <string name="cover_leave">Kilépés: %1$s</string>
+    <string name="toast_blocked">Letiltva: %1$s</string>
+    <string name="toast_shortcut_missing">Nem található: %1$s. Használd az alkalmazás saját gombját.</string>
+
+    <string name="shortcut_search_in">Keresés itt: %1$s</string>
+    <string name="shortcut_search">Keresés</string>
+    <string name="shortcut_subscriptions">Feliratkozások</string>
+    <string name="shortcut_messages">Üzenetek</string>
+    <string name="shortcut_my_netflix">Saját Netflix</string>
+
+    <string name="f_whole_app">Teljes alkalmazás letiltása</string>
+    <string name="f_whole_app_sub">Egyáltalán nem nyitható meg: %1$s</string>
+    <string name="f_tiktok_whole_sub">A TikTok csak hírfolyamból áll, ezért teljesen le van tiltva</string>
+    <string name="f_shorts">Shorts</string>
+    <string name="f_shorts_sub">A végtelen, függőleges videós hírfolyam</string>
+    <string name="f_home_suggestions">Ajánlások a Kezdőlapon</string>
+    <string name="f_yt_home_sub">Elrejti a Kezdőlap hírfolyamát. A keresés és a feliratkozások továbbra is működnek</string>
+    <string name="f_reels">Reels</string>
+    <string name="f_ig_reels_sub">A barátoktól üzenetben kapott Reels videók továbbra is megnyílnak</string>
+    <string name="f_home_feed">Fő hírfolyam</string>
+    <string name="f_ig_home_sub">Elrejti a javasolt bejegyzéseket. Az üzenetek és a keresés továbbra is működnek</string>
+    <string name="f_explore">Felfedezés</string>
+    <string name="f_ig_explore_sub">Elrejti a rácsot. A keresés továbbra is működik</string>
+    <string name="f_reels_video">Reels és Videó</string>
+    <string name="f_fb_reels_sub">Rövid videók és a Videó lap</string>
+    <string name="f_news_feed">Hírfolyam</string>
+    <string name="f_fb_home_sub">Elrejti a hírfolyamot. A keresés továbbra is működik</string>
+    <string name="f_spotlight">Spotlight</string>
+    <string name="f_spotlight_sub">A csevegés és a kamera továbbra is működik</string>
+    <string name="f_clips">Clips</string>
+    <string name="f_clips_sub">A függőleges rövid videók lapja</string>
+    <string name="f_nf_home_sub">Elrejti a sorokat. A keresés és a Saját Netflix továbbra is működik</string>
+    <string name="f_sub_short_dramas_videos">Rövid videók és sorozatok</string>
+    <string name="f_sub_video_feed_live">Videós hírfolyam és élő adások</string>
+    <string name="f_sub_short_drama">Minisorozatok epizódjai</string>
+    <string name="f_sub_live_calls">Most főleg élő hívások és csevegés</string>
+    <string name="f_sub_audio_rooms">Most főleg élő hangszobák</string>
+</resources>

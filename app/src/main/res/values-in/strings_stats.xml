@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">7 hari terakhir</string>
+    <plurals name="stats_total">
+        <item quantity="other">Dihentikan %1$d kali</item>
+    </plurals>
+    <string name="stats_top">Paling sering dihentikan</string>
+    <string name="stats_monk">Mode Monk: %1$s</string>
+    <string name="stats_empty">Tidak ada yang dihentikan dalam 7 hari terakhir.</string>
+    <string name="stats_private">Hanya disimpan di ponsel ini. Tidak pernah dikirim ke mana pun.</string>
+    <string name="stats_hide">Sembunyikan</string>
+    <string name="stats_reset">Reset</string>
+    <string name="stats_hidden">Statistik disembunyikan</string>
+    <string name="stats_show">Tampilkan</string>
+    <string name="stats_reset_title">Reset statistik?</string>
+    <string name="stats_reset_body">Ini akan menghapus hitungan Anda dan waktu mode Monk. Blokir Anda tetap seperti semula.</string>
+    <string name="stats_on_hidden">FeedBlock aktif</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">Statistik mingguan, hanya disimpan di ponsel Anda</string>
+    <string name="premium_feature_monk">Mode Monk: hanya panggilan dan pesan, semua aplikasi lain tetap tertutup</string>
+</resources>

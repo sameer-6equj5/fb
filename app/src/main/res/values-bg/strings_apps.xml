@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Избери всички</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">Блокирай %1$d приложение</item>
+        <item quantity="other">Блокирай %1$d приложения</item>
+    </plurals>
+    <string name="custom_block_all">Блокирай всички приложения</string>
+    <string name="custom_block_all_sub">Всичко се затваря освен обажданията и SMS-ите</string>
+    <string name="custom_block_all_title">Да се блокират ли всички приложения?</string>
+    <string name="custom_block_all_body">Всяко приложение се затваря при отваряне. Обажданията, съобщенията, Настройките и клавиатурата продължават да работят. Можеш да отмениш това тук по всяко време.</string>
+    <string name="custom_block_all_confirm">Блокирай всички</string>
+    <string name="custom_unblock_all">Отблокирай всички</string>
+    <string name="custom_unblock_all_title">Да се отблокират ли всички приложения?</string>
+    <string name="custom_unblock_all_body">Всички приложения в този списък ще се отварят отново, както и приложенията, които „Блокирай всички приложения“ е изключило.</string>
+</resources>

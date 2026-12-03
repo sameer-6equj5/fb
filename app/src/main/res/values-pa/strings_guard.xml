@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">ਐਪ ਬਲਾਕਿੰਗ</string>
+    <string name="guard_body">ਪਹੁੰਚਯੋਗਤਾ ਤੋਂ ਬਿਨਾਂ ਪੂਰੀਆਂ ਐਪਾਂ ਬੰਦ ਕਰਦੀ ਹੈ, ਤਾਂ ਜੋ ਬੈਂਕ ਅਤੇ UPI ਐਪਾਂ ਚੱਲਦੀਆਂ ਰਹਿਣ। ਇਹ Reels ਜਾਂ Shorts ਨਹੀਂ ਲੁਕਾ ਸਕਦੀ।</string>
+    <string name="guard_step_usage">ਵਰਤੋਂ ਪਹੁੰਚ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ</string>
+    <string name="guard_step_overlay">ਹੋਰ ਐਪਾਂ ਉੱਤੇ ਦਿਖਾਉਣ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ</string>
+    <string name="guard_on">ਚਾਲੂ ਹੈ। ਪਹੁੰਚਯੋਗਤਾ ਬੰਦ ਹੋਣ \'ਤੇ ਵੀ ਬਲਾਕ ਕੀਤੀਆਂ ਐਪਾਂ ਬੰਦ ਰਹਿੰਦੀਆਂ ਹਨ।</string>
+    <string name="guard_standby">ਤਿਆਰ ਹੈ। ਜਦੋਂ ਵੀ ਪਹੁੰਚਯੋਗਤਾ ਬੰਦ ਹੋਵੇ, ਇਹ ਕੰਮ ਸੰਭਾਲ ਲੈਂਦੀ ਹੈ।</string>
+    <string name="guard_disclosure_title">ਵਰਤੋਂ ਪਹੁੰਚ</string>
+    <string name="guard_disclosure_body">ਤੁਹਾਡੀਆਂ ਬਲਾਕ ਕੀਤੀਆਂ ਐਪਾਂ ਬੰਦ ਕਰਨ ਲਈ FeedBlock Lite ਦੇਖਦਾ ਹੈ ਕਿ ਇਸ ਵੇਲੇ ਕਿਹੜੀ ਐਪ ਖੁੱਲ੍ਹੀ ਹੈ। ਇਹ ਤੁਹਾਡਾ ਐਪ ਇਤਿਹਾਸ ਨਹੀਂ ਰੱਖਦਾ, ਅਤੇ ਕੁਝ ਵੀ ਤੁਹਾਡੇ ਫ਼ੋਨ ਤੋਂ ਬਾਹਰ ਨਹੀਂ ਜਾਂਦਾ।\n\nਅਗਲੀ ਸਕ੍ਰੀਨ \'ਤੇ FeedBlock Lite ਲੱਭੋ ਅਤੇ ਇਸ ਨੂੰ ਇਜਾਜ਼ਤ ਦਿਓ।</string>
+    <string name="guard_continue">ਜਾਰੀ ਰੱਖੋ</string>
+    <string name="guard_blocked_title">%1$s ਬਲਾਕ ਹੈ</string>
+    <string name="guard_blocked_body">ਤੁਸੀਂ ਇਸ ਐਪ ਨੂੰ ਬੰਦ ਰੱਖਣਾ ਚੁਣਿਆ ਹੈ।</string>
+    <string name="guard_go_home">ਹੋਮ ਸਕ੍ਰੀਨ \'ਤੇ ਜਾਓ</string>
+    <string name="guard_channel">ਐਪ ਬਲਾਕਿੰਗ</string>
+    <string name="guard_notification">ਬਲਾਕ ਕੀਤੀਆਂ ਐਪਾਂ ਬੰਦ ਰੱਖੀਆਂ ਜਾ ਰਹੀਆਂ ਹਨ</string>
+    <string name="guard_bank_hint">ਪਹੁੰਚਯੋਗਤਾ ਚਾਲੂ ਹੋਣ \'ਤੇ ਬੈਂਕ ਜਾਂ UPI ਐਪਾਂ ਨਹੀਂ ਖੁੱਲ੍ਹਦੀਆਂ? ਇਸ ਦੀ ਥਾਂ ਹੇਠਾਂ ਐਪ ਬਲਾਕਿੰਗ ਵਰਤੋ: ਇਹ ਪਹੁੰਚਯੋਗਤਾ ਤੋਂ ਬਿਨਾਂ ਪੂਰੀਆਂ ਐਪਾਂ ਬੰਦ ਕਰਦੀ ਹੈ।</string>
+    <string name="guard_need_engine">ਪਹਿਲਾਂ ਪਹੁੰਚਯੋਗਤਾ ਜਾਂ ਐਪ ਬਲਾਕਿੰਗ ਚਾਲੂ ਕਰੋ।</string>
+</resources>

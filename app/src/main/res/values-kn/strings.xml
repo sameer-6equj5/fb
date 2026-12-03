@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tagline">ಹುಡುಕಿ, ಸ್ಕ್ರಾಲ್ ಮಾಡಬೇಡಿ.</string>
+    <string name="status_on">ಆನ್</string>
+    <string name="status_off">ಆಫ್</string>
+    <plurals name="blocked_today">
+        <item quantity="one">ಫೀಡ್ ಇಂದು ಬ್ಲಾಕ್ ಆಗಿದೆ</item>
+        <item quantity="other">ಫೀಡ್‌ಗಳು ಇಂದು ಬ್ಲಾಕ್ ಆಗಿವೆ</item>
+    </plurals>
+    <string name="setup_title">ಆರಂಭಿಸಲು ಒಂದೇ ಹಂತ</string>
+    <string name="setup_body">ಮುಂದಿನ ಸ್ಕ್ರೀನ್‌ನಲ್ಲಿ FeedBlock ಹುಡುಕಿ ಮತ್ತು ಅದನ್ನು ಆನ್ ಮಾಡಿ.</string>
+    <string name="turn_on">ಆನ್ ಮಾಡಿ</string>
+    <string name="help_show">ಸ್ವಿಚ್ ಬೂದು ಬಣ್ಣದಲ್ಲಿದೆಯೇ?</string>
+    <string name="help_hide">ಸಹಾಯ ಮರೆಮಾಡಿ</string>
+    <string name="help_restricted">Play Store ಹೊರತುಪಡಿಸಿ ಬೇರೆಡೆಯಿಂದ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿದ ಆ್ಯಪ್‌ಗಳಿಗೆ Android ಇದನ್ನು ನಿರ್ಬಂಧಿಸುತ್ತದೆ. ಅನುಮತಿಸಲು:\n1. ಕೆಳಗಿರುವ ಆ್ಯಪ್ ಮಾಹಿತಿ ತೆರೆಯಿರಿ ಮೇಲೆ ಟ್ಯಾಪ್ ಮಾಡಿ\n2. ⋮ (ಮೇಲೆ ಬಲಭಾಗ) → ನಿರ್ಬಂಧಿಸಲಾದ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಅನುಮತಿಸಿ ಮೇಲೆ ಟ್ಯಾಪ್ ಮಾಡಿ\n3. ಹಿಂದಿರುಗಿ ಬಂದು ಆನ್ ಮಾಡಿ ಮೇಲೆ ಟ್ಯಾಪ್ ಮಾಡಿ</string>
+    <string name="open_app_info">ಆ್ಯಪ್ ಮಾಹಿತಿ ತೆರೆಯಿರಿ</string>
+    <string name="disclosure_title">FeedBlock ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ</string>
+    <string name="agree_continue">ಒಪ್ಪಿ ಮುಂದುವರಿಯಿರಿ</string>
+    <string name="not_now">ಈಗ ಬೇಡ</string>
+
+    <string name="section_social">ಸೋಶಿಯಲ್ &amp; ವೀಡಿಯೊ</string>
+    <string name="section_short_video">ಶಾರ್ಟ್ ವೀಡಿಯೊ &amp; ಡ್ರಾಮಾ ಆ್ಯಪ್‌ಗಳು</string>
+    <string name="section_streaming">ಸ್ಟ್ರೀಮಿಂಗ್</string>
+    <string name="section_tips">ಸಹಾಯ ಮಾಡುವ ಅಂತರ್ಗತ ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="section_tools">ಬ್ಲಾಕಿಂಗ್ ಸುಧಾರಿಸಿ</string>
+    <string name="row_blocked">ಬ್ಲಾಕ್ ಮಾಡಲಾಗಿದೆ</string>
+    <string name="row_whole_app_blocked">ಇಡೀ ಆ್ಯಪ್ ಬ್ಲಾಕ್ ಮಾಡಲಾಗಿದೆ</string>
+    <string name="row_nothing_blocked">ಏನನ್ನೂ ಬ್ಲಾಕ್ ಮಾಡಿಲ್ಲ</string>
+    <string name="expand">ವಿಸ್ತರಿಸಿ</string>
+    <string name="collapse">ಕುಗ್ಗಿಸಿ</string>
+
+    <string name="tip_youtube_history">ವೀಕ್ಷಣೆ ಇತಿಹಾಸವನ್ನು ಆಫ್ ಮಾಡಿ (YouTube ನಲ್ಲಿ ನೀವು → YouTube ನಲ್ಲಿ ನಿಮ್ಮ ಡೇಟಾ). ಆಗ YouTube ಹೋಮ್‌ನಲ್ಲಿ ವೀಡಿಯೊಗಳನ್ನು ಸೂಚಿಸುವುದನ್ನು ನಿಲ್ಲಿಸುತ್ತದೆ.</string>
+    <string name="tip_youtube_autoplay">ವೀಡಿಯೊ ಪ್ಲೇಯರ್‌ನಲ್ಲಿ ಆಟೋಪ್ಲೇ ಆಫ್ ಮಾಡಿ, ಆಗ ಮುಂದಿನ ವೀಡಿಯೊ ತಾನಾಗಿಯೇ ಆರಂಭವಾಗುವುದಿಲ್ಲ.</string>
+    <string name="tip_instagram_following">Instagram ಲೋಗೋ → ಫಾಲೋ ಮಾಡುತ್ತಿರುವವು ಮೇಲೆ ಟ್ಯಾಪ್ ಮಾಡಿ. ನೀವು ಫಾಲೋ ಮಾಡುವ ಖಾತೆಗಳು ಮಾತ್ರ ಕಾಣಿಸುತ್ತವೆ, ಯಾವುದೇ ಸಲಹೆಗಳಿಲ್ಲ.</string>
+    <string name="tip_netflix_autoplay">ಪ್ರೊಫೈಲ್ → ಪ್ಲೇಬ್ಯಾಕ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು: ಪ್ರಿವ್ಯೂಗಳು ಮತ್ತು ಮುಂದಿನ ಎಪಿಸೋಡ್‌ನ ಆಟೋಪ್ಲೇ ಆಫ್ ಮಾಡಿ.</string>
+
+    <string name="capture_title">ಏನಾದರೂ ಬ್ಲಾಕ್ ಆಗಿಲ್ಲವೇ?</string>
+    <string name="capture_body">3 ನಿಮಿಷಗಳ ಕಾಲ ಸ್ಕ್ರೀನ್ ಲೇಔಟ್‌ಗಳನ್ನು ಸೇವ್ ಮಾಡುತ್ತದೆ, ಇದರಿಂದ ನಿಯಮ ಸೇರಿಸಬಹುದು. ಹೆಸರುಗಳಂತಹ ಚಿಕ್ಕ ಲೇಬಲ್‌ಗಳು ಸೇವ್ ಆಗಬಹುದು. ನೀವು ಹಂಚಿಕೊಳ್ಳಿ ಮೇಲೆ ಟ್ಯಾಪ್ ಮಾಡದ ಹೊರತು ಏನೂ ನಿಮ್ಮ ಫೋನ್‌ನಿಂದ ಹೊರಗೆ ಹೋಗುವುದಿಲ್ಲ.</string>
+    <string name="capture_running">ಕ್ಯಾಪ್ಚರ್ ಆಗುತ್ತಿದೆ · %1$d:%2$02d ಬಾಕಿ. ಆ್ಯಪ್ ಮತ್ತು ಬ್ಲಾಕ್ ಆಗಬೇಕಾದ ಸ್ಕ್ರೀನ್‌ಗಳನ್ನು ತೆರೆಯಿರಿ.</string>
+    <string name="capture_start">3 ನಿಮಿಷದ ಕ್ಯಾಪ್ಚರ್ ಆರಂಭಿಸಿ</string>
+    <string name="capture_stop">ನಿಲ್ಲಿಸಿ</string>
+    <string name="capture_share">%1$d ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="capture_delete">ಕ್ಯಾಪ್ಚರ್‌ಗಳನ್ನು ಅಳಿಸಿ</string>
+    <string name="capture_share_title">ಕ್ಯಾಪ್ಚರ್‌ಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="capture_subject">FeedBlock ಸ್ಕ್ರೀನ್ ಕ್ಯಾಪ್ಚರ್‌ಗಳು</string>
+
+    <string name="cover_title">%1$s ಮರೆಮಾಡಲಾಗಿದೆ</string>
+    <string name="cover_body">ನಿಮಗೆ ಬೇಕಾದುದನ್ನು ಹುಡುಕಿ.</string>
+    <string name="cover_leave">%1$s ನಿಂದ ಹೊರಬನ್ನಿ</string>
+    <string name="toast_blocked">%1$s ಬ್ಲಾಕ್ ಮಾಡಲಾಗಿದೆ</string>
+    <string name="toast_shortcut_missing">%1$s ಸಿಗಲಿಲ್ಲ. ಆ್ಯಪ್‌ನ ಸ್ವಂತ ಬಟನ್ ಬಳಸಿ.</string>
+
+    <string name="shortcut_search_in">%1$s ನಲ್ಲಿ ಹುಡುಕಿ</string>
+    <string name="shortcut_search">ಹುಡುಕಿ</string>
+    <string name="shortcut_subscriptions">ಸಬ್‌ಸ್ಕ್ರಿಪ್ಶನ್‌ಗಳು</string>
+    <string name="shortcut_messages">ಮೆಸೇಜ್‌ಗಳು</string>
+    <string name="shortcut_my_netflix">My Netflix</string>
+
+    <string name="f_whole_app">ಇಡೀ ಆ್ಯಪ್ ಬ್ಲಾಕ್ ಮಾಡಿ</string>
+    <string name="f_whole_app_sub">%1$s ಅನ್ನು ತೆರೆಯಲು ಸಾಧ್ಯವೇ ಇಲ್ಲ</string>
+    <string name="f_tiktok_whole_sub">TikTok ಸಂಪೂರ್ಣ ಫೀಡ್ ಆಗಿರುವುದರಿಂದ, ಅದನ್ನು ಪೂರ್ತಿಯಾಗಿ ಬ್ಲಾಕ್ ಮಾಡಲಾಗುತ್ತದೆ</string>
+    <string name="f_shorts">Shorts</string>
+    <string name="f_shorts_sub">ಕೊನೆಯಿಲ್ಲದ ಲಂಬ ವೀಡಿಯೊ ಫೀಡ್</string>
+    <string name="f_home_suggestions">ಹೋಮ್ ಸಲಹೆಗಳು</string>
+    <string name="f_yt_home_sub">ಹೋಮ್ ಫೀಡ್ ಮರೆಮಾಡುತ್ತದೆ. ಹುಡುಕಾಟ ಮತ್ತು ಸಬ್‌ಸ್ಕ್ರಿಪ್ಶನ್‌ಗಳು ಕೆಲಸ ಮಾಡುತ್ತವೆ</string>
+    <string name="f_reels">Reels</string>
+    <string name="f_ig_reels_sub">ಸ್ನೇಹಿತರು DM ನಲ್ಲಿ ಕಳುಹಿಸುವ Reels ತೆರೆಯುತ್ತವೆ</string>
+    <string name="f_home_feed">ಹೋಮ್ ಫೀಡ್</string>
+    <string name="f_ig_home_sub">ಸೂಚಿಸಿದ ಪೋಸ್ಟ್‌ಗಳನ್ನು ಮರೆಮಾಡುತ್ತದೆ. ಮೆಸೇಜ್‌ಗಳು ಮತ್ತು ಹುಡುಕಾಟ ಕೆಲಸ ಮಾಡುತ್ತವೆ</string>
+    <string name="f_explore">Explore</string>
+    <string name="f_ig_explore_sub">ಗ್ರಿಡ್ ಮರೆಮಾಡುತ್ತದೆ. ಹುಡುಕಾಟ ಕೆಲಸ ಮಾಡುತ್ತದೆ</string>
+    <string name="f_reels_video">Reels &amp; ವೀಡಿಯೊ</string>
+    <string name="f_fb_reels_sub">ಶಾರ್ಟ್ ವೀಡಿಯೊಗಳು ಮತ್ತು ವೀಡಿಯೊ ಟ್ಯಾಬ್</string>
+    <string name="f_news_feed">News Feed</string>
+    <string name="f_fb_home_sub">ಫೀಡ್ ಮರೆಮಾಡುತ್ತದೆ. ಹುಡುಕಾಟ ಕೆಲಸ ಮಾಡುತ್ತದೆ</string>
+    <string name="f_spotlight">Spotlight</string>
+    <string name="f_spotlight_sub">ಚಾಟ್‌ಗಳು ಮತ್ತು ಕ್ಯಾಮರಾ ಕೆಲಸ ಮಾಡುತ್ತವೆ</string>
+    <string name="f_clips">Clips</string>
+    <string name="f_clips_sub">ಲಂಬ ಶಾರ್ಟ್ ವೀಡಿಯೊ ಟ್ಯಾಬ್</string>
+    <string name="f_nf_home_sub">ಸಾಲುಗಳನ್ನು ಮರೆಮಾಡುತ್ತದೆ. ಹುಡುಕಾಟ ಮತ್ತು My Netflix ಕೆಲಸ ಮಾಡುತ್ತವೆ</string>
+    <string name="f_sub_short_dramas_videos">ಶಾರ್ಟ್ ವೀಡಿಯೊಗಳು ಮತ್ತು ಡ್ರಾಮಾಗಳು</string>
+    <string name="f_sub_video_feed_live">ವೀಡಿಯೊ ಫೀಡ್ ಮತ್ತು ಲೈವ್</string>
+    <string name="f_sub_short_drama">ಶಾರ್ಟ್ ಡ್ರಾಮಾ ಎಪಿಸೋಡ್‌ಗಳು</string>
+    <string name="f_sub_live_calls">ಈಗ ಹೆಚ್ಚಾಗಿ ಲೈವ್ ಕರೆಗಳು ಮತ್ತು ಚಾಟ್</string>
+    <string name="f_sub_audio_rooms">ಈಗ ಹೆಚ್ಚಾಗಿ ಲೈವ್ ಆಡಿಯೊ ರೂಮ್‌ಗಳು</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">ការទប់ស្កាត់កម្មវិធី</string>
+    <string name="guard_body">បិទកម្មវិធីទាំងមូលដោយមិនចាំបាច់ប្រើភាពងាយស្រួល ដូច្នេះកម្មវិធីធនាគារ និង UPI នៅតែដំណើរការ។ វាមិនអាចលាក់ Reels ឬ Shorts បានទេ។</string>
+    <string name="guard_step_usage">អនុញ្ញាតសិទ្ធិចូលប្រើទិន្នន័យប្រើប្រាស់</string>
+    <string name="guard_step_overlay">អនុញ្ញាតឱ្យបង្ហាញពីលើកម្មវិធីផ្សេងទៀត</string>
+    <string name="guard_on">បានបើក។ កម្មវិធីដែលបានទប់ស្កាត់នៅតែបិទ ទោះបីភាពងាយស្រួលបិទក៏ដោយ។</string>
+    <string name="guard_standby">រួចរាល់។ នឹងធ្វើការជំនួស នៅពេលភាពងាយស្រួលបិទ។</string>
+    <string name="guard_disclosure_title">សិទ្ធិចូលប្រើទិន្នន័យប្រើប្រាស់</string>
+    <string name="guard_disclosure_body">FeedBlock Lite ពិនិត្យមើលថាកម្មវិធីណាកំពុងបើកនៅពេលនេះ ដើម្បីបិទកម្មវិធីដែលអ្នកបានទប់ស្កាត់។ វាមិនរក្សាទុកប្រវត្តិកម្មវិធីរបស់អ្នកទេ ហើយគ្មានអ្វីចេញពីទូរសព្ទរបស់អ្នកឡើយ។\n\nនៅអេក្រង់បន្ទាប់ សូមរក FeedBlock Lite ហើយអនុញ្ញាតវា។</string>
+    <string name="guard_continue">បន្ត</string>
+    <string name="guard_blocked_title">បានទប់ស្កាត់ %1$s</string>
+    <string name="guard_blocked_body">អ្នកបានជ្រើសរើសឱ្យកម្មវិធីនេះនៅបិទ។</string>
+    <string name="guard_go_home">ទៅអេក្រង់ដើម</string>
+    <string name="guard_channel">ការទប់ស្កាត់កម្មវិធី</string>
+    <string name="guard_notification">កំពុងរក្សាកម្មវិធីដែលបានទប់ស្កាត់ឱ្យនៅបិទ</string>
+    <string name="guard_bank_hint">កម្មវិធីធនាគារ ឬ UPI មិនបើក នៅពេលភាពងាយស្រួលបើកមែនទេ? សូមប្រើការទប់ស្កាត់កម្មវិធីខាងក្រោមជំនួសវិញ៖ វាបិទកម្មវិធីទាំងមូល ដោយមិនប្រើភាពងាយស្រួល។</string>
+    <string name="guard_need_engine">សូមបើកភាពងាយស្រួល ឬការទប់ស្កាត់កម្មវិធីជាមុនសិន។</string>
+</resources>

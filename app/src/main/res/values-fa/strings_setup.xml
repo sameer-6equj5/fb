@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">برنامهٔ بانکی یا UPI باز نمی‌شود؟</string>
+    <string name="guard_done">تمام</string>
+    <string name="keepalive_title">FeedBlock را فعال نگه دارید</string>
+    <string name="keepalive_battery">مجاز کردن اجرا در پس‌زمینه</string>
+    <string name="keepalive_autostart">مجاز کردن شروع خودکار</string>
+</resources>

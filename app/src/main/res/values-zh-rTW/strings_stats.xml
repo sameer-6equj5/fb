@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">最近 7 天</string>
+    <plurals name="stats_total">
+        <item quantity="other">已封鎖 %1$d 次</item>
+    </plurals>
+    <string name="stats_top">封鎖最多</string>
+    <string name="stats_monk">僧侶模式：%1$s</string>
+    <string name="stats_empty">最近 7 天沒有封鎖任何項目。</string>
+    <string name="stats_private">只儲存在這支手機上，絕不會傳送到任何地方。</string>
+    <string name="stats_hide">隱藏</string>
+    <string name="stats_reset">重設</string>
+    <string name="stats_hidden">統計資料已隱藏</string>
+    <string name="stats_show">顯示</string>
+    <string name="stats_reset_title">要重設統計資料嗎？</string>
+    <string name="stats_reset_body">這會清除你的計數和僧侶模式時間。你的封鎖設定會維持不變。</string>
+    <string name="stats_on_hidden">FeedBlock 已開啟</string>
+    <string name="stats_bar_desc">%1$s：%2$d</string>
+    <string name="premium_feature_stats">每週統計資料，只儲存在你的手機上</string>
+    <string name="premium_feature_monk">僧侶模式：只能使用通話和訊息，其他應用程式都會保持關閉</string>
+</resources>

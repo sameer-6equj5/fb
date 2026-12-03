@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">गासैखौ सायख</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">%1$d एप ब्लक खालाम</item>
+        <item quantity="other">%1$d एप ब्लक खालाम</item>
+    </plurals>
+    <string name="custom_block_all">गासै एपखौ ब्लक खालाम</string>
+    <string name="custom_block_all_sub">कल आरो मेसेज बाहायै गासैबो बन्द जागोन</string>
+    <string name="custom_block_all_title">गासै एपखौ ब्लक खालामनो?</string>
+    <string name="custom_block_all_body">गासै एपआ खेवजानायजों लोगोसे बन्द जागोन। कल, मेसेज, सेटिं आरो कीबर्डआ हाबा मावगोन। नोंथाङा जेब्लाबो बेनिफ्राय बेखौ फिन सोलायनो हागोन।</string>
+    <string name="custom_block_all_confirm">गासैखौ ब्लक खालाम</string>
+    <string name="custom_unblock_all">गासैखौ आनब्लक खालाम</string>
+    <string name="custom_unblock_all_title">गासै एपखौ आनब्लक खालामनो?</string>
+    <string name="custom_unblock_all_body">बे लिस्टनि गासै एपआ फिन खेवजागोन, आरो “गासै एपखौ ब्लक खालाम” आ बन्द खालामनाय एपफोरबो खेवजागोन।</string>
+</resources>

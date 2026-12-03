@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">수도승 모드</string>
+    <string name="zen_sub">통화와 메시지만 사용할 수 있어요. 다른 앱은 모두 닫혀 있어요.</string>
+    <string name="zen_how_long">얼마 동안 사용할까요?</string>
+    <plurals name="zen_minutes">
+        <item quantity="other">%1$d분</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="other">%1$d시간</item>
+    </plurals>
+    <string name="zen_until_off">직접 끌 때까지</string>
+    <string name="zen_start">수도승 모드 시작</string>
+    <string name="zen_left">수도승 모드 · %1$s 남음</string>
+    <string name="zen_on">수도승 모드 사용 중</string>
+    <string name="zen_end">수도승 모드 종료</string>
+    <string name="zen_also_allow">함께 허용할 앱</string>
+    <string name="zen_also_allow_hint">예: 지도, 결제 앱, 공부 앱</string>
+    <string name="zen_note">설정, 홈 화면, 키보드, 긴급 전화는 항상 사용할 수 있어요.</string>
+    <string name="zen_toast">수도승 모드: 지금은 통화와 메시지만 사용할 수 있어요</string>
+</resources>

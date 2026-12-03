@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">Alkalmazásletiltás</string>
+    <string name="guard_body">A Kisegítő lehetőségek nélkül zár be teljes alkalmazásokat, így a banki és UPI-alkalmazások továbbra is működnek. A Reels és a Shorts elrejtésére nem képes.</string>
+    <string name="guard_step_usage">Használati hozzáférés engedélyezése</string>
+    <string name="guard_step_overlay">Más alkalmazások feletti megjelenítés engedélyezése</string>
+    <string name="guard_on">Bekapcsolva. A letiltott alkalmazások zárva maradnak akkor is, ha a Kisegítő lehetőségek ki vannak kapcsolva.</string>
+    <string name="guard_standby">Készen áll. Átveszi a feladatot, amikor a Kisegítő lehetőségek ki vannak kapcsolva.</string>
+    <string name="guard_disclosure_title">Használati hozzáférés</string>
+    <string name="guard_disclosure_body">A FeedBlock figyeli, melyik alkalmazás van éppen megnyitva, hogy bezárja azokat, amelyeket letiltottál. Nem tárolja az alkalmazáselőzményeidet, és semmi sem hagyja el a telefonodat.\n\nA következő képernyőn keresd meg a FeedBlockot, és engedélyezd.</string>
+    <string name="guard_continue">Tovább</string>
+    <string name="guard_blocked_title">Letiltva: %1$s</string>
+    <string name="guard_blocked_body">Úgy döntöttél, hogy ez az alkalmazás zárva marad.</string>
+    <string name="guard_go_home">Ugrás a kezdőképernyőre</string>
+    <string name="guard_channel">Alkalmazásletiltás</string>
+    <string name="guard_notification">A letiltott alkalmazások zárva maradnak</string>
+    <string name="guard_bank_hint">A banki vagy UPI-alkalmazások nem nyílnak meg, amíg a Kisegítő lehetőségek be vannak kapcsolva? Használd inkább lent az Alkalmazásletiltás funkciót: a Kisegítő lehetőségek nélkül zár be teljes alkalmazásokat.</string>
+    <string name="guard_need_engine">Először kapcsold be a Kisegítő lehetőségeket vagy az Alkalmazásletiltás funkciót.</string>
+</resources>

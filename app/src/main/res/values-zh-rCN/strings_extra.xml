@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">状态和动态</string>
+    <string name="f_status_sub">隐藏联系人的状态和频道。对话和通话仍可使用</string>
+    <string name="shortcut_chats">对话</string>
+    <string name="section_custom">你的应用</string>
+    <string name="custom_intro">完全拦截任何其他应用。一打开就会立即关闭。</string>
+    <string name="custom_add">添加应用</string>
+    <string name="custom_search">搜索应用</string>
+    <string name="custom_blocked_sub">已完全拦截</string>
+    <string name="custom_remove">移除</string>
+    <string name="custom_none_left">没有其他可添加的应用。</string>
+    <string name="custom_note">设置、电话应用和主屏幕无法拦截，因此你始终可以使用手机。</string>
+</resources>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_description_v2">আপুনি বাছনি কৰা এপবোৰত FeedBlock-এ স্ক্ৰীনৰ লেআউট পঢ়ে, যাতে ই পৰামৰ্শৰ ফিড লুকুৱাব পাৰে আৰু Shorts আৰু Reels বন্ধ কৰিব পাৰে, আৰু আপুনি স্ক্ৰল কৰাৰ সলনি যি লাগে সেয়া সন্ধান কৰে। ই যি পঢ়ে সেয়া কেতিয়াও সংৰক্ষণ কৰা নহয় বা কতোলৈ পঠোৱা নহয়।</string>
+    <string name="disclosure_body_v2">ইয়াত তালিকাভুক্ত এপবোৰত স্ক্ৰীনৰ লেআউট পঢ়িবলৈ, যেনে কোনটো টেব খোলা আছে, FeedBlock-এ Android-ৰ সাধ্য সুবিধা সেৱা ব্যৱহাৰ কৰে, যাতে ই ফিড লুকুৱাব পাৰে আৰু Shorts আৰু Reels বন্ধ কৰিব পাৰে।\n\nআপোনাৰ স্ক্ৰীনত ই যি পঢ়ে সেয়া কেতিয়াও সংৰক্ষণ কৰা নহয় বা কতোলৈ পঠোৱা নহয়। বিনামূলীয়া সংস্কৰণত বিজ্ঞাপন দেখুওৱা হয়, যিয়ে ইণ্টাৰনেট আৰু আপোনাৰ ডিভাইচৰ বিজ্ঞাপন ID ব্যৱহাৰ কৰে। Premium-ত কোনো বিজ্ঞাপন নাই। স্ক্ৰীন কেপচাৰ কেৱল আপুনি আৰম্ভ কৰিলেহে সংৰক্ষিত হয়, আৰু আপুনি শ্বেয়াৰ কৰিলেহে আপোনাৰ ফোনৰ বাহিৰলৈ যায়।</string>
+    <string name="footer_v2">আপোনাৰ স্ক্ৰীনত FeedBlock-এ যি দেখে সেয়া কেতিয়াও আপোনাৰ ফোনৰ বাহিৰলৈ নাযায়।</string>
+    <string name="ad_privacy">বিজ্ঞাপনৰ গোপনীয়তাৰ বাছনি</string>
+
+    <string name="section_premium">Premium</string>
+    <string name="section_games">গেম</string>
+    <string name="section_shopping">শ্বপিং আৰু খাদ্য</string>
+    <string name="f_shop_home_sub">পৰামৰ্শ দিয়া সামগ্ৰী লুকুৱায়। সন্ধান, কাৰ্ট আৰু অৰ্ডাৰ এতিয়াও চলে</string>
+    <string name="f_food_home_sub">পৰামৰ্শ দিয়া খাদ্য আৰু অফাৰ লুকুৱায়। সন্ধান আৰু অৰ্ডাৰ এতিয়াও চলে</string>
+    <string name="premium_title">FeedBlock Premium</string>
+    <string name="premium_pitch">দুৰ্বল দিনতো মনোযোগ ধৰি ৰাখক।</string>
+    <string name="premium_feature_strict">কঠোৰ ম\'ড: দুৰ্বল মুহূৰ্ততো ব্লক অফ কৰিব নোৱাৰি</string>
+    <string name="premium_feature_exam">পৰীক্ষা ম\'ড: পঢ়াৰ সময়ত গেম আৰু ষ্ট্ৰীমিং লক, লগতে পৰীক্ষাৰ কাউণ্টডাউন</string>
+    <string name="premium_feature_no_ads">কোনো বিজ্ঞাপন নাই</string>
+    <string name="premium_go">Premium লওক</string>
+    <string name="premium_active">Premium সক্ৰিয় হৈ আছে</string>
+    <string name="premium_unavailable">FeedBlock Google Play-ৰ পৰা ইনষ্টল কৰিলেহে ক্ৰয় কৰিব পাৰিব।</string>
+    <string name="premium_yearly">বাৰ্ষিক</string>
+    <string name="premium_monthly">মাহেকীয়া</string>
+    <string name="premium_lifetime">আজীৱন</string>
+    <string name="premium_tester">টেষ্টাৰ বিল্ড: Premium আনলক কৰক</string>
+    <string name="premium_needed">Premium-ৰ অংশ</string>
+    <string name="cancel">বাতিল কৰক</string>
+    <string name="ok">ঠিক আছে</string>
+
+    <string name="strict_title">কঠোৰ ম\'ড</string>
+    <string name="strict_sub">ব্লক যোগ কৰিব পাৰি, কিন্তু আঁতৰাব নোৱাৰি</string>
+    <string name="strict_confirm_title">কঠোৰ ম\'ড অন কৰিবনে?</string>
+    <string name="strict_confirm_body">কঠোৰ ম\'ড অন থকা সময়ত আপুনি ব্লক অফ কৰিব বা পৰীক্ষা ম\'ড সলনি কৰিব নোৱাৰিব, আৰু ইয়াক অফ কৰিবলৈ 2 মিনিট অপেক্ষা কৰিব লাগিব।\n\nই কেৱল FeedBlock-ৰ ভিতৰতহে কাম কৰে: Android-ৰ নিজা সাধ্য সুবিধাৰ ছেটিং আপোনাৰ নিয়ন্ত্ৰণতে থাকে।</string>
+    <string name="strict_turn_on">অন কৰক</string>
+    <string name="strict_request_off">কঠোৰ ম\'ড অফ কৰক</string>
+    <string name="strict_waiting">এটা দীঘল উশাহ লওক। %1$d:%2$02d পিছত ইয়াক অফ কৰিব পাৰিব।</string>
+    <string name="strict_ready">কঠোৰ ম\'ড অফ কৰিবলৈ টাইপ কৰক: %1$s</string>
+    <string name="strict_phrase">মই মনোযোগ হেৰুৱাম</string>
+    <string name="strict_confirm_off">অফ কৰক</string>
+    <string name="strict_keep">অন কৰি ৰাখক</string>
+    <string name="strict_locked">কঠোৰ ম\'ডে লক কৰি ৰাখিছে</string>
+
+    <string name="exam_title">পৰীক্ষা ম\'ড</string>
+    <string name="exam_sub">পঢ়াৰ সময়, মন বিচলিত কৰা বস্তু লক</string>
+    <string name="exam_name_hint">পৰীক্ষাৰ নাম, যেনে SSC CGL</string>
+    <string name="exam_date">পৰীক্ষাৰ তাৰিখ</string>
+    <string name="exam_date_pick">তাৰিখ বাছক</string>
+    <string name="exam_hours">পঢ়াৰ সময়</string>
+    <string name="exam_days">দিন</string>
+    <string name="exam_block_also">পঢ়াৰ সময়ত এইবোৰো ব্লক কৰক</string>
+    <string name="exam_group_social">ছ\'চিয়েল এপ</string>
+    <string name="exam_group_short_video">চুটি ভিডিঅ\' আৰু ড্ৰামা এপ</string>
+    <string name="exam_group_streaming">ষ্ট্ৰীমিং এপ</string>
+    <string name="exam_group_games">গেম</string>
+    <string name="exam_note">পঢ়াৰ সময়ত সকলো ফিড ব্লক হৈ থাকে। লেকচাৰৰ বাবে YouTube খোলা থাকে।</string>
+    <string name="exam_study_now">%1$s লৈকে পঢ়াৰ সময়</string>
+    <string name="exam_day">আজি পৰীক্ষাৰ দিন। আপুনি পাৰিব!</string>
+    <plurals name="exam_countdown">
+        <item quantity="one">%2$s: %1$d দিন বাকী</item>
+        <item quantity="other">%2$s: %1$d দিন বাকী</item>
+    </plurals>
+    <string name="exam_your_exam">আপোনাৰ পৰীক্ষা</string>
+</resources>

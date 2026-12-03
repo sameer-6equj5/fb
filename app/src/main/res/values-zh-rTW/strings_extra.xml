@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">限時動態與最新動態</string>
+    <string name="f_status_sub">隱藏聯絡人的限時動態和頻道。仍可使用對話和通話</string>
+    <string name="shortcut_chats">對話</string>
+    <string name="section_custom">你的應用程式</string>
+    <string name="custom_intro">完全封鎖任何其他應用程式。一開啟就會立即關閉。</string>
+    <string name="custom_add">新增應用程式</string>
+    <string name="custom_search">搜尋應用程式</string>
+    <string name="custom_blocked_sub">已完全封鎖</string>
+    <string name="custom_remove">移除</string>
+    <string name="custom_none_left">沒有其他可新增的應用程式。</string>
+    <string name="custom_note">設定、電話應用程式和主畫面無法封鎖，因此你一定能使用手機。</string>
+</resources>

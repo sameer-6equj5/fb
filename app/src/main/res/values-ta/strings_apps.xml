@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">அனைத்தையும் தேர்ந்தெடு</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">%1$d ஆப்ஸைத் தடு</item>
+        <item quantity="other">%1$d ஆப்ஸைத் தடு</item>
+    </plurals>
+    <string name="custom_block_all">எல்லா ஆப்ஸையும் தடு</string>
+    <string name="custom_block_all_sub">அழைப்புகள், மெசேஜ்கள் தவிர எல்லாம் மூடப்படும்</string>
+    <string name="custom_block_all_title">எல்லா ஆப்ஸையும் தடுக்கவா?</string>
+    <string name="custom_block_all_body">ஒவ்வொரு ஆப்ஸும் திறந்தவுடனே மூடப்படும். அழைப்புகள், மெசேஜ்கள், அமைப்புகள், கீபோர்டு ஆகியவை தொடர்ந்து செயல்படும். எப்போது வேண்டுமானாலும் இங்கே இதை ரத்துசெய்யலாம்.</string>
+    <string name="custom_block_all_confirm">அனைத்தையும் தடு</string>
+    <string name="custom_unblock_all">அனைத்தின் தடையையும் நீக்கு</string>
+    <string name="custom_unblock_all_title">எல்லா ஆப்ஸின் தடையையும் நீக்கவா?</string>
+    <string name="custom_unblock_all_body">இந்தப் பட்டியலில் உள்ள ஒவ்வொரு ஆப்ஸும் மீண்டும் திறக்கும், “எல்லா ஆப்ஸையும் தடு” முடக்கிய ஆப்ஸும் திறக்கும்.</string>
+</resources>

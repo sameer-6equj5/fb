@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="try_open">പരീക്ഷിച്ചുനോക്കൂ: %1$s തുറക്കുക</string>
+    <string name="capture_link">എന്തെങ്കിലും ബ്ലോക്ക് ആയില്ലേ?</string>
+</resources>

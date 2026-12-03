@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">मोंक मड</string>
+    <string name="zen_sub">सिर्फ कल आरो मेसेज। गुबुन गासै एपआ बन्द जाना थायो।</string>
+    <string name="zen_how_long">बेसेबां समनि थाखाय?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d मिनिट</item>
+        <item quantity="other">%1$d मिनिट</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d घन्टा</item>
+        <item quantity="other">%1$d घन्टा</item>
+    </plurals>
+    <string name="zen_until_off">आं अफ खालामनो सिम</string>
+    <string name="zen_start">मोंक मड जागाय</string>
+    <string name="zen_left">मोंक मड · %1$s बाकि</string>
+    <string name="zen_on">मोंक मड अन जादों</string>
+    <string name="zen_end">मोंक मड अफ खालाम</string>
+    <string name="zen_also_allow">बेफोरखौबो गनायथि हो</string>
+    <string name="zen_also_allow_hint">जेरै Maps, पेमेन्ट एप एबा फरायनाय एप।</string>
+    <string name="zen_note">सेटिं, होम स्क्रीन, कीबर्ड आरो इमारजेन्सि कल मोनफ्रोमबो हाबा मावो।</string>
+    <string name="zen_toast">मोंक मड: दा सिर्फ कल आरो मेसेज</string>
+</resources>

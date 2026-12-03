@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Tout sélectionner</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">Bloquer %1$d appli</item>
+        <item quantity="many">Bloquer %1$d d\'applis</item>
+        <item quantity="other">Bloquer %1$d applis</item>
+    </plurals>
+    <string name="custom_block_all">Bloquer toutes les applis</string>
+    <string name="custom_block_all_sub">Tout se ferme sauf les appels et les messages</string>
+    <string name="custom_block_all_title">Bloquer toutes les applis ?</string>
+    <string name="custom_block_all_body">Chaque appli se ferme dès son ouverture. Les appels, les messages, les Paramètres et le clavier continuent de fonctionner. Vous pouvez annuler cela ici à tout moment.</string>
+    <string name="custom_block_all_confirm">Tout bloquer</string>
+    <string name="custom_unblock_all">Tout débloquer</string>
+    <string name="custom_unblock_all_title">Débloquer toutes les applis ?</string>
+    <string name="custom_unblock_all_body">Toutes les applis de cette liste pourront de nouveau s\'ouvrir, tout comme celles que « Bloquer toutes les applis » avait désactivées.</string>
+</resources>

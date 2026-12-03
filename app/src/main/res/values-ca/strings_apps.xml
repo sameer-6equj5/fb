@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Selecciona-ho tot</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">Bloqueja %1$d aplicació</item>
+        <item quantity="many">Bloqueja %1$d d\'aplicacions</item>
+        <item quantity="other">Bloqueja %1$d aplicacions</item>
+    </plurals>
+    <string name="custom_block_all">Bloqueja totes les aplicacions</string>
+    <string name="custom_block_all_sub">Es tanca tot excepte les trucades i els SMS</string>
+    <string name="custom_block_all_title">Vols bloquejar totes les aplicacions?</string>
+    <string name="custom_block_all_body">Totes les aplicacions es tanquen en obrir-se. Les trucades, els missatges, Configuració i el teclat continuen funcionant. Pots desfer-ho aquí en qualsevol moment.</string>
+    <string name="custom_block_all_confirm">Bloqueja-ho tot</string>
+    <string name="custom_unblock_all">Desbloqueja-ho tot</string>
+    <string name="custom_unblock_all_title">Vols desbloquejar totes les aplicacions?</string>
+    <string name="custom_unblock_all_body">Totes les aplicacions d\'aquesta llista es tornaran a obrir, i també les que Bloqueja totes les aplicacions havia desactivat.</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">अ‍ॅप ब्लॉकिंग</string>
+    <string name="guard_body">अ‍ॅक्सेसिबिलिटीशिवाय संपूर्ण अ‍ॅप बंद करते, त्यामुळे बँक आणि UPI अ‍ॅप्स चालू राहतात. हे Reels किंवा Shorts लपवू शकत नाही.</string>
+    <string name="guard_step_usage">वापर अ‍ॅक्सेसला परवानगी द्या</string>
+    <string name="guard_step_overlay">इतर अ‍ॅप्सवर दाखवण्याची परवानगी द्या</string>
+    <string name="guard_on">सुरू. अ‍ॅक्सेसिबिलिटी बंद असतानाही ब्लॉक केलेली अ‍ॅप्स बंद राहतात.</string>
+    <string name="guard_standby">तयार. अ‍ॅक्सेसिबिलिटी बंद होताच हे काम हाती घेते.</string>
+    <string name="guard_disclosure_title">वापर अ‍ॅक्सेस</string>
+    <string name="guard_disclosure_body">तुम्ही ब्लॉक केलेली अ‍ॅप्स बंद करण्यासाठी FeedBlock Lite आत्ता कोणते अ‍ॅप उघडे आहे ते पाहते. ते तुमचा अ‍ॅप इतिहास ठेवत नाही, आणि काहीही तुमच्या फोनबाहेर जात नाही.\n\nपुढच्या स्क्रीनवर FeedBlock Lite शोधा आणि त्याला परवानगी द्या.</string>
+    <string name="guard_continue">पुढे सुरू ठेवा</string>
+    <string name="guard_blocked_title">%1$s ब्लॉक केले आहे</string>
+    <string name="guard_blocked_body">तुम्ही हे अ‍ॅप बंद ठेवायचे निवडले आहे.</string>
+    <string name="guard_go_home">होम स्क्रीनवर जा</string>
+    <string name="guard_channel">अ‍ॅप ब्लॉकिंग</string>
+    <string name="guard_notification">ब्लॉक केलेली अ‍ॅप्स बंद ठेवत आहे</string>
+    <string name="guard_bank_hint">अ‍ॅक्सेसिबिलिटी सुरू असताना बँक किंवा UPI अ‍ॅप्स उघडत नाहीत? त्याऐवजी खालील अ‍ॅप ब्लॉकिंग वापरा: ते अ‍ॅक्सेसिबिलिटीशिवाय संपूर्ण अ‍ॅप्स बंद करते.</string>
+    <string name="guard_need_engine">आधी अ‍ॅक्सेसिबिलिटी किंवा अ‍ॅप ब्लॉकिंग सुरू करा.</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">Держите отвлекающие приложения закрытыми.</string>
+    <string name="lite_setup_title">Два шага до начала</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="one">приложение остановлено сегодня</item>
+        <item quantity="few">приложения остановлены сегодня</item>
+        <item quantity="many">приложений остановлено сегодня</item>
+        <item quantity="other">приложения остановлено сегодня</item>
+    </plurals>
+    <string name="lite_keepalive_title">Чтобы FeedBlock Lite не останавливался</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite включён</string>
+    <string name="lite_strict_confirm_body">Пока строгий режим включён, нельзя отключать блокировки или менять режим экзамена, а чтобы выключить его, нужно подождать 2 минуты.\n\nОн действует только внутри FeedBlock Lite: настройки Android остаются под вашим контролем.</string>
+</resources>

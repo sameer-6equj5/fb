@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">ᱵᱮᱸᱠ ᱥᱮ UPI ᱮᱯ ᱵᱟᱝ ᱡᱷᱤᱡᱚᱜ ᱠᱟᱱᱟ?</string>
+    <string name="guard_done">ᱦᱩᱭ ᱮᱱᱟ</string>
+    <string name="keepalive_title">FeedBlock ᱪᱟᱹᱞᱩ ᱫᱚᱦᱚᱭ ᱢᱮ</string>
+    <string name="keepalive_battery">Background ᱨᱮ ᱪᱟᱹᱞᱩ ᱛᱟᱦᱮᱸᱱ ᱦᱩᱠᱩᱢ ᱮᱢ ᱢᱮ</string>
+    <string name="keepalive_autostart">Auto-start ᱦᱩᱠᱩᱢ ᱮᱢ ᱢᱮ</string>
+</resources>

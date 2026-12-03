@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">मागील 7 दिवस</string>
+    <plurals name="stats_total">
+        <item quantity="one">%1$d वेळा थांबवले</item>
+        <item quantity="other">%1$d वेळा थांबवले</item>
+    </plurals>
+    <string name="stats_top">सर्वाधिक थांबवलेले</string>
+    <string name="stats_monk">मॉन्क मोड: %1$s</string>
+    <string name="stats_empty">मागील 7 दिवसांत काहीही थांबवले नाही.</string>
+    <string name="stats_private">फक्त या फोनवरच राहते. कुठेही पाठवले जात नाही.</string>
+    <string name="stats_hide">लपवा</string>
+    <string name="stats_reset">रीसेट करा</string>
+    <string name="stats_hidden">आकडेवारी लपवली आहे</string>
+    <string name="stats_show">दाखवा</string>
+    <string name="stats_reset_title">आकडेवारी रीसेट करायची?</string>
+    <string name="stats_reset_body">यामुळे तुमची मोजणी आणि मॉन्क मोडचा वेळ पुसला जाईल. तुमचे ब्लॉक जसे आहेत तसेच राहतील.</string>
+    <string name="stats_on_hidden">FeedBlock सुरू आहे</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">साप्ताहिक आकडेवारी, फक्त तुमच्या फोनवर</string>
+    <string name="premium_feature_monk">मॉन्क मोड: फक्त कॉल आणि मेसेज, बाकी सर्व अ‍ॅप्स बंद राहतात</string>
+</resources>

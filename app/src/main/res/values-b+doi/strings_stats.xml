@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">पिछले 7 दिन</string>
+    <plurals name="stats_total">
+        <item quantity="one">%1$d बारी रोकेआ</item>
+        <item quantity="other">%1$d बारी रोकेआ</item>
+    </plurals>
+    <string name="stats_top">सब्भनें थमां मते रोके गे</string>
+    <string name="stats_monk">मोंक मोड: %1$s</string>
+    <string name="stats_empty">पिछले 7 दिनें च किश बी नेईं रोकेआ गेआ।</string>
+    <string name="stats_private">सिर्फ इस फोन पर रौंह्दा ऐ। कुतै बी नेईं भेजेआ जंदा।</string>
+    <string name="stats_hide">छपाओ</string>
+    <string name="stats_reset">रीसेट करो</string>
+    <string name="stats_hidden">आंकड़े छप्पे दे न</string>
+    <string name="stats_show">दस्सो</string>
+    <string name="stats_reset_title">आंकड़े रीसेट करने न?</string>
+    <string name="stats_reset_body">इस कन्नै तुंदी गिनती ते मोंक मोड दा समां मिटी जाग। तुंदे ब्लॉक जियां न, उआं गै रौंह्गे।</string>
+    <string name="stats_on_hidden">FeedBlock चालू ऐ</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">हफ्तेवार आंकड़े, सिर्फ तुंदे फोन पर</string>
+    <string name="premium_feature_monk">मोंक मोड: सिर्फ कॉल ते संदेश, बाकी सारे ऐप्प बंद रौंह्दे न</string>
+</resources>

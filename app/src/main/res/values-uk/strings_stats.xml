@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">Останні 7 днів</string>
+    <plurals name="stats_total">
+        <item quantity="one">Зупинено %1$d раз</item>
+        <item quantity="few">Зупинено %1$d рази</item>
+        <item quantity="many">Зупинено %1$d разів</item>
+        <item quantity="other">Зупинено %1$d раза</item>
+    </plurals>
+    <string name="stats_top">Найбільше зупинок</string>
+    <string name="stats_monk">Режим ченця: %1$s</string>
+    <string name="stats_empty">За останні 7 днів нічого не зупинено.</string>
+    <string name="stats_private">Зберігається лише на цьому телефоні. Ніколи нікуди не надсилається.</string>
+    <string name="stats_hide">Сховати</string>
+    <string name="stats_reset">Скинути</string>
+    <string name="stats_hidden">Статистику приховано</string>
+    <string name="stats_show">Показати</string>
+    <string name="stats_reset_title">Скинути статистику?</string>
+    <string name="stats_reset_body">Лічильники й час у режимі ченця буде видалено. Ваші блокування залишаться як є.</string>
+    <string name="stats_on_hidden">FeedBlock увімкнено</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">Статистика за тиждень, зберігається лише на вашому телефоні</string>
+    <string name="premium_feature_monk">Режим ченця: лише дзвінки й повідомлення, усі інші додатки залишаються закритими</string>
+</resources>

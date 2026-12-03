@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">7 הימים האחרונים</string>
+    <plurals name="stats_total">
+        <item quantity="one">נעצר פעם אחת</item>
+        <item quantity="two">נעצר פעמיים</item>
+        <item quantity="other">נעצר %1$d פעמים</item>
+    </plurals>
+    <string name="stats_top">נעצרו הכי הרבה</string>
+    <string name="stats_monk">מצב נזיר: %1$s</string>
+    <string name="stats_empty">שום דבר לא נעצר ב-7 הימים האחרונים.</string>
+    <string name="stats_private">נשמר רק בטלפון הזה. לעולם לא נשלח לשום מקום.</string>
+    <string name="stats_hide">הסתרה</string>
+    <string name="stats_reset">איפוס</string>
+    <string name="stats_hidden">הסטטיסטיקה מוסתרת</string>
+    <string name="stats_show">הצגה</string>
+    <string name="stats_reset_title">לאפס את הסטטיסטיקה?</string>
+    <string name="stats_reset_body">הפעולה מוחקת את הספירות שלכם ואת הזמן במצב נזיר. החסימות שלכם נשארות כמו שהן.</string>
+    <string name="stats_on_hidden">FeedBlock פועל</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_monk">מצב נזיר: רק שיחות והודעות, כל שאר האפליקציות נשארות סגורות</string>
+    <string name="premium_feature_stats">סטטיסטיקה שבועית, שנשמרת רק בטלפון שלכם</string>
+</resources>

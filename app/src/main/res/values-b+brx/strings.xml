@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tagline">नागिर, स्क्रल दा खालाम।</string>
+    <string name="status_on">अन</string>
+    <string name="status_off">अफ</string>
+    <plurals name="blocked_today">
+        <item quantity="one">फीड दिनै ब्लक जाबाय</item>
+        <item quantity="other">फीड दिनै ब्लक जाबाय</item>
+    </plurals>
+    <string name="setup_title">जागायनो थाखाय मोनसे आगान</string>
+    <string name="setup_body">उननि स्क्रीनाव FeedBlock खौ नागिरना अन खालाम।</string>
+    <string name="turn_on">अन खालाम</string>
+    <string name="help_show">सुइचआ ग्रे जाबाय?</string>
+    <string name="help_hide">हेफाजाब दोनखु</string>
+    <string name="help_restricted">Play Store निफ्राय नङि गुबुन जायगानिफ्राय इनस्टल खालामनाय एपफोरनि थाखाय Android आ बेखौ हेंथायो। गनायथि होनो थाखाय:\n1. गाहायाव “एप इनफो खेव” आव टेप खालाम\n2. ⋮ (गोजौ आगदा) → “Allow restricted settings” आव टेप खालाम\n3. फिन फैना “अन खालाम” आव टेप खालाम</string>
+    <string name="open_app_info">एप इनफो खेव</string>
+    <string name="disclosure_title">FeedBlock आ माबोरै हाबा मावो</string>
+    <string name="agree_continue">राजि, सिगाङाव थां</string>
+    <string name="not_now">दानो नङा</string>
+
+    <string name="section_social">सोसियाल आरो भिडियो</string>
+    <string name="section_short_video">सर्ट भिडियो आरो ड्रामा एप</string>
+    <string name="section_streaming">स्ट्रिमिं</string>
+    <string name="section_tips">एपफोरनि गावनि हेफाजाब होग्रा सेटिं</string>
+    <string name="section_tools">ब्लकिंखौ बांसिन मोजां खालाम</string>
+    <string name="row_blocked">ब्लक खालामनाय</string>
+    <string name="row_whole_app_blocked">गासै एप ब्लक खालामनाय</string>
+    <string name="row_nothing_blocked">जेबो ब्लक खालामनाय नङा</string>
+    <string name="expand">गेदेर खालाम</string>
+    <string name="collapse">फिसा खालाम</string>
+
+    <string name="tip_youtube_history">नायनाय हिस्ट्रिखौ अफ खालाम (YouTube आव You → Your data)। बेनि उनाव YouTube आ Home आव भिडियो सुझाव होनाय बन्द खालामो।</string>
+    <string name="tip_youtube_autoplay">भिडियो प्लेयारआव Autoplay खौ अफ खालाम, जेनो उननि भिडियोआ गावनो जागाया।</string>
+    <string name="tip_instagram_following">Instagram लगो → Following आव टेप खालाम, बेब्ला जेबो सुझाव गैयि सिर्फ नोंथाङा फलो खालामनाय एकाउन्टफोरखौ नुगोन।</string>
+    <string name="tip_netflix_autoplay">Profile → Playback settings: प्रिभिउ आरो उननि एपिसडनि अटोप्लेखौ अफ खालाम।</string>
+
+    <string name="capture_title">माबा ब्लक जायाखै?</string>
+    <string name="capture_body">3 मिनिट सिम स्क्रीननि लेआउटखौ दोनो, नियम दाजाबनो थाखाय। मुं बादि गुसुं लेबेलफोरा दोनजानो हायो। नोंथाङा “शेयार खालाम” आव टेप खालामा जाब्ला, जेबो नोंथाङनि फोननिफ्राय ओंखारा।</string>
+    <string name="capture_running">केप्चार खालामदों · %1$d:%2$02d बाकि। एप आरो ब्लक जानांगौ स्क्रीनफोरखौ खेव।</string>
+    <string name="capture_start">3 मिनिटनि केप्चार जागाय</string>
+    <string name="capture_stop">बन्द खालाम</string>
+    <string name="capture_share">%1$d शेयार खालाम</string>
+    <string name="capture_delete">केप्चारफोरखौ डिलिट खालाम</string>
+    <string name="capture_share_title">केप्चारफोरखौ शेयार खालाम</string>
+    <string name="capture_subject">FeedBlock स्क्रीन केप्चार</string>
+
+    <string name="cover_title">%1$s खौ दोनखुबाय</string>
+    <string name="cover_body">नोंथाङनो गोनांथि जानाय मुवाखौ नागिर।</string>
+    <string name="cover_leave">%1$s निफ्राय ओंखार</string>
+    <string name="toast_blocked">%1$s ब्लक जाबाय</string>
+    <string name="toast_shortcut_missing">%1$s मोनाखै। एपनि गावनि बुटामखौ बाहाय।</string>
+
+    <string name="shortcut_search_in">%1$s आव नागिर</string>
+    <string name="shortcut_search">नागिर</string>
+    <string name="shortcut_subscriptions">Subscriptions</string>
+    <string name="shortcut_messages">मेसेज</string>
+    <string name="shortcut_my_netflix">My Netflix</string>
+
+    <string name="f_whole_app">गासै एपखौ ब्लक खालाम</string>
+    <string name="f_whole_app_sub">%1$s खौ खेवनोबो हाया</string>
+    <string name="f_tiktok_whole_sub">TikTok आ गासैबो फीड, बेनिखायनो बेखौ गासैबो ब्लक खालामनाय</string>
+    <string name="f_shorts">Shorts</string>
+    <string name="f_shorts_sub">जोबथि गैयि सर्ट भिडियो फीड</string>
+    <string name="f_home_suggestions">Home नि सुझावफोर</string>
+    <string name="f_yt_home_sub">Home फीडखौ दोनखुयो। नागिरनाय आरो Subscriptions आ दाबो हाबा मावो</string>
+    <string name="f_reels">Reels</string>
+    <string name="f_ig_reels_sub">लोगोफोरा DM आव हरनाय Reels फोरा दाबो खेवजायो</string>
+    <string name="f_home_feed">Home फीड</string>
+    <string name="f_ig_home_sub">सुझाव होनाय पोस्टफोरखौ दोनखुयो। मेसेज आरो नागिरनाया दाबो हाबा मावो</string>
+    <string name="f_explore">Explore</string>
+    <string name="f_ig_explore_sub">ग्रिडखौ दोनखुयो। नागिरनाया दाबो हाबा मावो</string>
+    <string name="f_reels_video">Reels आरो भिडियो</string>
+    <string name="f_fb_reels_sub">सर्ट भिडियो आरो भिडियो टेब</string>
+    <string name="f_news_feed">News Feed</string>
+    <string name="f_fb_home_sub">फीडखौ दोनखुयो। नागिरनाया दाबो हाबा मावो</string>
+    <string name="f_spotlight">Spotlight</string>
+    <string name="f_spotlight_sub">चेट आरो केमेराआ दाबो हाबा मावो</string>
+    <string name="f_clips">Clips</string>
+    <string name="f_clips_sub">सर्ट भिडियोनि टेब</string>
+    <string name="f_nf_home_sub">सारिफोरखौ दोनखुयो। नागिरनाय आरो My Netflix आ दाबो हाबा मावो</string>
+    <string name="f_sub_short_dramas_videos">सर्ट भिडियो आरो ड्रामा</string>
+    <string name="f_sub_video_feed_live">भिडियो फीड आरो लाइभ</string>
+    <string name="f_sub_short_drama">सर्ट ड्रामानि एपिसड</string>
+    <string name="f_sub_live_calls">दा बांसिनै लाइभ कल आरो चेट</string>
+    <string name="f_sub_audio_rooms">दा बांसिनै लाइभ अडिअ रुम</string>
+</resources>

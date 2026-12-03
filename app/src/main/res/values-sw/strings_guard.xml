@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">Kuzuia programu</string>
+    <string name="guard_body">Hufunga programu nzima bila Ufikivu, ili programu za benki na UPI ziendelee kufanya kazi. Haiwezi kuficha Reels wala Shorts.</string>
+    <string name="guard_step_usage">Ruhusu ufikiaji wa matumizi</string>
+    <string name="guard_step_overlay">Ruhusu kuonyesha juu ya programu zingine</string>
+    <string name="guard_on">Imewashwa. Programu zilizozuiwa hubaki zimefungwa, hata Ufikivu ukiwa umezimwa.</string>
+    <string name="guard_standby">Iko tayari. Huchukua nafasi kila Ufikivu unapokuwa umezimwa.</string>
+    <string name="guard_disclosure_title">Ufikiaji wa matumizi</string>
+    <string name="guard_disclosure_body">FeedBlock Lite hukagua ni programu ipi iliyofunguliwa sasa hivi, ili kufunga zile ulizozuia. Haihifadhi historia ya programu zako, na hakuna kinachotoka kwenye simu yako.\n\nKwenye skrini inayofuata, tafuta FeedBlock Lite na uiruhusu.</string>
+    <string name="guard_continue">Endelea</string>
+    <string name="guard_blocked_title">%1$s imezuiwa</string>
+    <string name="guard_blocked_body">Ulichagua programu hii ibaki imefungwa.</string>
+    <string name="guard_go_home">Nenda kwenye skrini ya kwanza</string>
+    <string name="guard_channel">Kuzuia programu</string>
+    <string name="guard_notification">Inaweka programu zilizozuiwa zikiwa zimefungwa</string>
+    <string name="guard_bank_hint">Programu za benki au UPI hazifunguki Ufikivu ukiwa umewashwa? Badala yake tumia Kuzuia programu hapa chini: hufunga programu nzima bila Ufikivu.</string>
+    <string name="guard_need_engine">Washa Ufikivu au Kuzuia programu kwanza.</string>
+</resources>

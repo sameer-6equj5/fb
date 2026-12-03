@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">सबै छान्नुहोस्</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">%1$d एप ब्लक गर्नुहोस्</item>
+        <item quantity="other">%1$d एपहरू ब्लक गर्नुहोस्</item>
+    </plurals>
+    <string name="custom_block_all">सबै एप ब्लक गर्नुहोस्</string>
+    <string name="custom_block_all_sub">कल र सन्देशबाहेक सबै बन्द हुन्छ</string>
+    <string name="custom_block_all_title">सबै एप ब्लक गर्ने?</string>
+    <string name="custom_block_all_body">हरेक एप खुल्नेबित्तिकै बन्द हुन्छ। कल, सन्देश, सेटिङ र किबोर्ड चलिरहन्छन्। तपाईं जुनसुकै बेला यहाँबाट यसलाई उल्टाउन सक्नुहुन्छ।</string>
+    <string name="custom_block_all_confirm">सबै ब्लक गर्नुहोस्</string>
+    <string name="custom_unblock_all">सबै अनब्लक गर्नुहोस्</string>
+    <string name="custom_unblock_all_title">सबै एप अनब्लक गर्ने?</string>
+    <string name="custom_unblock_all_body">यो सूचीका हरेक एप फेरि खुल्नेछन्, र “सबै एप ब्लक गर्नुहोस्” ले बन्द गरेका एपहरू पनि खुल्नेछन्।</string>
+</resources>

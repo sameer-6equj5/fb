@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">Siku 7 zilizopita</string>
+    <plurals name="stats_total">
+        <item quantity="one">Imesimamishwa mara %1$d</item>
+        <item quantity="other">Imesimamishwa mara %1$d</item>
+    </plurals>
+    <string name="stats_top">Zilizosimamishwa zaidi</string>
+    <string name="stats_monk">Hali ya mtawa: %1$s</string>
+    <string name="stats_empty">Hakuna kilichosimamishwa katika siku 7 zilizopita.</string>
+    <string name="stats_private">Huhifadhiwa kwenye simu hii pekee. Hazitumwi popote kamwe.</string>
+    <string name="stats_hide">Ficha</string>
+    <string name="stats_reset">Weka upya</string>
+    <string name="stats_hidden">Takwimu zimefichwa</string>
+    <string name="stats_show">Onyesha</string>
+    <string name="stats_reset_title">Ungependa kuweka upya takwimu?</string>
+    <string name="stats_reset_body">Hii hufuta hesabu zako na muda wa Hali ya mtawa. Vizuizi vyako hubaki kama vilivyo.</string>
+    <string name="stats_on_hidden">FeedBlock imewashwa</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_monk">Hali ya mtawa: simu na ujumbe pekee, kila programu nyingine hubaki imefungwa</string>
+    <string name="premium_feature_stats">Takwimu za kila wiki, zinazohifadhiwa kwenye simu yako pekee</string>
+</resources>

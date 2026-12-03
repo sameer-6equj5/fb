@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">मॉन्क मोड</string>
+    <string name="zen_sub">फगत कॉल अर मैसेज। बाकी हरेक ऐप बंद रैवै।</string>
+    <string name="zen_how_long">कित्ती देर खातर?</string>
+    <plurals name="zen_minutes">
+    <item quantity="one">%1$d मिनट</item>
+    <item quantity="other">%1$d मिनट</item>
+    </plurals>
+    <plurals name="zen_hours">
+    <item quantity="one">%1$d घंटो</item>
+    <item quantity="other">%1$d घंटा</item>
+    </plurals>
+    <string name="zen_until_off">जद तांई म्हैं बंद नीं करूं</string>
+    <string name="zen_start">मॉन्क मोड सरू करो</string>
+    <string name="zen_left">मॉन्क मोड · %1$s बाकी</string>
+    <string name="zen_on">मॉन्क मोड चालू है</string>
+    <string name="zen_end">मॉन्क मोड खतम करो</string>
+    <string name="zen_also_allow">इणां नै भी चालण दो</string>
+    <string name="zen_also_allow_hint">जियां Maps, कोई पेमेंट ऐप या पढ़ाई रो ऐप।</string>
+    <string name="zen_note">सेटिंग, होम स्क्रीन, कीबोर्ड अर इमरजेंसी कॉल हमेसा काम करै।</string>
+    <string name="zen_toast">मॉन्क मोड: अबार फगत कॉल अर मैसेज</string>
+</resources>

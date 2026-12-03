@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_description_v2">FeedBlock ले तपाईंले छानेका एपहरूमा स्क्रिनको लेआउट पढ्छ, ताकि सुझाव फिडहरू लुकाउन र Shorts तथा Reels बन्द गर्न सकोस्, र तपाईं स्क्रोल गर्नुको सट्टा आफूलाई चाहिएको कुरा खोज्नुहोस्। यसले पढेको कुरा कहिल्यै राखिँदैन वा कतै पठाइँदैन।</string>
+    <string name="disclosure_body_v2">FeedBlock ले यहाँ सूचीमा भएका एपहरूमा स्क्रिनको लेआउट, जस्तै कुन ट्याब खुला छ, पढ्न Android को Accessibility सेवा प्रयोग गर्छ, ताकि फिड लुकाउन र Shorts तथा Reels बन्द गर्न सकोस्।\n\nतपाईंको स्क्रिनमा यसले पढेको कुरा कहिल्यै राखिँदैन वा कतै पठाइँदैन। निःशुल्क संस्करणमा विज्ञापन देखिन्छन्, जसले इन्टरनेट र तपाईंको डिभाइसको विज्ञापन ID प्रयोग गर्छन्। Premium मा विज्ञापन हुँदैन। स्क्रिन क्याप्चरहरू तपाईंले सुरु गरेपछि मात्र सेभ हुन्छन्, र तपाईंले सेयर गरेमा मात्र फोनबाट बाहिर जान्छन्।</string>
+    <string name="footer_v2">तपाईंको स्क्रिनमा FeedBlock ले देखेको कुरा कहिल्यै तपाईंको फोनबाट बाहिर जाँदैन।</string>
+    <string name="ad_privacy">विज्ञापन गोपनीयता विकल्पहरू</string>
+
+    <string name="section_premium">Premium</string>
+    <string name="section_games">गेमहरू</string>
+    <string name="section_shopping">किनमेल र खाना</string>
+    <string name="f_shop_home_sub">सुझाव गरिएका सामानहरू लुकाउँछ। खोज, कार्ट र अर्डरहरू अझै चल्छन्</string>
+    <string name="f_food_home_sub">सुझाव गरिएका परिकार र अफरहरू लुकाउँछ। खोज र अर्डरहरू अझै चल्छन्</string>
+    <string name="premium_title">FeedBlock Premium</string>
+    <string name="premium_pitch">कमजोर दिनमा पनि ध्यान केन्द्रित राख्नुहोस्।</string>
+    <string name="premium_feature_strict">कडा मोड: कमजोर क्षणमा पनि ब्लकहरू अफ गर्न मिल्दैन</string>
+    <string name="premium_feature_exam">परीक्षा मोड: पढ्ने समयमा गेम र स्ट्रिमिङ लक, साथै परीक्षाको काउन्टडाउन</string>
+    <string name="premium_feature_no_ads">विज्ञापन छैन</string>
+    <string name="premium_go">Premium लिनुहोस्</string>
+    <string name="premium_active">Premium सक्रिय छ</string>
+    <string name="premium_unavailable">FeedBlock Google Play बाट इन्स्टल गरेपछि मात्र खरिद गर्न मिल्छ।</string>
+    <string name="premium_yearly">वार्षिक</string>
+    <string name="premium_monthly">मासिक</string>
+    <string name="premium_lifetime">आजीवन</string>
+    <string name="premium_tester">टेस्टर बिल्ड: Premium अनलक गर्नुहोस्</string>
+    <string name="premium_needed">Premium को भाग</string>
+    <string name="cancel">रद्द गर्नुहोस्</string>
+    <string name="ok">ठिक छ</string>
+
+    <string name="strict_title">कडा मोड</string>
+    <string name="strict_sub">ब्लक थप्न मिल्छ, हटाउन मिल्दैन</string>
+    <string name="strict_confirm_title">कडा मोड अन गर्ने?</string>
+    <string name="strict_confirm_body">कडा मोड अन हुँदा तपाईं ब्लकहरू अफ गर्न वा परीक्षा मोड बदल्न सक्नुहुन्न, र यसलाई अफ गर्न 2 मिनेट पर्खनुपर्छ।\n\nयो FeedBlock भित्र मात्र काम गर्छ: Android का आफ्नै Accessibility सेटिङहरू तपाईंकै नियन्त्रणमा रहन्छन्।</string>
+    <string name="strict_turn_on">अन गर्नुहोस्</string>
+    <string name="strict_request_off">कडा मोड अफ गर्नुहोस्</string>
+    <string name="strict_waiting">एकछिन सास फेर्नुहोस्। तपाईं यसलाई %1$d:%2$02d पछि अफ गर्न सक्नुहुन्छ।</string>
+    <string name="strict_ready">कडा मोड अफ गर्न यो टाइप गर्नुहोस्: %1$s</string>
+    <string name="strict_phrase">म ध्यान गुमाउनेछु</string>
+    <string name="strict_confirm_off">अफ गर्नुहोस्</string>
+    <string name="strict_keep">अन नै राख्नुहोस्</string>
+    <string name="strict_locked">कडा मोडले लक गरेको</string>
+
+    <string name="exam_title">परीक्षा मोड</string>
+    <string name="exam_sub">पढ्ने समय, ध्यान भड्काउने कुरा लक</string>
+    <string name="exam_name_hint">परीक्षाको नाम, जस्तै SSC CGL</string>
+    <string name="exam_date">परीक्षाको मिति</string>
+    <string name="exam_date_pick">मिति छान्नुहोस्</string>
+    <string name="exam_hours">पढ्ने समय</string>
+    <string name="exam_days">दिनहरू</string>
+    <string name="exam_block_also">पढ्ने समयमा यी पनि ब्लक गर्नुहोस्</string>
+    <string name="exam_group_social">सोसल एपहरू</string>
+    <string name="exam_group_short_video">छोटो भिडियो र ड्रामा एपहरू</string>
+    <string name="exam_group_streaming">स्ट्रिमिङ एपहरू</string>
+    <string name="exam_group_games">गेमहरू</string>
+    <string name="exam_note">पढ्ने समयमा सबै फिड ब्लक रहन्छन्। लेक्चरका लागि YouTube खुला रहन्छ।</string>
+    <string name="exam_study_now">%1$s सम्म पढ्ने समय</string>
+    <string name="exam_day">आज परीक्षाको दिन। तपाईं सक्नुहुन्छ!</string>
+    <plurals name="exam_countdown">
+        <item quantity="one">%2$s: %1$d दिन बाँकी</item>
+        <item quantity="other">%2$s: %1$d दिन बाँकी</item>
+    </plurals>
+    <string name="exam_your_exam">तपाईंको परीक्षा</string>
+</resources>

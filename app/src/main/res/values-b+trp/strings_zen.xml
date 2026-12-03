@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Monk mode</string>
+    <string name="zen_sub">Call tei message sudu. Kubun app jotto close tongo.</string>
+    <string name="zen_how_long">Bwswk jora-ni bagwi?</string>
+    <plurals name="zen_minutes">
+    <item quantity="one">%1$d minit</item>
+    <item quantity="other">%1$d minit</item>
+    </plurals>
+    <plurals name="zen_hours">
+    <item quantity="one">%1$d ghonta</item>
+    <item quantity="other">%1$d ghonta</item>
+    </plurals>
+    <string name="zen_until_off">Ang off khwlaiya simi</string>
+    <string name="zen_start">Monk mode chengdi</string>
+    <string name="zen_left">Monk mode · %1$s tongo</string>
+    <string name="zen_on">Monk mode on tongo</string>
+    <string name="zen_end">Monk mode paidi</string>
+    <string name="zen_also_allow">O-rokno-bo allow khwlaidi</string>
+    <string name="zen_also_allow_hint">Jeman Maps, payment app eba porimani app.</string>
+    <string name="zen_note">Settings, home screen, keyboard tei emergency call jotto jora-no samung tango.</string>
+    <string name="zen_toast">Monk mode: tabuk call tei message sudu</string>
+</resources>

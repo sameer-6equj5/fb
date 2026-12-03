@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Монашески режим</string>
+    <string name="zen_sub">Само обаждания и съобщения. Всички други приложения остават затворени.</string>
+    <string name="zen_how_long">За колко време?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d минута</item>
+        <item quantity="other">%1$d минути</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d час</item>
+        <item quantity="other">%1$d часа</item>
+    </plurals>
+    <string name="zen_until_off">Докато не го изключа</string>
+    <string name="zen_start">Започни монашески режим</string>
+    <string name="zen_left">Монашески режим · остават %1$s</string>
+    <string name="zen_on">Монашеският режим е включен</string>
+    <string name="zen_end">Прекрати монашеския режим</string>
+    <string name="zen_also_allow">Разреши също</string>
+    <string name="zen_also_allow_hint">Например Карти, приложение за плащания или приложение за учене.</string>
+    <string name="zen_note">Настройките, началният екран, клавиатурата и спешните обаждания работят винаги.</string>
+    <string name="zen_toast">Монашески режим: в момента само обаждания и съобщения</string>
+</resources>

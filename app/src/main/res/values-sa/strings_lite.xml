@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lite-only lines derived from this language's existing translations (no new translation). -->
+<resources>
+    <string name="lite_keepalive_title">FeedBlock Lite सक्रियं रक्षतु</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite सक्रियम् अस्ति</string>
+    <string name="lite_strict_confirm_body">यावत् कठोर-विधा सक्रिया अस्ति, तावत् भवान् अवरोधान् निष्क्रियान् कर्तुं परीक्षा-विधां परिवर्तयितुं वा न शक्नोति, तां निष्क्रियां कर्तुं च 2 निमेषाणां प्रतीक्षा आवश्यकी।</string>
+</resources>

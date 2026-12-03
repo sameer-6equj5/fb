@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">గత 7 రోజులు</string>
+    <plurals name="stats_total">
+        <item quantity="one">%1$d సారి ఆపబడింది</item>
+        <item quantity="other">%1$d సార్లు ఆపబడింది</item>
+    </plurals>
+    <string name="stats_top">ఎక్కువగా ఆపబడినవి</string>
+    <string name="stats_monk">మాంక్ మోడ్: %1$s</string>
+    <string name="stats_empty">గత 7 రోజుల్లో ఏదీ ఆపబడలేదు.</string>
+    <string name="stats_private">ఈ ఫోన్‌లో మాత్రమే ఉంటుంది. ఎప్పుడూ ఎక్కడికీ పంపబడదు.</string>
+    <string name="stats_hide">దాచండి</string>
+    <string name="stats_reset">రీసెట్ చేయండి</string>
+    <string name="stats_hidden">గణాంకాలు దాచబడ్డాయి</string>
+    <string name="stats_show">చూపండి</string>
+    <string name="stats_reset_title">గణాంకాలను రీసెట్ చేయాలా?</string>
+    <string name="stats_reset_body">ఇది మీ లెక్కలను, మాంక్ మోడ్ సమయాన్ని తొలగిస్తుంది. మీ బ్లాక్‌లు ఉన్నట్టే ఉంటాయి.</string>
+    <string name="stats_on_hidden">FeedBlock ఆన్‌లో ఉంది</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">వారపు గణాంకాలు, మీ ఫోన్‌లో మాత్రమే</string>
+    <string name="premium_feature_monk">మాంక్ మోడ్: కాల్స్, మెసేజ్‌లు మాత్రమే, మిగతా యాప్‌లన్నీ మూసి ఉంటాయి</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">全選</string>
+    <plurals name="custom_block_n">
+        <item quantity="other">封鎖 %1$d 個應用程式</item>
+    </plurals>
+    <string name="custom_block_all">封鎖所有應用程式</string>
+    <string name="custom_block_all_sub">除了通話和訊息，其他全部關閉</string>
+    <string name="custom_block_all_title">要封鎖所有應用程式嗎？</string>
+    <string name="custom_block_all_body">每個應用程式一開啟就會關閉。通話、訊息、設定和鍵盤仍可正常使用。你隨時可以在這裡復原。</string>
+    <string name="custom_block_all_confirm">全部封鎖</string>
+    <string name="custom_unblock_all">全部解除封鎖</string>
+    <string name="custom_unblock_all_title">要解除封鎖所有應用程式嗎？</string>
+    <string name="custom_unblock_all_body">這份清單中的所有應用程式都能再次開啟，被「封鎖所有應用程式」關閉的應用程式也一樣。</string>
+</resources>

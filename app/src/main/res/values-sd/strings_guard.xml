@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">ايپ بلاڪنگ</string>
+    <string name="guard_body">Accessibility کان سواءِ پوريون ايپس بند ڪري ٿو، ته جيئن بئنڪ ۽ UPI ايپس هلنديون رهن. اهو Reels يا Shorts لڪائي نٿو سگهي.</string>
+    <string name="guard_step_usage">Usage access جي اجازت ڏيو</string>
+    <string name="guard_step_overlay">Display over other apps جي اجازت ڏيو</string>
+    <string name="guard_on">آن آهي. Accessibility آف هجڻ تي به بلاڪ ٿيل ايپس بند رهن ٿيون.</string>
+    <string name="guard_standby">تيار آهي. جڏهن به Accessibility آف ٿئي، اهو ڪم سنڀالي ٿو.</string>
+    <string name="guard_disclosure_title">Usage access</string>
+    <string name="guard_disclosure_body">توهان جون بلاڪ ڪيل ايپس بند ڪرڻ لاءِ FeedBlock Lite ڏسي ٿو ته هن وقت ڪهڙي ايپ کليل آهي. اهو توهان جي ايپ هسٽري نٿو رکي، ۽ ڪجهه به توهان جي فون کان ٻاهر نٿو وڃي.\n\nايندڙ اسڪرين تي FeedBlock Lite ڳوليو ۽ ان کي اجازت ڏيو.</string>
+    <string name="guard_continue">جاري رکو</string>
+    <string name="guard_blocked_title">%1$s بلاڪ آهي</string>
+    <string name="guard_blocked_body">توهان هن ايپ کي بند رکڻ چونڊيو آهي.</string>
+    <string name="guard_go_home">هوم اسڪرين تي وڃو</string>
+    <string name="guard_channel">ايپ بلاڪنگ</string>
+    <string name="guard_notification">بلاڪ ٿيل ايپس بند رکيون پيون وڃن</string>
+    <string name="guard_bank_hint">Accessibility آن هجڻ تي بئنڪ يا UPI ايپس نٿيون کلن؟ ان جي بدران هيٺ ايپ بلاڪنگ استعمال ڪريو: اهو Accessibility کان سواءِ پوريون ايپس بند ڪري ٿو.</string>
+    <string name="guard_need_engine">پهريان Accessibility يا ايپ بلاڪنگ آن ڪريو.</string>
+</resources>

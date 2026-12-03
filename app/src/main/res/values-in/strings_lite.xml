@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">Biarkan aplikasi pengganggu tetap tertutup.</string>
+    <string name="lite_setup_title">Dua langkah untuk memulai</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="other">aplikasi dihentikan hari ini</item>
+    </plurals>
+    <string name="lite_keepalive_title">Biarkan FeedBlock Lite tetap berjalan</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite aktif</string>
+    <string name="lite_strict_confirm_body">Selama mode ketat aktif, Anda tidak bisa mematikan blokir atau mengubah mode ujian, dan untuk menonaktifkannya Anda harus menunggu 2 menit.\n\nIni hanya berlaku di dalam FeedBlock Lite: setelan Android tetap dalam kendali Anda.</string>
+</resources>

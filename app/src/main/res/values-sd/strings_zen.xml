@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">مونڪ موڊ</string>
+    <string name="zen_sub">رڳو ڪالون ۽ پيغام. ٻيون سڀ ايپس بند رهن ٿيون.</string>
+    <string name="zen_how_long">ڪيتري وقت لاءِ؟</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d منٽ</item>
+        <item quantity="other">%1$d منٽ</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d ڪلاڪ</item>
+        <item quantity="other">%1$d ڪلاڪ</item>
+    </plurals>
+    <string name="zen_until_off">جيستائين مان بند نه ڪريان</string>
+    <string name="zen_start">مونڪ موڊ شروع ڪريو</string>
+    <string name="zen_left">مونڪ موڊ · %1$s باقي</string>
+    <string name="zen_on">مونڪ موڊ آن آهي</string>
+    <string name="zen_end">مونڪ موڊ بند ڪريو</string>
+    <string name="zen_also_allow">انهن کي به اجازت ڏيو</string>
+    <string name="zen_also_allow_hint">مثال طور Maps، ادائگي واري ايپ يا پڙهائي واري ايپ.</string>
+    <string name="zen_note">سيٽنگون، هوم اسڪرين، ڪي بورڊ ۽ ايمرجنسي ڪالون هميشه ڪم ڪن ٿيون.</string>
+    <string name="zen_toast">مونڪ موڊ: هاڻي رڳو ڪالون ۽ پيغام</string>
+</resources>

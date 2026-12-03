@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Status සහ Updates</string>
+    <string name="f_status_sub">සම්බන්ධතාවල Status සහ චැනල සඟවයි. චැට් සහ ඇමතුම් තවමත් ක්‍රියා කරයි</string>
+    <string name="shortcut_chats">චැට්</string>
+    <string name="section_custom">ඔබේ යෙදුම්</string>
+    <string name="custom_intro">වෙනත් ඕනෑම යෙදුමක් සම්පූර්ණයෙන්ම අවහිර කරන්න. එය විවෘත වූ සැණින් වැසේ.</string>
+    <string name="custom_add">යෙදුමක් එක් කරන්න</string>
+    <string name="custom_search">යෙදුම් සොයන්න</string>
+    <string name="custom_blocked_sub">සම්පූර්ණයෙන්ම අවහිර කළා</string>
+    <string name="custom_remove">ඉවත් කරන්න</string>
+    <string name="custom_none_left">එක් කිරීමට වෙනත් යෙදුම් නැත.</string>
+    <string name="custom_note">සැකසීම්, දුරකථන යෙදුම සහ මුල් තිරය අවහිර කළ නොහැක, එබැවින් ඔබ කිසිවිටෙක පිටත හිර නොවේ.</string>
+</resources>

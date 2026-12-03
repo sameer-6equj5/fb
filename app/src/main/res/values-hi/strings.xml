@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tagline">खोजें, स्क्रॉल नहीं।</string>
+    <string name="status_on">चालू</string>
+    <string name="status_off">बंद</string>
+    <plurals name="blocked_today">
+        <item quantity="one">फ़ीड आज ब्लॉक हुई</item>
+        <item quantity="other">फ़ीड आज ब्लॉक हुईं</item>
+    </plurals>
+    <string name="setup_title">शुरू करने के लिए बस एक कदम</string>
+    <string name="setup_body">अगली स्क्रीन पर FeedBlock ढूंढें और उसे चालू करें।</string>
+    <string name="turn_on">चालू करें</string>
+    <string name="help_show">स्विच धूसर (ग्रे) है?</string>
+    <string name="help_hide">मदद छिपाएं</string>
+    <string name="help_restricted">Play Store के बाहर से इंस्टॉल किए गए ऐप्स के लिए Android इसे रोक देता है। अनुमति देने के लिए:\n1. नीचे ऐप की जानकारी खोलें पर टैप करें\n2. ⋮ (ऊपर दाईं ओर) → पाबंदी वाली सेटिंग की अनुमति दें पर टैप करें\n3. वापस आकर चालू करें पर टैप करें</string>
+    <string name="open_app_info">ऐप की जानकारी खोलें</string>
+    <string name="disclosure_title">FeedBlock कैसे काम करता है</string>
+    <string name="agree_continue">सहमत हूं और आगे बढ़ें</string>
+    <string name="not_now">अभी नहीं</string>
+
+    <string name="section_social">सोशल और वीडियो</string>
+    <string name="section_short_video">शॉर्ट वीडियो और ड्रामा ऐप्स</string>
+    <string name="section_streaming">स्ट्रीमिंग</string>
+    <string name="section_tips">काम की बिल्ट-इन सेटिंग</string>
+    <string name="section_tools">ब्लॉकिंग बेहतर बनाएं</string>
+    <string name="row_blocked">ब्लॉक है</string>
+    <string name="row_whole_app_blocked">पूरा ऐप ब्लॉक है</string>
+    <string name="row_nothing_blocked">कुछ भी ब्लॉक नहीं</string>
+    <string name="expand">बड़ा करें</string>
+    <string name="collapse">छोटा करें</string>
+
+    <string name="tip_youtube_history">वीडियो देखने का इतिहास बंद करें (YouTube में आप → YouTube में आपका डेटा)। इसके बाद YouTube होम पर वीडियो सुझाना बंद कर देता है।</string>
+    <string name="tip_youtube_autoplay">वीडियो प्लेयर में ऑटोप्ले बंद करें, ताकि अगला वीडियो अपने-आप शुरू न हो।</string>
+    <string name="tip_instagram_following">Instagram लोगो → फ़ॉलोइंग पर टैप करें। इससे सिर्फ़ वही अकाउंट दिखेंगे जिन्हें आप फ़ॉलो करते हैं, कोई सुझाव नहीं।</string>
+    <string name="tip_netflix_autoplay">प्रोफ़ाइल → प्लेबैक सेटिंग: प्रीव्यू और अगले एपिसोड का ऑटोप्ले बंद करें।</string>
+
+    <string name="capture_title">कुछ ब्लॉक नहीं हुआ?</string>
+    <string name="capture_body">3 मिनट तक स्क्रीन के लेआउट सेव करता है, ताकि नियम जोड़ा जा सके। नाम जैसे छोटे लेबल सेव हो सकते हैं। जब तक आप “शेयर करें” पर टैप न करें, कुछ भी आपके फ़ोन से बाहर नहीं जाता।</string>
+    <string name="capture_running">कैप्चर हो रहा है · %1$d:%2$02d बाकी। ऐप और वे स्क्रीन खोलें जिन्हें ब्लॉक होना चाहिए।</string>
+    <string name="capture_start">3 मिनट का कैप्चर शुरू करें</string>
+    <string name="capture_stop">रोकें</string>
+    <string name="capture_share">%1$d शेयर करें</string>
+    <string name="capture_delete">कैप्चर मिटाएं</string>
+    <string name="capture_share_title">कैप्चर शेयर करें</string>
+    <string name="capture_subject">FeedBlock स्क्रीन कैप्चर</string>
+
+    <string name="cover_title">%1$s छिपा दिया गया</string>
+    <string name="cover_body">जिसकी ज़रूरत है वह खोजें।</string>
+    <string name="cover_leave">%1$s से बाहर निकलें</string>
+    <string name="toast_blocked">%1$s ब्लॉक किया गया</string>
+    <string name="toast_shortcut_missing">%1$s नहीं मिला। ऐप का अपना बटन इस्तेमाल करें।</string>
+
+    <string name="shortcut_search_in">%1$s में खोजें</string>
+    <string name="shortcut_search">खोजें</string>
+    <string name="shortcut_subscriptions">सदस्यताएं</string>
+    <string name="shortcut_messages">मैसेज</string>
+    <string name="shortcut_my_netflix">My Netflix</string>
+
+    <string name="f_whole_app">पूरा ऐप ब्लॉक करें</string>
+    <string name="f_whole_app_sub">%1$s बिल्कुल नहीं खुलेगा</string>
+    <string name="f_tiktok_whole_sub">TikTok में सब कुछ फ़ीड ही है, इसलिए यह पूरा ब्लॉक है</string>
+    <string name="f_shorts">Shorts</string>
+    <string name="f_shorts_sub">कभी न खत्म होने वाली वर्टिकल वीडियो फ़ीड</string>
+    <string name="f_home_suggestions">होम के सुझाव</string>
+    <string name="f_yt_home_sub">होम फ़ीड छिपाता है। खोज और सदस्यताएं काम करती रहेंगी</string>
+    <string name="f_reels">Reels</string>
+    <string name="f_ig_reels_sub">दोस्तों के DM में भेजे गए Reels अब भी खुलेंगे</string>
+    <string name="f_home_feed">होम फ़ीड</string>
+    <string name="f_ig_home_sub">सुझाई गई पोस्ट छिपाता है। मैसेज और खोज काम करते रहेंगे</string>
+    <string name="f_explore">Explore</string>
+    <string name="f_ig_explore_sub">ग्रिड छिपाता है। खोज काम करती रहेगी</string>
+    <string name="f_reels_video">Reels और वीडियो</string>
+    <string name="f_fb_reels_sub">छोटे वीडियो और वीडियो टैब</string>
+    <string name="f_news_feed">News Feed</string>
+    <string name="f_fb_home_sub">फ़ीड छिपाता है। खोज काम करती रहेगी</string>
+    <string name="f_spotlight">Spotlight</string>
+    <string name="f_spotlight_sub">चैट और कैमरा काम करते रहेंगे</string>
+    <string name="f_clips">Clips</string>
+    <string name="f_clips_sub">वर्टिकल छोटे वीडियो वाला टैब</string>
+    <string name="f_nf_home_sub">पंक्तियां छिपाता है। खोज और My Netflix काम करते रहेंगे</string>
+    <string name="f_sub_short_dramas_videos">छोटे वीडियो और ड्रामा</string>
+    <string name="f_sub_video_feed_live">वीडियो फ़ीड और लाइव</string>
+    <string name="f_sub_short_drama">छोटे ड्रामा एपिसोड</string>
+    <string name="f_sub_live_calls">अब ज़्यादातर लाइव कॉल और चैट</string>
+    <string name="f_sub_audio_rooms">अब ज़्यादातर लाइव ऑडियो रूम</string>
+</resources>

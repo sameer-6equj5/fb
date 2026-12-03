@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Status او Updates</string>
+    <string name="f_status_sub">د اړیکو Status او چینلونه پټوي. چټونه او زنګونه لا هم کار کوي</string>
+    <string name="shortcut_chats">چټونه</string>
+    <string name="section_custom">ستاسو اپونه</string>
+    <string name="custom_intro">هر بل اپ بشپړ بلاک کړئ. دا د پرانیستلو سره سم تړل کېږي.</string>
+    <string name="custom_add">یو اپ ورزیات کړئ</string>
+    <string name="custom_search">اپونه ولټوئ</string>
+    <string name="custom_blocked_sub">بشپړ بلاک شوی</string>
+    <string name="custom_remove">لرې کړئ</string>
+    <string name="custom_none_left">د ورزیاتولو لپاره نور اپونه نشته.</string>
+    <string name="custom_note">تنظیمات، د تلیفون اپ او اصلي سکرین نه شي بلاک کېدای، نو تلیفون مو هېڅکله پر تاسو نه قفلېږي.</string>
+</resources>

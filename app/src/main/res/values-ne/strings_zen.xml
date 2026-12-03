@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">मोंक मोड</string>
+    <string name="zen_sub">कल र सन्देश मात्र। अरू सबै एप बन्द रहन्छन्।</string>
+    <string name="zen_how_long">कति समयका लागि?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d मिनेट</item>
+        <item quantity="other">%1$d मिनेट</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d घण्टा</item>
+        <item quantity="other">%1$d घण्टा</item>
+    </plurals>
+    <string name="zen_until_off">मैले अफ नगरेसम्म</string>
+    <string name="zen_start">मोंक मोड सुरु गर्नुहोस्</string>
+    <string name="zen_left">मोंक मोड · %1$s बाँकी</string>
+    <string name="zen_on">मोंक मोड अन छ</string>
+    <string name="zen_end">मोंक मोड अफ गर्नुहोस्</string>
+    <string name="zen_also_allow">यिनलाई पनि अनुमति दिनुहोस्</string>
+    <string name="zen_also_allow_hint">जस्तै Maps, भुक्तानी एप वा पढाइको एप।</string>
+    <string name="zen_note">सेटिङ, होम स्क्रिन, किबोर्ड र आपतकालीन कल सधैं चल्छन्।</string>
+    <string name="zen_toast">मोंक मोड: अहिले कल र सन्देश मात्र</string>
+</resources>

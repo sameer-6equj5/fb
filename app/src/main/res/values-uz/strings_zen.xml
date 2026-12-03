@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Rohib rejimi</string>
+    <string name="zen_sub">Faqat qoʻngʻiroqlar va xabarlar. Qolgan barcha ilovalar yopiq turadi.</string>
+    <string name="zen_how_long">Qancha vaqtga?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d daqiqa</item>
+        <item quantity="other">%1$d daqiqa</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d soat</item>
+        <item quantity="other">%1$d soat</item>
+    </plurals>
+    <string name="zen_until_off">Oʻzim oʻchirgunimcha</string>
+    <string name="zen_start">Rohib rejimini boshlash</string>
+    <string name="zen_left">Rohib rejimi · %1$s qoldi</string>
+    <string name="zen_on">Rohib rejimi yoniq</string>
+    <string name="zen_end">Rohib rejimini tugatish</string>
+    <string name="zen_also_allow">Bularga ham ruxsat berish</string>
+    <string name="zen_also_allow_hint">Masalan, Xaritalar, toʻlov ilovasi yoki oʻqish ilovasi.</string>
+    <string name="zen_note">Sozlamalar, bosh ekran, klaviatura va favqulodda qoʻngʻiroqlar doim ishlaydi.</string>
+    <string name="zen_toast">Rohib rejimi: hozir faqat qoʻngʻiroqlar va xabarlar</string>
+</resources>

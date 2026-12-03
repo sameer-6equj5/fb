@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">Poslednjih 7 dana</string>
+    <plurals name="stats_total">
+        <item quantity="one">Zaustavljeno %1$d put</item>
+        <item quantity="few">Zaustavljeno %1$d puta</item>
+        <item quantity="other">Zaustavljeno %1$d puta</item>
+    </plurals>
+    <string name="stats_top">Najčešće zaustavljeno</string>
+    <string name="stats_monk">Monaški režim: %1$s</string>
+    <string name="stats_empty">Ništa nije zaustavljeno u poslednjih 7 dana.</string>
+    <string name="stats_private">Čuva se samo na ovom telefonu. Nikada se nikuda ne šalje.</string>
+    <string name="stats_hide">Sakrij</string>
+    <string name="stats_reset">Resetuj</string>
+    <string name="stats_hidden">Statistika je sakrivena</string>
+    <string name="stats_show">Prikaži</string>
+    <string name="stats_reset_title">Resetovati statistiku?</string>
+    <string name="stats_reset_body">Ovo briše tvoje brojače i vreme u monaškom režimu. Tvoje blokade ostaju kakve jesu.</string>
+    <string name="stats_on_hidden">FeedBlock je uključen</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_monk">Monaški režim: samo pozivi i poruke, sve ostale aplikacije ostaju zatvorene</string>
+    <string name="premium_feature_stats">Nedeljna statistika, čuva se samo na tvom telefonu</string>
+</resources>

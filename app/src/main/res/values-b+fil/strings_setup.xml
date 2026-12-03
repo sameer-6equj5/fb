@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">Ayaw bumukas ng bank o UPI app?</string>
+    <string name="guard_done">Tapos na</string>
+    <string name="keepalive_title">Panatilihing tumatakbo ang FeedBlock</string>
+    <string name="keepalive_battery">Payagang tumakbo sa background</string>
+    <string name="keepalive_autostart">Payagan ang Auto-start</string>
+</resources>

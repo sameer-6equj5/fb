@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">Ṣé áàpù báǹkì tàbí UPI kò ṣí?</string>
+    <string name="guard_done">Ó ti parí</string>
+    <string name="keepalive_title">Jẹ́ kí FeedBlock máa ṣiṣẹ́</string>
+    <string name="keepalive_battery">Gbà á láàyè láti ṣiṣẹ́ lẹ́yìn ìran</string>
+    <string name="keepalive_autostart">Gba ìbẹ̀rẹ̀ aládàáṣe láàyè</string>
+</resources>

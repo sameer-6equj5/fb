@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="try_open">آزما کر دیکھیں: %1$s کھولیں</string>
+    <string name="capture_link">کچھ بلاک نہیں ہوا؟</string>
+</resources>

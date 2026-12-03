@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">Pag-block ng app</string>
+    <string name="guard_body">Isinasara ang buong app nang walang Accessibility, kaya gumagana pa rin ang mga bank at UPI app. Hindi nito kayang itago ang Reels o Shorts.</string>
+    <string name="guard_step_usage">Payagan ang access sa paggamit</string>
+    <string name="guard_step_overlay">Payagang ipakita sa ibabaw ng ibang app</string>
+    <string name="guard_on">Naka-on. Sarado pa rin ang mga naka-block na app, kahit naka-off ang Accessibility.</string>
+    <string name="guard_standby">Handa na. Ito ang hahalili tuwing naka-off ang Accessibility.</string>
+    <string name="guard_disclosure_title">Access sa paggamit</string>
+    <string name="guard_disclosure_body">Tinitingnan ng FeedBlock Lite kung aling app ang bukas ngayon, para isara ang mga na-block mo. Hindi nito sine-save ang history ng mga app mo, at walang umaalis sa phone mo.\n\nSa susunod na screen, hanapin ang FeedBlock Lite at payagan ito.</string>
+    <string name="guard_continue">Magpatuloy</string>
+    <string name="guard_blocked_title">Naka-block ang %1$s</string>
+    <string name="guard_blocked_body">Pinili mong panatilihing sarado ang app na ito.</string>
+    <string name="guard_go_home">Pumunta sa home screen</string>
+    <string name="guard_channel">Pag-block ng app</string>
+    <string name="guard_notification">Pinapanatiling sarado ang mga naka-block na app</string>
+    <string name="guard_bank_hint">Ayaw bumukas ng mga bank o UPI app habang naka-on ang Accessibility? Gamitin na lang ang Pag-block ng app sa ibaba: isinasara nito ang buong app nang walang Accessibility.</string>
+    <string name="guard_need_engine">I-on muna ang Accessibility o ang Pag-block ng app.</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">気が散るアプリは閉じたままに。</string>
+    <string name="lite_setup_title">始めるのに必要なのは 2 ステップだけ</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="other">今日閉じたアプリ</item>
+    </plurals>
+    <string name="lite_keepalive_title">FeedBlock Lite を動かし続ける</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite はオンです</string>
+    <string name="lite_strict_confirm_body">厳格モードがオンの間は、ブロックをオフにしたり試験モードを変更したりできません。オフにするには 2 分間待つ必要があります。\n\nこれは FeedBlock Lite 内だけの制限です。Android の設定は引き続き自分で管理できます。</string>
+</resources>

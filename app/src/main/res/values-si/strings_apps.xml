@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">සියල්ල තෝරන්න</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">යෙදුම් %1$dක් අවහිර කරන්න</item>
+        <item quantity="other">යෙදුම් %1$dක් අවහිර කරන්න</item>
+    </plurals>
+    <string name="custom_block_all">සියලු යෙදුම් අවහිර කරන්න</string>
+    <string name="custom_block_all_sub">ඇමතුම් සහ කෙටි පණිවිඩ හැර සියල්ල වැසේ</string>
+    <string name="custom_block_all_title">සියලු යෙදුම් අවහිර කරන්නද?</string>
+    <string name="custom_block_all_body">සෑම යෙදුමක්ම විවෘත වූ සැණින් වැසේ. ඇමතුම්, පණිවිඩ, සැකසීම් සහ යතුරුපුවරුව දිගටම ක්‍රියා කරයි. ඔබට ඕනෑම වේලාවක මෙතැනින් මෙය අහෝසි කළ හැක.</string>
+    <string name="custom_block_all_confirm">සියල්ල අවහිර කරන්න</string>
+    <string name="custom_unblock_all">සියල්ලේ අවහිරය ඉවත් කරන්න</string>
+    <string name="custom_unblock_all_title">සියලු යෙදුම්වල අවහිරය ඉවත් කරන්නද?</string>
+    <string name="custom_unblock_all_body">මෙම ලැයිස්තුවේ සෑම යෙදුමක්ම නැවත විවෘත වේ; “සියලු යෙදුම් අවහිර කරන්න” මගින් අක්‍රිය කළ යෙදුම්ද එසේම වේ.</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Status da Updates</string>
+    <string name="f_status_sub">Yana ɓoye Status na abokan hulɗa da tashoshi. Hira da kira suna aiki har yanzu</string>
+    <string name="shortcut_chats">Hira</string>
+    <string name="section_custom">Manhajojinku</string>
+    <string name="custom_intro">Ku toshe kowace manhaja gaba ɗaya. Tana rufewa da zarar ta buɗe.</string>
+    <string name="custom_add">Ƙara manhaja</string>
+    <string name="custom_search">Bincika manhajoji</string>
+    <string name="custom_blocked_sub">An toshe gaba ɗaya</string>
+    <string name="custom_remove">Cire</string>
+    <string name="custom_none_left">Babu sauran manhajojin da za a ƙara.</string>
+    <string name="custom_note">Ba za a iya toshe Settings, manhajar waya da allon gida ba, don haka ba za a taɓa kulle ku a waje ba.</string>
+</resources>

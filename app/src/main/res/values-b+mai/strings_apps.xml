@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">सभ चुनू</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">%1$d एप ब्लॉक करू</item>
+        <item quantity="other">%1$d एप ब्लॉक करू</item>
+    </plurals>
+    <string name="custom_block_all">सभ एप ब्लॉक करू</string>
+    <string name="custom_block_all_sub">कॉल आ संदेश छोड़ि सभ किछु बन्द भऽ जाइत अछि</string>
+    <string name="custom_block_all_title">सभ एप ब्लॉक करू?</string>
+    <string name="custom_block_all_body">सभ एप खुजिते बन्द भऽ जाइत अछि। कॉल, संदेश, सेटिंग्स आ कीबोर्ड एखनो चलैत अछि। अहाँ कखनो एतय सँ एकरा पहिने जकाँ कऽ सकैत छी।</string>
+    <string name="custom_block_all_confirm">सभ ब्लॉक करू</string>
+    <string name="custom_unblock_all">सभ अनब्लॉक करू</string>
+    <string name="custom_unblock_all_title">सभ एप अनब्लॉक करू?</string>
+    <string name="custom_unblock_all_body">एहि सूचीक सभ एप फेर सँ खुजत, आ “सभ एप ब्लॉक करू” सँ बन्द कएल गेल एप सेहो खुजत।</string>
+</resources>

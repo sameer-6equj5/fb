@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">僧侣模式</string>
+    <string name="zen_sub">只能使用通话和消息，其他应用都会保持关闭。</string>
+    <string name="zen_how_long">持续多久？</string>
+    <plurals name="zen_minutes">
+        <item quantity="other">%1$d 分钟</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="other">%1$d 小时</item>
+    </plurals>
+    <string name="zen_until_off">直到我手动关闭</string>
+    <string name="zen_start">开启僧侣模式</string>
+    <string name="zen_left">僧侣模式 · 还剩 %1$s</string>
+    <string name="zen_on">僧侣模式已开启</string>
+    <string name="zen_end">结束僧侣模式</string>
+    <string name="zen_also_allow">另外允许</string>
+    <string name="zen_also_allow_hint">例如地图、支付应用或学习应用。</string>
+    <string name="zen_note">设置、主屏幕、键盘和紧急呼叫始终可用。</string>
+    <string name="zen_toast">僧侣模式：现在只能使用通话和消息</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Mūka režīms</string>
+    <string name="zen_sub">Tikai zvani un ziņas. Visas pārējās lietotnes paliek aizvērtas.</string>
+    <string name="zen_how_long">Uz cik ilgu laiku?</string>
+    <plurals name="zen_minutes">
+        <item quantity="zero">%1$d minūšu</item>
+        <item quantity="one">%1$d minūte</item>
+        <item quantity="other">%1$d minūtes</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="zero">%1$d stundu</item>
+        <item quantity="one">%1$d stunda</item>
+        <item quantity="other">%1$d stundas</item>
+    </plurals>
+    <string name="zen_until_off">Līdz es to izslēdzu</string>
+    <string name="zen_start">Sākt mūka režīmu</string>
+    <string name="zen_left">Mūka režīms · atlicis: %1$s</string>
+    <string name="zen_on">Mūka režīms ir ieslēgts</string>
+    <string name="zen_end">Beigt mūka režīmu</string>
+    <string name="zen_also_allow">Atļaut arī</string>
+    <string name="zen_also_allow_hint">Piemēram, kartes, maksājumu lietotni vai mācību lietotni.</string>
+    <string name="zen_note">Iestatījumi, sākuma ekrāns, tastatūra un ārkārtas zvani darbojas vienmēr.</string>
+    <string name="zen_toast">Mūka režīms: šobrīd tikai zvani un ziņas</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">Mantenha fechados os apps que distraem.</string>
+    <string name="lite_setup_title">Só dois passos para começar</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="one">app fechado hoje</item>
+        <item quantity="many">apps fechados hoje</item>
+        <item quantity="other">apps fechados hoje</item>
+    </plurals>
+    <string name="lite_keepalive_title">Manter o FeedBlock Lite ativo</string>
+    <string name="lite_stats_on_hidden">O FeedBlock Lite está ativado</string>
+    <string name="lite_strict_confirm_body">Com o modo rígido ativado, você não pode desativar bloqueios nem mudar o modo prova, e para desativá-lo é preciso esperar 2 minutos.\n\nEle funciona só dentro do FeedBlock Lite: as configurações do Android continuam sob seu controle.</string>
+</resources>

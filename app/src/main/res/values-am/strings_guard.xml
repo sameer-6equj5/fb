@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">መተግበሪያ ማገድ</string>
+    <string name="guard_body">የባንክ እና የUPI መተግበሪያዎች መስራታቸውን እንዲቀጥሉ፣ ያለ ተደራሽነት ሙሉ መተግበሪያዎችን ይዘጋል። Reels ወይም Shortsን መደበቅ አይችልም።</string>
+    <string name="guard_step_usage">የአጠቃቀም መዳረሻን ፍቀድ</string>
+    <string name="guard_step_overlay">በሌሎች መተግበሪያዎች ላይ ማሳየትን ፍቀድ</string>
+    <string name="guard_on">በርቷል። ተደራሽነት ቢጠፋም የታገዱ መተግበሪያዎች እንደተዘጉ ይቆያሉ።</string>
+    <string name="guard_standby">ዝግጁ። ተደራሽነት በጠፋ ቁጥር ስራውን ይረከባል።</string>
+    <string name="guard_disclosure_title">የአጠቃቀም መዳረሻ</string>
+    <string name="guard_disclosure_body">FeedBlock ያገዷቸውን መተግበሪያዎች ለመዝጋት፣ አሁን የትኛው መተግበሪያ እንደተከፈተ ይፈትሻል። የመተግበሪያ ታሪክዎን አያስቀምጥም፣ ምንም ነገርም ከስልክዎ አይወጣም።\n\nበሚቀጥለው ማያ ገጽ ላይ FeedBlockን ፈልገው ይፍቀዱለት።</string>
+    <string name="guard_continue">ቀጥል</string>
+    <string name="guard_blocked_title">%1$s ታግዷል</string>
+    <string name="guard_blocked_body">ይህ መተግበሪያ እንደተዘጋ እንዲቆይ መርጠዋል።</string>
+    <string name="guard_go_home">ወደ መነሻ ማያ ገጽ ሂድ</string>
+    <string name="guard_channel">መተግበሪያ ማገድ</string>
+    <string name="guard_notification">የታገዱ መተግበሪያዎችን እንደተዘጉ በማቆየት ላይ</string>
+    <string name="guard_bank_hint">ተደራሽነት በርቶ እያለ የባንክ ወይም የUPI መተግበሪያዎች አይከፈቱም? በምትኩ ከታች ያለውን «መተግበሪያ ማገድ» ይጠቀሙ፦ ያለ ተደራሽነት ሙሉ መተግበሪያዎችን ይዘጋል።</string>
+    <string name="guard_need_engine">መጀመሪያ ተደራሽነትን ወይም «መተግበሪያ ማገድ»ን ያብሩ።</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">ሁኔታ እና ዝማኔዎች</string>
+    <string name="f_status_sub">የእውቂያዎችን ሁኔታዎች እና ቻናሎችን ይደብቃል። ውይይቶች እና ጥሪዎች አሁንም ይሰራሉ</string>
+    <string name="shortcut_chats">ውይይቶች</string>
+    <string name="section_custom">የእርስዎ መተግበሪያዎች</string>
+    <string name="custom_intro">ሌላ ማንኛውንም መተግበሪያ ሙሉ በሙሉ ያግዱ። እንደተከፈተ ወዲያውኑ ይዘጋል።</string>
+    <string name="custom_add">መተግበሪያ አክል</string>
+    <string name="custom_search">መተግበሪያዎችን ፈልግ</string>
+    <string name="custom_blocked_sub">ሙሉ በሙሉ ታግዷል</string>
+    <string name="custom_remove">አስወግድ</string>
+    <string name="custom_none_left">የሚታከሉ ሌሎች መተግበሪያዎች የሉም።</string>
+    <string name="custom_note">ቅንብሮች፣ የስልክ መተግበሪያው እና የመነሻ ማያ ገጹ ሊታገዱ አይችሉም፤ ስለዚህ በጭራሽ ተቆልፎብዎት አይቀሩም።</string>
+</resources>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_description_v2">FeedBlock چھُ تِمن ایپن منٛز سکرینن ہُنٛد لےآؤٹ پران یِم تۄہۍ ژارِو، یُتھ یہِ تجویز فیڈ چھُپٲوِ تہٕ Shorts تہٕ Reels بند کرِ، تہٕ تۄہۍ سکرول کرنہٕ بجاے سُہ ژھانڈِو یُس تۄہیہِ ضروٗرت چھُ۔ یہِ یُس کینٛہہ پران چھُ، سُہ چھُنہٕ زانٛہہ محفوظ کرنہٕ یِوان تہٕ نہٕ کُنہِ سوزنہٕ یِوان۔</string>
+    <string name="disclosure_body_v2">FeedBlock چھُ Android ہُنٛد Accessibility سروس استعمال کران، یُتھ یہِ یتھ لِسٹہِ منٛز دِنہٕ آمٕتیٚن ایپن ہٕنزن سکرینن ہُنٛد لےآؤٹ پٔرِ، مثلاً کُس ٹیب چھُ مُژرِتھ، تہٕ فیڈ چھُپٲوِتھ Shorts تہٕ Reels بند کٔرِتھ ہیٚکہِ۔\n\nتۄہٕنٛدِس سکرینس پیٚٹھ یُس کینٛہہ یہِ پران چھُ، سُہ چھُنہٕ زانٛہہ محفوظ کرنہٕ یِوان تہٕ نہٕ کُنہِ سوزنہٕ یِوان۔ مُفت ورژنس منٛز چھِ اشتہار ہاونہٕ یِوان، یِم انٹرنیٹ تہٕ تۄہٕنٛدِ ڈیوائسٕچ اشتہاری ID استعمال چھِ کران۔ Premium منٛز چھُنہٕ کانٛہہ اشتہار۔ سکرین کیپچر چھِ صرف تیلہِ محفوظ گژھان ییلہِ تۄہۍ پانہٕ شروع کٔرِو، تہٕ تۄہٕنٛدِ فونہٕ نیبر چھِ صرف تیلہِ گژھان ییلہِ تۄہۍ تِم شیئر کٔرِو۔</string>
+    <string name="footer_v2">تۄہٕنٛدِس سکرینس پیٚٹھ یُس کینٛہہ FeedBlock وُچھان چھُ، سُہ چھُنہٕ زانٛہہ تۄہٕنٛدِ فونہٕ نیبر گژھان۔</string>
+    <string name="ad_privacy">اشتہارن ہٕنز پرائیویسی چوائس</string>
+
+    <string name="section_premium">Premium</string>
+    <string name="section_games">گیمز</string>
+    <string name="section_shopping">شاپنگ تہٕ کھیٚن</string>
+    <string name="f_shop_home_sub">تجویز کرنہٕ آمٕتۍ پراڈکٹ چھُ چھُپاوان۔ ژھانڈُن، کارٹ تہٕ آرڈر چھِ وۄنۍ تہِ کٲم کران</string>
+    <string name="f_food_home_sub">تجویز کرنہٕ آمٕتۍ کھیٚن تہٕ آفر چھُ چھُپاوان۔ ژھانڈُن تہٕ آرڈر چھِ وۄنۍ تہِ کٲم کران</string>
+    <string name="premium_title">FeedBlock Premium</string>
+    <string name="premium_pitch">کمزور دۄہن منٛز تہِ تھٲوِو پنُن دھیان قٲیم۔</string>
+    <string name="premium_feature_strict">سخت موڈ: کمزور لمحس منٛز تہِ ہیٚکن نہٕ بلاک بند کرنہٕ یِتھ</string>
+    <string name="premium_feature_exam">امتحان موڈ: پرنٕکۍ گٲنٹہٕ، گیمز تہٕ سٹریمنگ لاک، تہٕ امتحانٕچ اُلٹی گِنتی</string>
+    <string name="premium_feature_no_ads">کانٛہہ اشتہار نہٕ</string>
+    <string name="premium_go">Premium ہیٚیِو</string>
+    <string name="premium_active">Premium چھُ ایکٹِو</string>
+    <string name="premium_unavailable">خریداری چھےٚ تیلہِ ممکن ییلہِ FeedBlock Google Play پیٚٹھٕ انسٹال آسہِ کرنہٕ آمُت۔</string>
+    <string name="premium_yearly">سالانہ</string>
+    <string name="premium_monthly">ماہانہ</string>
+    <string name="premium_lifetime">تاحیات</string>
+    <string name="premium_tester">ٹیسٹر بِلڈ: Premium اَن لاک کٔرِو</string>
+    <string name="premium_needed">Premium ہُنٛد حصہٕ</string>
+    <string name="cancel">منسوخ کٔرِو</string>
+    <string name="ok">ٹھیک</string>
+
+    <string name="strict_title">سخت موڈ</string>
+    <string name="strict_sub">بلاک ہیٚکن جوڑنہٕ یِتھ، مگر ہٹاونہٕ نہٕ</string>
+    <string name="strict_confirm_title">سخت موڈ آن کٔرِو؟</string>
+    <string name="strict_confirm_body">ییلہِ تام سخت موڈ آن چھُ، تۄہۍ ہیٚکِو نہٕ بلاک بند کٔرِتھ یا امتحان موڈ بدلٲوِتھ، تہٕ اتھ بند کرنہٕ خٲطرٕ پَزِ 2 منٹ انتظار کرُن۔\n\nیہِ چھُ صرف FeedBlock اندر کٲم کران: Android ہٕنز پنٕنۍ Accessibility سیٹنگز روزن تۄہٕنٛدِس اختیارس منٛز۔</string>
+    <string name="strict_turn_on">آن کٔرِو</string>
+    <string name="strict_request_off">سخت موڈ بند کٔرِو</string>
+    <string name="strict_waiting">ذرا دَم ہیٚیِو۔ تۄہۍ ہیٚکِو اتھ %1$d:%2$02d پتہٕ بند کٔرِتھ۔</string>
+    <string name="strict_ready">سخت موڈ بند کرنہٕ خٲطرٕ ٹائپ کٔرِو: %1$s</string>
+    <string name="strict_phrase">میون دھیان گژھِ</string>
+    <string name="strict_confirm_off">بند کٔرِو</string>
+    <string name="strict_keep">آن تھٲوِو</string>
+    <string name="strict_locked">سخت موڈٕ کِنۍ لاک</string>
+
+    <string name="exam_title">امتحان موڈ</string>
+    <string name="exam_sub">پرنٕکۍ گٲنٹہٕ، دھیان ہٹاون وٲلۍ چیز لاک</string>
+    <string name="exam_name_hint">امتحانُک ناو، مثلاً SSC CGL</string>
+    <string name="exam_date">امتحانٕچ تٲریخ</string>
+    <string name="exam_date_pick">تٲریخ ژارِو</string>
+    <string name="exam_hours">پرنٕکۍ گٲنٹہٕ</string>
+    <string name="exam_days">دۄہ</string>
+    <string name="exam_block_also">پرنٕکیٚن گٲنٹن دوران کٔرِو یِم تہِ بلاک</string>
+    <string name="exam_group_social">سوشل ایپ</string>
+    <string name="exam_group_short_video">شارٹ ویڈیو تہٕ ڈرامہ ایپ</string>
+    <string name="exam_group_streaming">سٹریمنگ ایپ</string>
+    <string name="exam_group_games">گیمز</string>
+    <string name="exam_note">پرنٕکیٚن گٲنٹن دوران چھُ پرٛتھ فیڈ بلاک روزان۔ لیکچرن خٲطرٕ چھُ YouTube مُژرِتھ روزان۔</string>
+    <string name="exam_study_now">%1$s تام پرنُک وقت</string>
+    <string name="exam_day">اَز چھُ امتحان۔ تۄہۍ ہیٚکِو یہِ کٔرِتھ!</string>
+    <plurals name="exam_countdown">
+        <item quantity="one">%2$s تام %1$d دۄہ باقی</item>
+        <item quantity="other">%2$s تام %1$d دۄہ باقی</item>
+    </plurals>
+    <string name="exam_your_exam">تۄہٕنٛدِس امتحانس</string>
+</resources>

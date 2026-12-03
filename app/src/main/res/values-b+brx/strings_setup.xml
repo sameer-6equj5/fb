@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">बेंक एबा UPI एपआ खेवजाया?</string>
+    <string name="guard_done">जोबबाय</string>
+    <string name="keepalive_title">FeedBlock खौ सलायनो दोन</string>
+    <string name="keepalive_battery">बेकग्राउन्डआव सलायनो गनायथि हो</string>
+    <string name="keepalive_autostart">Auto-start नि गनायथि हो</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">Chalgʻituvchi ilovalarni yopiq tuting.</string>
+    <string name="lite_setup_title">Boshlash uchun ikki qadam</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="one">ilova bugun toʻxtatildi</item>
+        <item quantity="other">ilova bugun toʻxtatildi</item>
+    </plurals>
+    <string name="lite_keepalive_title">FeedBlock Lite toʻxtamay ishlasin</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite yoniq</string>
+    <string name="lite_strict_confirm_body">Qatʼiy rejim yoniq paytda bloklarni oʻchira olmaysiz va imtihon rejimini oʻzgartira olmaysiz, uni oʻchirish uchun esa 2 daqiqa kutish kerak.\n\nU faqat FeedBlock Lite ichida ishlaydi: Android’ning oʻz sozlamalari sizning nazoratingizda qoladi.</string>
+</resources>

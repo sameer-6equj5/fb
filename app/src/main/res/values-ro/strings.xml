@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tagline">Caută, nu derula.</string>
+    <string name="status_on">Activat</string>
+    <string name="status_off">Dezactivat</string>
+    <plurals name="blocked_today">
+        <item quantity="one">feed blocat azi</item>
+        <item quantity="few">feeduri blocate azi</item>
+        <item quantity="other">de feeduri blocate azi</item>
+    </plurals>
+    <string name="setup_title">Un singur pas până la start</string>
+    <string name="setup_body">Pe ecranul următor, găsește FeedBlock și activează-l.</string>
+    <string name="turn_on">Activează</string>
+    <string name="help_show">Comutatorul e inactiv?</string>
+    <string name="help_hide">Ascunde ajutorul</string>
+    <string name="help_restricted">Android blochează asta pentru aplicațiile instalate din afara Play Store. Pentru a permite:\n1. Atinge Deschide Informații aplicație mai jos\n2. Atinge ⋮ (dreapta sus) → Permite setările restricționate\n3. Revino și atinge Activează</string>
+    <string name="open_app_info">Deschide Informații aplicație</string>
+    <string name="disclosure_title">Cum funcționează FeedBlock</string>
+    <string name="agree_continue">Accept și continui</string>
+    <string name="not_now">Nu acum</string>
+
+    <string name="section_social">Rețele sociale și video</string>
+    <string name="section_short_video">Aplicații de clipuri și seriale scurte</string>
+    <string name="section_streaming">Streaming</string>
+    <string name="section_tips">Setări integrate care ajută</string>
+    <string name="section_tools">Îmbunătățește blocarea</string>
+    <string name="row_blocked">Blocat</string>
+    <string name="row_whole_app_blocked">Aplicație blocată complet</string>
+    <string name="row_nothing_blocked">Nimic blocat</string>
+    <string name="expand">Extinde</string>
+    <string name="collapse">Restrânge</string>
+
+    <string name="tip_youtube_history">Dezactivează istoricul vizionărilor (Tu → Datele tale din YouTube). Apoi YouTube nu mai sugerează videoclipuri pe Pagina principală.</string>
+    <string name="tip_youtube_autoplay">Dezactivează Redarea automată în player, ca următorul videoclip să nu pornească singur.</string>
+    <string name="tip_instagram_following">Atinge sigla Instagram → Urmăriți ca să vezi doar conturile pe care le urmărești, fără sugestii.</string>
+    <string name="tip_netflix_autoplay">Profil → Setări de redare: dezactivează redarea automată a previzualizărilor și a episodului următor.</string>
+
+    <string name="capture_title">Ceva nu e blocat?</string>
+    <string name="capture_body">Salvează timp de 3 minute aspectul ecranelor, ca să se poată adăuga o regulă. Etichetele scurte, cum ar fi numele, pot fi salvate. Nimic nu iese de pe telefon dacă nu atingi Distribuie.</string>
+    <string name="capture_running">Captură în curs · %1$d:%2$02d rămase. Deschide aplicația și ecranele care ar trebui blocate.</string>
+    <string name="capture_start">Pornește captura de 3 min</string>
+    <string name="capture_stop">Oprește</string>
+    <string name="capture_share">Distribuie %1$d</string>
+    <string name="capture_delete">Șterge capturile</string>
+    <string name="capture_share_title">Distribuie capturile</string>
+    <string name="capture_subject">Capturi de ecran FeedBlock</string>
+
+    <string name="cover_title">Am ascuns %1$s</string>
+    <string name="cover_body">Caută ce ai nevoie.</string>
+    <string name="cover_leave">Ieși din %1$s</string>
+    <string name="toast_blocked">Am blocat %1$s</string>
+    <string name="toast_shortcut_missing">Nu am găsit %1$s. Folosește butonul aplicației.</string>
+
+    <string name="shortcut_search_in">Caută în %1$s</string>
+    <string name="shortcut_search">Caută</string>
+    <string name="shortcut_subscriptions">Abonamente</string>
+    <string name="shortcut_messages">Mesaje</string>
+    <string name="shortcut_my_netflix">My Netflix</string>
+
+    <string name="f_whole_app">Blochează toată aplicația</string>
+    <string name="f_whole_app_sub">Nu poți deschide deloc %1$s</string>
+    <string name="f_tiktok_whole_sub">TikTok e numai feed, așa că e blocat complet</string>
+    <string name="f_shorts">Shorts</string>
+    <string name="f_shorts_sub">Feedul nesfârșit de videoclipuri verticale</string>
+    <string name="f_home_suggestions">Sugestii pe Pagina principală</string>
+    <string name="f_yt_home_sub">Ascunde feedul de pe Pagina principală. Căutarea și abonamentele funcționează în continuare</string>
+    <string name="f_reels">Reels</string>
+    <string name="f_ig_reels_sub">Reels primite de la prieteni în mesaje se deschid în continuare</string>
+    <string name="f_home_feed">Feedul principal</string>
+    <string name="f_ig_home_sub">Ascunde postările sugerate. Mesajele și căutarea funcționează în continuare</string>
+    <string name="f_explore">Explorează</string>
+    <string name="f_ig_explore_sub">Ascunde grila. Căutarea funcționează în continuare</string>
+    <string name="f_reels_video">Reels și Video</string>
+    <string name="f_fb_reels_sub">Clipuri scurte și fila Video</string>
+    <string name="f_news_feed">Flux de știri</string>
+    <string name="f_fb_home_sub">Ascunde feedul. Căutarea funcționează în continuare</string>
+    <string name="f_spotlight">Spotlight</string>
+    <string name="f_spotlight_sub">Conversațiile și camera funcționează în continuare</string>
+    <string name="f_clips">Clips</string>
+    <string name="f_clips_sub">Fila cu clipuri scurte verticale</string>
+    <string name="f_nf_home_sub">Ascunde rândurile. Căutarea și My Netflix funcționează în continuare</string>
+    <string name="f_sub_short_dramas_videos">Clipuri scurte și seriale</string>
+    <string name="f_sub_video_feed_live">Feed video și live</string>
+    <string name="f_sub_short_drama">Episoade de seriale scurte</string>
+    <string name="f_sub_live_calls">Acum mai ales apeluri live și chat</string>
+    <string name="f_sub_audio_rooms">Acum mai ales camere audio live</string>
+</resources>

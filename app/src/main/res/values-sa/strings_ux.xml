@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="try_open">परीक्षताम्: %1$s उद्घाटयतु</string>
+    <string name="capture_link">किमपि न अवरुद्धं वा?</string>
+</resources>

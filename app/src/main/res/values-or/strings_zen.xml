@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">ମଙ୍କ ମୋଡ</string>
+    <string name="zen_sub">କେବଳ କଲ ଓ ମେସେଜ। ଅନ୍ୟ ସବୁ ଆପ ବନ୍ଦ ରହିବ।</string>
+    <string name="zen_how_long">କେତେ ସମୟ ପାଇଁ?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d ମିନିଟ</item>
+        <item quantity="other">%1$d ମିନିଟ</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d ଘଣ୍ଟା</item>
+        <item quantity="other">%1$d ଘଣ୍ଟା</item>
+    </plurals>
+    <string name="zen_until_off">ମୁଁ ବନ୍ଦ ନକରିବା ପର୍ଯ୍ୟନ୍ତ</string>
+    <string name="zen_start">ମଙ୍କ ମୋଡ ଆରମ୍ଭ କରନ୍ତୁ</string>
+    <string name="zen_left">ମଙ୍କ ମୋଡ · %1$s ବାକି</string>
+    <string name="zen_on">ମଙ୍କ ମୋଡ ଚାଲୁ ଅଛି</string>
+    <string name="zen_end">ମଙ୍କ ମୋଡ ବନ୍ଦ କରନ୍ତୁ</string>
+    <string name="zen_also_allow">ଏଗୁଡ଼ିକୁ ମଧ୍ୟ ଅନୁମତି ଦିଅନ୍ତୁ</string>
+    <string name="zen_also_allow_hint">ଯେପରି Maps, ପେମେଣ୍ଟ ଆପ କିମ୍ବା ପଢ଼ା ଆପ।</string>
+    <string name="zen_note">ସେଟିଂସ, ହୋମ ସ୍କ୍ରିନ, କୀବୋର୍ଡ ଓ ଜରୁରୀକାଳୀନ କଲ ସବୁବେଳେ କାମ କରେ।</string>
+    <string name="zen_toast">ମଙ୍କ ମୋଡ: ଏବେ କେବଳ କଲ ଓ ମେସେଜ</string>
+</resources>

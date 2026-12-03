@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tagline">ڳوليو، اسڪرول نه ڪريو.</string>
+    <string name="status_on">آن</string>
+    <string name="status_off">آف</string>
+    <plurals name="blocked_today">
+        <item quantity="one">فيڊ اڄ بلاڪ ٿي</item>
+        <item quantity="other">فيڊز اڄ بلاڪ ٿيون</item>
+    </plurals>
+    <string name="setup_title">شروع ڪرڻ لاءِ بس هڪ قدم</string>
+    <string name="setup_body">ايندڙ اسڪرين تي FeedBlock ڳوليو ۽ ان کي آن ڪريو.</string>
+    <string name="turn_on">آن ڪريو</string>
+    <string name="help_show">سوئچ گري ٿي ويو آهي؟</string>
+    <string name="help_hide">مدد لڪايو</string>
+    <string name="help_restricted">Play Store کان ٻاهران انسٽال ٿيل ايپس لاءِ Android هي روڪي ٿو. اجازت ڏيڻ لاءِ:\n1. هيٺ “ايپ جي معلومات کوليو” تي ٽيپ ڪريو\n2. ⋮ (مٿي ساڄي پاسي) → “Allow restricted settings” تي ٽيپ ڪريو\n3. واپس اچي “آن ڪريو” تي ٽيپ ڪريو</string>
+    <string name="open_app_info">ايپ جي معلومات کوليو</string>
+    <string name="disclosure_title">FeedBlock ڪيئن ڪم ڪري ٿو</string>
+    <string name="agree_continue">متفق آهيان ۽ جاري رکو</string>
+    <string name="not_now">هاڻي نه</string>
+
+    <string name="section_social">سوشل ۽ وڊيو</string>
+    <string name="section_short_video">شارٽ وڊيو ۽ ڊراما ايپس</string>
+    <string name="section_streaming">اسٽريمنگ</string>
+    <string name="section_tips">ايپس جون پنهنجون مددگار سيٽنگون</string>
+    <string name="section_tools">بلاڪنگ بهتر ڪريو</string>
+    <string name="row_blocked">بلاڪ ٿيل</string>
+    <string name="row_whole_app_blocked">سڄي ايپ بلاڪ ٿيل</string>
+    <string name="row_nothing_blocked">ڪجهه به بلاڪ ناهي</string>
+    <string name="expand">وڌايو</string>
+    <string name="collapse">سميٽيو</string>
+
+    <string name="tip_youtube_history">ڏسڻ جي هسٽري بند ڪريو (YouTube ۾ You → Your data). پوءِ YouTube Home تي وڊيوز تجويز ڪرڻ بند ڪري ٿو.</string>
+    <string name="tip_youtube_autoplay">وڊيو پليئر ۾ Autoplay بند ڪريو، ته جيئن ايندڙ وڊيو پاڻمرادو شروع نه ٿئي.</string>
+    <string name="tip_instagram_following">Instagram لوگو → Following تي ٽيپ ڪريو ته جيئن بنا ڪنهن تجويز جي رڳو اهي اڪائونٽس ڏسو جن کي توهان فالو ڪريو ٿا.</string>
+    <string name="tip_netflix_autoplay">Profile → Playback settings: پريويوز ۽ ايندڙ قسط جو آٽو پلي بند ڪريو.</string>
+
+    <string name="capture_title">ڪجهه بلاڪ نه ٿيو؟</string>
+    <string name="capture_body">3 منٽن تائين اسڪرين لي آئوٽ محفوظ ڪري ٿو، ته جيئن اصول شامل ڪري سگهجي. نالن جهڙا ننڍا ليبل محفوظ ٿي سگهن ٿا. جيستائين توهان “شيئر” تي ٽيپ نه ڪريو، ڪجهه به توهان جي فون کان ٻاهر نٿو وڃي.</string>
+    <string name="capture_running">ڪيپچر جاري آهي · %1$d:%2$02d باقي. ايپ ۽ اهي اسڪرينون کوليو جيڪي بلاڪ ٿيڻ گهرجن.</string>
+    <string name="capture_start">3 منٽن جو ڪيپچر شروع ڪريو</string>
+    <string name="capture_stop">روڪيو</string>
+    <string name="capture_share">%1$d شيئر ڪريو</string>
+    <string name="capture_delete">ڪيپچر ڊليٽ ڪريو</string>
+    <string name="capture_share_title">ڪيپچر شيئر ڪريو</string>
+    <string name="capture_subject">FeedBlock اسڪرين ڪيپچر</string>
+
+    <string name="cover_title">%1$s لڪايل آهي</string>
+    <string name="cover_body">اهو ڳوليو جيڪو توهان کي گهرجي.</string>
+    <string name="cover_leave">%1$s مان نڪرو</string>
+    <string name="toast_blocked">%1$s بلاڪ ڪيو ويو</string>
+    <string name="toast_shortcut_missing">%1$s نه مليو. ايپ جو پنهنجو بٽڻ استعمال ڪريو.</string>
+
+    <string name="shortcut_search_in">%1$s ۾ ڳوليو</string>
+    <string name="shortcut_search">ڳولا</string>
+    <string name="shortcut_subscriptions">Subscriptions</string>
+    <string name="shortcut_messages">پيغام</string>
+    <string name="shortcut_my_netflix">My Netflix</string>
+
+    <string name="f_whole_app">سڄي ايپ بلاڪ ڪريو</string>
+    <string name="f_whole_app_sub">%1$s کولي ئي نٿو سگهجي</string>
+    <string name="f_tiktok_whole_sub">TikTok سڄي فيڊ ئي آهي، تنهنڪري اهو مڪمل طور بلاڪ آهي</string>
+    <string name="f_shorts">Shorts</string>
+    <string name="f_shorts_sub">ڪڏهن نه ختم ٿيندڙ عمودي وڊيو فيڊ</string>
+    <string name="f_home_suggestions">Home جون تجويزون</string>
+    <string name="f_yt_home_sub">Home فيڊ لڪائي ٿو. ڳولا ۽ Subscriptions اڃا به ڪم ڪن ٿا</string>
+    <string name="f_reels">Reels</string>
+    <string name="f_ig_reels_sub">دوستن پاران DMs ۾ موڪليل Reels اڃا به کلن ٿيون</string>
+    <string name="f_home_feed">Home فيڊ</string>
+    <string name="f_ig_home_sub">تجويز ڪيل پوسٽون لڪائي ٿو. پيغام ۽ ڳولا اڃا به ڪم ڪن ٿا</string>
+    <string name="f_explore">Explore</string>
+    <string name="f_ig_explore_sub">گرڊ لڪائي ٿو. ڳولا اڃا به ڪم ڪري ٿي</string>
+    <string name="f_reels_video">Reels ۽ وڊيو</string>
+    <string name="f_fb_reels_sub">شارٽ وڊيوز ۽ وڊيو ٽيب</string>
+    <string name="f_news_feed">News Feed</string>
+    <string name="f_fb_home_sub">فيڊ لڪائي ٿو. ڳولا اڃا به ڪم ڪري ٿي</string>
+    <string name="f_spotlight">Spotlight</string>
+    <string name="f_spotlight_sub">چيٽس ۽ ڪئميرا اڃا به ڪم ڪن ٿا</string>
+    <string name="f_clips">Clips</string>
+    <string name="f_clips_sub">عمودي شارٽ وڊيو ٽيب</string>
+    <string name="f_nf_home_sub">قطارون لڪائي ٿو. ڳولا ۽ My Netflix اڃا به ڪم ڪن ٿا</string>
+    <string name="f_sub_short_dramas_videos">شارٽ وڊيوز ۽ ڊراما</string>
+    <string name="f_sub_video_feed_live">وڊيو فيڊ ۽ لائيو</string>
+    <string name="f_sub_short_drama">شارٽ ڊراما جون قسطون</string>
+    <string name="f_sub_live_calls">هاڻي گهڻو ڪري لائيو ڪالون ۽ چيٽ</string>
+    <string name="f_sub_audio_rooms">هاڻي گهڻو ڪري لائيو آڊيو رومز</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Velg alle</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">Blokker %1$d app</item>
+        <item quantity="other">Blokker %1$d apper</item>
+    </plurals>
+    <string name="custom_block_all">Blokker alle apper</string>
+    <string name="custom_block_all_sub">Alt lukkes unntatt anrop og SMS</string>
+    <string name="custom_block_all_title">Vil du blokkere alle apper?</string>
+    <string name="custom_block_all_body">Alle apper lukkes når de åpnes. Anrop, meldinger, Innstillinger og tastaturet fortsetter å fungere. Du kan når som helst angre dette her.</string>
+    <string name="custom_block_all_confirm">Blokker alle</string>
+    <string name="custom_unblock_all">Fjern alle blokkeringer</string>
+    <string name="custom_unblock_all_title">Vil du fjerne blokkeringen av alle apper?</string>
+    <string name="custom_unblock_all_body">Alle appene i denne listen kan åpnes igjen, og det kan også appene som Blokker alle apper slo av.</string>
+</resources>

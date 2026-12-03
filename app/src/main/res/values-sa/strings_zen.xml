@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">मुनि-विधा</string>
+    <string name="zen_sub">केवलं कॉल् सन्देशाः च। अन्यानि सर्वाणि एप्स् पिहितानि तिष्ठन्ति।</string>
+    <string name="zen_how_long">कियत्कालं यावत्?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d निमेषः</item>
+        <item quantity="other">%1$d निमेषाः</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d होरा</item>
+        <item quantity="other">%1$d होराः</item>
+    </plurals>
+    <string name="zen_until_off">यावत् अहं निष्क्रियां न करोमि</string>
+    <string name="zen_start">मुनि-विधाम् आरभताम्</string>
+    <string name="zen_left">मुनि-विधा · %1$s शेषम्</string>
+    <string name="zen_on">मुनि-विधा सक्रिया अस्ति</string>
+    <string name="zen_end">मुनि-विधां समापयतु</string>
+    <string name="zen_also_allow">एतानि अपि अनुमन्यताम्</string>
+    <string name="zen_also_allow_hint">यथा Maps, पेमेण्ट्-एप् अध्ययन-एप् वा।</string>
+    <string name="zen_note">समायोजनानि, गृहपटलं, कुञ्जीपटलम् आपत्कालीन-कॉल् च सर्वदा कार्यं कुर्वन्ति।</string>
+    <string name="zen_toast">मुनि-विधा: इदानीं केवलं कॉल् सन्देशाः च</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="try_open">사용해 보기: %1$s 열기</string>
+    <string name="capture_link">차단되지 않는 게 있나요?</string>
+</resources>

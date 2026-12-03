@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">सगळा चुणो</string>
+    <plurals name="custom_block_n">
+    <item quantity="one">%1$d ऐप ब्लॉक करो</item>
+    <item quantity="other">%1$d ऐप ब्लॉक करो</item>
+    </plurals>
+    <string name="custom_block_all">सगळा ऐप ब्लॉक करो</string>
+    <string name="custom_block_all_sub">कॉल अर मैसेज नै छोड़नै सगळो कीं बंद हो जावै</string>
+    <string name="custom_block_all_title">सगळा ऐप ब्लॉक करो?</string>
+    <string name="custom_block_all_body">हरेक ऐप खुलतां ई बंद हो जावै। कॉल, मैसेज, सेटिंग अर कीबोर्ड काम करता रैसी। थे अठै सूं कदैई भी इणनै पाछो बदल सको हो।</string>
+    <string name="custom_block_all_confirm">सगळा ब्लॉक करो</string>
+    <string name="custom_unblock_all">सगळा अनब्लॉक करो</string>
+    <string name="custom_unblock_all_title">सगळा ऐप अनब्लॉक करो?</string>
+    <string name="custom_unblock_all_body">इण लिस्ट रो हरेक ऐप फेरूं खुलसी, अर वै ऐप भी खुलसी जिकां नै “सगळा ऐप ब्लॉक करो” बंद कर्या हा।</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Chagua zote</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">Zuia programu %1$d</item>
+        <item quantity="other">Zuia programu %1$d</item>
+    </plurals>
+    <string name="custom_block_all">Zuia programu zote</string>
+    <string name="custom_block_all_sub">Kila kitu hufungwa isipokuwa simu na ujumbe mfupi</string>
+    <string name="custom_block_all_title">Ungependa kuzuia programu zote?</string>
+    <string name="custom_block_all_body">Kila programu hufungwa inapofunguliwa. Simu, ujumbe, Mipangilio na kibodi vinaendelea kufanya kazi. Unaweza kutendua hili hapa wakati wowote.</string>
+    <string name="custom_block_all_confirm">Zuia zote</string>
+    <string name="custom_unblock_all">Ondoa vizuizi vyote</string>
+    <string name="custom_unblock_all_title">Ungependa kuondoa vizuizi vya programu zote?</string>
+    <string name="custom_unblock_all_body">Kila programu kwenye orodha hii itafunguka tena, pamoja na programu ambazo Zuia programu zote ilizizima.</string>
+</resources>

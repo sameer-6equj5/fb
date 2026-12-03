@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">Kwanaki 7 da suka wuce</string>
+    <plurals name="stats_total">
+        <item quantity="one">An tsayar sau %1$d</item>
+        <item quantity="other">An tsayar sau %1$d</item>
+    </plurals>
+    <string name="stats_top">Mafi yawan tsayarwa</string>
+    <string name="stats_monk">Yanayin zuhudu: %1$s</string>
+    <string name="stats_empty">Ba a tsayar da komai ba a kwanaki 7 da suka wuce.</string>
+    <string name="stats_private">Ana ajiye su a wannan wayar kawai. Ba a taɓa aika su ko\'ina.</string>
+    <string name="stats_hide">Ɓoye</string>
+    <string name="stats_reset">Sake saiti</string>
+    <string name="stats_hidden">An ɓoye ƙididdiga</string>
+    <string name="stats_show">Nuna</string>
+    <string name="stats_reset_title">A sake saita ƙididdiga?</string>
+    <string name="stats_reset_body">Wannan zai goge ƙidayarku da lokacin Yanayin zuhudu. Toshewarku za ta kasance yadda take.</string>
+    <string name="stats_on_hidden">FeedBlock yana kunne</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_monk">Yanayin zuhudu: kira da saƙonni kawai, kowace manhaja kuma tana rufe</string>
+    <string name="premium_feature_stats">Ƙididdigar mako-mako, ana ajiye ta a wayarku kawai</string>
+</resources>

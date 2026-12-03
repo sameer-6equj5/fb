@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">पछिल्ला 7 दिन</string>
+    <plurals name="stats_total">
+        <item quantity="one">%1$d पटक रोकियो</item>
+        <item quantity="other">%1$d पटक रोकियो</item>
+    </plurals>
+    <string name="stats_top">सबैभन्दा धेरै रोकिएको</string>
+    <string name="stats_monk">मोंक मोड: %1$s</string>
+    <string name="stats_empty">पछिल्ला 7 दिनमा केही पनि रोकिएन।</string>
+    <string name="stats_private">यही फोनमा मात्र राखिन्छ। कतै पठाइँदैन।</string>
+    <string name="stats_hide">लुकाउनुहोस्</string>
+    <string name="stats_reset">रिसेट गर्नुहोस्</string>
+    <string name="stats_hidden">तथ्याङ्क लुकाइएको छ</string>
+    <string name="stats_show">देखाउनुहोस्</string>
+    <string name="stats_reset_title">तथ्याङ्क रिसेट गर्ने?</string>
+    <string name="stats_reset_body">यसले तपाईंको गन्ती र मोंक मोडको समय मेटाउँछ। तपाईंका ब्लकहरू जस्ताको तस्तै रहन्छन्।</string>
+    <string name="stats_on_hidden">FeedBlock अन छ</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">साप्ताहिक तथ्याङ्क, तपाईंको फोनमा मात्र</string>
+    <string name="premium_feature_monk">मोंक मोड: कल र सन्देश मात्र, अरू सबै एप बन्द रहन्छन्</string>
+</resources>

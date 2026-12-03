@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Vybrat vše</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">Blokovat %1$d aplikaci</item>
+        <item quantity="few">Blokovat %1$d aplikace</item>
+        <item quantity="many">Blokovat %1$d aplikace</item>
+        <item quantity="other">Blokovat %1$d aplikací</item>
+    </plurals>
+    <string name="custom_block_all">Blokovat všechny aplikace</string>
+    <string name="custom_block_all_sub">Vše se zavře kromě hovorů a zpráv</string>
+    <string name="custom_block_all_title">Blokovat všechny aplikace?</string>
+    <string name="custom_block_all_body">Každá aplikace se po otevření zavře. Hovory, zprávy, Nastavení a klávesnice fungují dál. Tady to můžete kdykoli vrátit zpět.</string>
+    <string name="custom_block_all_confirm">Blokovat vše</string>
+    <string name="custom_unblock_all">Odblokovat vše</string>
+    <string name="custom_unblock_all_title">Odblokovat všechny aplikace?</string>
+    <string name="custom_unblock_all_body">Všechny aplikace v tomto seznamu se znovu otevřou, stejně jako aplikace, které vypnula funkce „Blokovat všechny aplikace“.</string>
+</resources>

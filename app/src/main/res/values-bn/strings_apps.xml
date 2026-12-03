@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">সব বেছে নিন</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">%1$dটি অ্যাপ ব্লক করুন</item>
+        <item quantity="other">%1$dটি অ্যাপ ব্লক করুন</item>
+    </plurals>
+    <string name="custom_block_all">সব অ্যাপ ব্লক করুন</string>
+    <string name="custom_block_all_sub">কল আর মেসেজ ছাড়া সব বন্ধ হয়ে যায়</string>
+    <string name="custom_block_all_title">সব অ্যাপ ব্লক করবেন?</string>
+    <string name="custom_block_all_body">প্রতিটি অ্যাপ খুললেই বন্ধ হয়ে যায়। কল, মেসেজ, সেটিংস আর কীবোর্ড কাজ করবে। আপনি যেকোনো সময় এখান থেকে এটি আগের অবস্থায় ফিরিয়ে আনতে পারবেন।</string>
+    <string name="custom_block_all_confirm">সব ব্লক করুন</string>
+    <string name="custom_unblock_all">সব আনব্লক করুন</string>
+    <string name="custom_unblock_all_title">সব অ্যাপ আনব্লক করবেন?</string>
+    <string name="custom_unblock_all_body">এই তালিকার প্রতিটি অ্যাপ আবার খুলবে, আর “সব অ্যাপ ব্লক করুন” যেসব অ্যাপ বন্ধ করেছিল সেগুলোও খুলবে।</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">モンクモード</string>
+    <string name="zen_sub">通話とメッセージだけ。ほかのアプリはすべて閉じたままになります。</string>
+    <string name="zen_how_long">どのくらいの時間？</string>
+    <plurals name="zen_minutes">
+        <item quantity="other">%1$d 分</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="other">%1$d 時間</item>
+    </plurals>
+    <string name="zen_until_off">自分でオフにするまで</string>
+    <string name="zen_start">モンクモードを開始</string>
+    <string name="zen_left">モンクモード · 残り %1$s</string>
+    <string name="zen_on">モンクモードがオンです</string>
+    <string name="zen_end">モンクモードを終了</string>
+    <string name="zen_also_allow">ほかに許可するアプリ</string>
+    <string name="zen_also_allow_hint">たとえばマップ、決済アプリ、勉強アプリなど。</string>
+    <string name="zen_note">設定、ホーム画面、キーボード、緊急通報はいつでも使えます。</string>
+    <string name="zen_toast">モンクモード: 今は通話とメッセージだけ使えます</string>
+</resources>

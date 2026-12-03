@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">すべて選択</string>
+    <plurals name="custom_block_n">
+        <item quantity="other">%1$d個のアプリをブロック</item>
+    </plurals>
+    <string name="custom_block_all">すべてのアプリをブロック</string>
+    <string name="custom_block_all_sub">通話とメッセージ以外はすべて閉じます</string>
+    <string name="custom_block_all_title">すべてのアプリをブロックしますか？</string>
+    <string name="custom_block_all_body">どのアプリも、開くと閉じます。通話、メッセージ、設定、キーボードは引き続き使えます。ここでいつでも元に戻せます。</string>
+    <string name="custom_block_all_confirm">すべてブロック</string>
+    <string name="custom_unblock_all">すべて解除</string>
+    <string name="custom_unblock_all_title">すべてのアプリのブロックを解除しますか？</string>
+    <string name="custom_unblock_all_body">このリストのアプリはすべて再び開けるようになります。「すべてのアプリをブロック」でオフになったアプリも同様です。</string>
+</resources>

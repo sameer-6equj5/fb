@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="try_open">ప్రయత్నించి చూడండి: %1$s తెరవండి</string>
+    <string name="capture_link">ఏదైనా బ్లాక్ కాలేదా?</string>
+</resources>

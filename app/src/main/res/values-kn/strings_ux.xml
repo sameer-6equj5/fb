@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="try_open">ಪ್ರಯತ್ನಿಸಿ ನೋಡಿ: %1$s ತೆರೆಯಿರಿ</string>
+    <string name="capture_link">ಏನಾದರೂ ಬ್ಲಾಕ್ ಆಗಿಲ್ಲವೇ?</string>
+</resources>

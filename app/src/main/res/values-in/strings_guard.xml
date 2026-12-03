@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">Blokir aplikasi</string>
+    <string name="guard_body">Menutup seluruh aplikasi tanpa Aksesibilitas, sehingga aplikasi bank dan UPI tetap berfungsi. Fitur ini tidak bisa menyembunyikan Reels atau Shorts.</string>
+    <string name="guard_step_usage">Izinkan akses penggunaan</string>
+    <string name="guard_step_overlay">Izinkan tampil di atas aplikasi lain</string>
+    <string name="guard_on">Aktif. Aplikasi yang diblokir tetap tertutup, meskipun Aksesibilitas nonaktif.</string>
+    <string name="guard_standby">Siap. Mengambil alih setiap kali Aksesibilitas nonaktif.</string>
+    <string name="guard_disclosure_title">Akses penggunaan</string>
+    <string name="guard_disclosure_body">FeedBlock Lite memeriksa aplikasi mana yang sedang terbuka, untuk menutup aplikasi yang Anda blokir. FeedBlock Lite tidak menyimpan riwayat aplikasi Anda, dan tidak ada data yang keluar dari ponsel Anda.\n\nDi layar berikutnya, cari FeedBlock Lite lalu izinkan.</string>
+    <string name="guard_continue">Lanjutkan</string>
+    <string name="guard_blocked_title">%1$s diblokir</string>
+    <string name="guard_blocked_body">Anda memilih untuk menjaga aplikasi ini tetap tertutup.</string>
+    <string name="guard_go_home">Ke layar utama</string>
+    <string name="guard_channel">Blokir aplikasi</string>
+    <string name="guard_notification">Menjaga aplikasi yang diblokir tetap tertutup</string>
+    <string name="guard_bank_hint">Aplikasi bank atau UPI tidak mau terbuka saat Aksesibilitas aktif? Gunakan Blokir aplikasi di bawah: fitur ini menutup seluruh aplikasi tanpa Aksesibilitas.</string>
+    <string name="guard_need_engine">Aktifkan Aksesibilitas atau Blokir aplikasi terlebih dahulu.</string>
+</resources>

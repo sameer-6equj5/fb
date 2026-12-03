@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">App blocking</string>
+    <string name="guard_body">Accessibility kwrwi-no app bebak-no close khwlaio, aboni bagwi bank tei UPI app-rok samung tangwi tongo. Obo Reels eba Shorts-no phunukya khwlaina manya.</string>
+    <string name="guard_step_usage">Usage access allow khwlaidi</string>
+    <string name="guard_step_overlay">Display over other apps allow khwlaidi</string>
+    <string name="guard_on">On tongo. Accessibility off tongphano block khwlaijak app-rok close tongo.</string>
+    <string name="guard_standby">Ready tongo. Accessibility off ongphuru obo samung-no lao.</string>
+    <string name="guard_disclosure_title">Usage access</string>
+    <string name="guard_disclosure_body">Nwng block khwlaimani app-rokno close khwlaina bagwi, FeedBlock Lite tabuk bo app open tongo abono naio. Bo nini app history-no tongthokya, tei mungsabo nini phone-ni baira thangya.\n\nUlo-ni screen-o FeedBlock Lite-no naiwi abono allow khwlaidi.</string>
+    <string name="guard_continue">Swkang thangdi</string>
+    <string name="guard_blocked_title">%1$s block khwlaijak</string>
+    <string name="guard_blocked_body">O app-no close tongthokna nwng-no select khwlaikha.</string>
+    <string name="guard_go_home">Home screen-o thangdi</string>
+    <string name="guard_channel">App blocking</string>
+    <string name="guard_notification">Block khwlaijak app-rokno close tongthokwi tongo</string>
+    <string name="guard_bank_hint">Accessibility on tongphuru bank eba UPI app open ongya? Aboni yakhai tola tongnai App blocking-no use khwlaidi: bo Accessibility kwrwi-no app bebak-no close khwlaio.</string>
+    <string name="guard_need_engine">Swkang Accessibility eba App blocking on khwlaidi.</string>
+</resources>

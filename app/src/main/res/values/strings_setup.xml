@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- English source for the simplified setup. Translations: values-xx/strings_setup.xml. -->
+<resources>
+    <!-- A tappable line under "Turn on" on the setup card; opens App blocking setup. -->
+    <string name="guard_bank_link">Bank or UPI app won\'t open?</string>
+    <string name="guard_done">Done</string>
+    <string name="keepalive_title">Keep FeedBlock running</string>
+    <!-- Opens Android's "let this app run in the background" (battery) setting. -->
+    <string name="keepalive_battery">Allow running in the background</string>
+    <!-- Opens the phone maker's auto-start setting (Xiaomi, Oppo, Vivo...). -->
+    <string name="keepalive_autostart">Allow auto-start</string>
+</resources>

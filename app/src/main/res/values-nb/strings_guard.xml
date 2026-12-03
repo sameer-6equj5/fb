@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">Appblokkering</string>
+    <string name="guard_body">Lukker hele apper uten Tilgjengelighet, så bank- og UPI-apper fortsetter å fungere. Den kan ikke skjule Reels eller Shorts.</string>
+    <string name="guard_step_usage">Tillat brukstilgang</string>
+    <string name="guard_step_overlay">Tillat visning over andre apper</string>
+    <string name="guard_on">På. Blokkerte apper holdes lukket, også når Tilgjengelighet er av.</string>
+    <string name="guard_standby">Klar. Tar over når Tilgjengelighet er av.</string>
+    <string name="guard_disclosure_title">Brukstilgang</string>
+    <string name="guard_disclosure_body">FeedBlock Lite sjekker hvilken app som er åpen akkurat nå, for å lukke dem du har blokkert. Den lagrer ikke apploggen din, og ingenting forlater telefonen din.\n\nFinn FeedBlock Lite på neste skjerm, og gi den tillatelse.</string>
+    <string name="guard_continue">Fortsett</string>
+    <string name="guard_blocked_title">%1$s er blokkert</string>
+    <string name="guard_blocked_body">Du har valgt å holde denne appen lukket.</string>
+    <string name="guard_go_home">Gå til startskjermen</string>
+    <string name="guard_channel">Appblokkering</string>
+    <string name="guard_notification">Holder blokkerte apper lukket</string>
+    <string name="guard_bank_hint">Åpnes ikke bank- eller UPI-apper mens Tilgjengelighet er på? Bruk Appblokkering nedenfor i stedet: den lukker hele apper uten.</string>
+    <string name="guard_need_engine">Slå på Tilgjengelighet eller Appblokkering først.</string>
+</resources>

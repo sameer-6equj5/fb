@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">Rakenduste blokeerimine</string>
+    <string name="guard_body">Sulgeb terveid rakendusi ilma Juurdepääsetavuseta, nii et panga- ja UPI-rakendused töötavad edasi. See ei saa peita Reels- ega Shorts-videoid.</string>
+    <string name="guard_step_usage">Luba kasutusjuurdepääs</string>
+    <string name="guard_step_overlay">Luba muude rakenduste peal kuvamine</string>
+    <string name="guard_on">Sees. Blokeeritud rakendused jäävad suletuks ka siis, kui Juurdepääsetavus on väljas.</string>
+    <string name="guard_standby">Valmis. Võtab üle alati, kui Juurdepääsetavus on väljas.</string>
+    <string name="guard_disclosure_title">Kasutusjuurdepääs</string>
+    <string name="guard_disclosure_body">FeedBlock Lite kontrollib, milline rakendus on parajasti avatud, et sulgeda need, mille oled blokeerinud. See ei salvesta sinu rakenduste ajalugu ja miski ei lahku sinu telefonist.\n\nLeia järgmisel kuval FeedBlock Lite ja anna sellele luba.</string>
+    <string name="guard_continue">Jätka</string>
+    <string name="guard_blocked_title">%1$s on blokeeritud</string>
+    <string name="guard_blocked_body">Sa otsustasid hoida selle rakenduse suletuna.</string>
+    <string name="guard_go_home">Mine avakuvale</string>
+    <string name="guard_channel">Rakenduste blokeerimine</string>
+    <string name="guard_notification">Blokeeritud rakendusi hoitakse suletuna</string>
+    <string name="guard_bank_hint">Panga- või UPI-rakendused ei avane, kui Juurdepääsetavus on sees? Kasuta selle asemel allolevat Rakenduste blokeerimist: see sulgeb terveid rakendusi ilma Juurdepääsetavuseta.</string>
+    <string name="guard_need_engine">Lülita esmalt sisse Juurdepääsetavus või Rakenduste blokeerimine.</string>
+</resources>

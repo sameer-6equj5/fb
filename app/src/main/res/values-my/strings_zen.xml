@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Monk မုဒ်</string>
+    <string name="zen_sub">ခေါ်ဆိုမှုနှင့် မက်ဆေ့ချ်များသာ။ အခြားအက်ပ်အားလုံး ပိတ်ထားမည်။</string>
+    <string name="zen_how_long">ဘယ်လောက်ကြာကြာလဲ။</string>
+    <plurals name="zen_minutes">
+        <item quantity="other">%1$d မိနစ်</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="other">%1$d နာရီ</item>
+    </plurals>
+    <string name="zen_until_off">ကျွန်ုပ် ပိတ်သည်အထိ</string>
+    <string name="zen_start">Monk မုဒ် စတင်ရန်</string>
+    <string name="zen_left">Monk မုဒ် · %1$s ကျန်သည်</string>
+    <string name="zen_on">Monk မုဒ် ဖွင့်ထားသည်</string>
+    <string name="zen_end">Monk မုဒ် ရပ်ရန်</string>
+    <string name="zen_also_allow">ဤအရာများကိုလည်း ခွင့်ပြုရန်</string>
+    <string name="zen_also_allow_hint">ဥပမာ - မြေပုံ၊ ငွေပေးချေမှုအက်ပ် သို့မဟုတ် စာလေ့လာရေးအက်ပ်။</string>
+    <string name="zen_note">ဆက်တင်များ၊ ပင်မစခရင်၊ ကီးဘုတ်နှင့် အရေးပေါ်ခေါ်ဆိုမှုများ အမြဲ အလုပ်လုပ်သည်။</string>
+    <string name="zen_toast">Monk မုဒ်- ယခု ခေါ်ဆိုမှုနှင့် မက်ဆေ့ချ်များသာ</string>
+</resources>

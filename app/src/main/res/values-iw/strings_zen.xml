@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">מצב נזיר</string>
+    <string name="zen_sub">רק שיחות והודעות. כל שאר האפליקציות נשארות סגורות.</string>
+    <string name="zen_how_long">לכמה זמן?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">דקה אחת</item>
+        <item quantity="two">שתי דקות</item>
+        <item quantity="other">%1$d דקות</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">שעה אחת</item>
+        <item quantity="two">שעתיים</item>
+        <item quantity="other">%1$d שעות</item>
+    </plurals>
+    <string name="zen_until_off">עד שאכבה אותו</string>
+    <string name="zen_start">הפעלת מצב נזיר</string>
+    <string name="zen_left">מצב נזיר · נותרו %1$s</string>
+    <string name="zen_on">מצב נזיר פועל</string>
+    <string name="zen_end">סיום מצב נזיר</string>
+    <string name="zen_also_allow">לאפשר גם</string>
+    <string name="zen_also_allow_hint">למשל מפות, אפליקציית תשלומים או אפליקציית לימוד.</string>
+    <string name="zen_note">ההגדרות, מסך הבית, המקלדת ושיחות חירום פועלים תמיד.</string>
+    <string name="zen_toast">מצב נזיר: כרגע רק שיחות והודעות</string>
+</resources>

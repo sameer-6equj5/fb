@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Статус і оновлення</string>
+    <string name="f_status_sub">Приховує статуси контактів і канали. Чати й дзвінки працюють</string>
+    <string name="shortcut_chats">Чати</string>
+    <string name="section_custom">Ваші додатки</string>
+    <string name="custom_intro">Заблокуйте будь-який інший додаток повністю. Він закривається, щойно відкривається.</string>
+    <string name="custom_add">Додати додаток</string>
+    <string name="custom_search">Пошук додатків</string>
+    <string name="custom_blocked_sub">Заблоковано повністю</string>
+    <string name="custom_remove">Прибрати</string>
+    <string name="custom_none_left">Більше немає додатків, які можна додати.</string>
+    <string name="custom_note">Налаштування, додаток «Телефон» і головний екран не можна заблокувати, тож доступ до телефона у вас буде завжди.</string>
+</resources>

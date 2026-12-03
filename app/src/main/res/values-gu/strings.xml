@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tagline">શોધો, સ્ક્રોલ નહીં.</string>
+    <string name="status_on">ચાલુ</string>
+    <string name="status_off">બંધ</string>
+    <plurals name="blocked_today">
+        <item quantity="one">ફીડ આજે બ્લૉક થઈ</item>
+        <item quantity="other">ફીડ આજે બ્લૉક થઈ</item>
+    </plurals>
+    <string name="setup_title">શરૂ કરવા માટે બસ એક પગલું</string>
+    <string name="setup_body">આગલી સ્ક્રીન પર FeedBlock શોધો અને તેને ચાલુ કરો.</string>
+    <string name="turn_on">ચાલુ કરો</string>
+    <string name="help_show">સ્વિચ ગ્રે થયેલી છે?</string>
+    <string name="help_hide">મદદ છુપાવો</string>
+    <string name="help_restricted">Play Store સિવાય બહારથી ઇન્સ્ટૉલ કરેલી ઍપ માટે Android આને બ્લૉક કરે છે. મંજૂરી આપવા માટે:\n1. નીચે ઍપની માહિતી ખોલો પર ટૅપ કરો\n2. ⋮ (ઉપર જમણે) → પ્રતિબંધિત સેટિંગને મંજૂરી આપો પર ટૅપ કરો\n3. પાછા આવીને ચાલુ કરો પર ટૅપ કરો</string>
+    <string name="open_app_info">ઍપની માહિતી ખોલો</string>
+    <string name="disclosure_title">FeedBlock કેવી રીતે કામ કરે છે</string>
+    <string name="agree_continue">સંમત થાઓ અને આગળ વધો</string>
+    <string name="not_now">હમણાં નહીં</string>
+
+    <string name="section_social">સોશિયલ અને વીડિયો</string>
+    <string name="section_short_video">શૉર્ટ વીડિયો અને ડ્રામા ઍપ</string>
+    <string name="section_streaming">સ્ટ્રીમિંગ</string>
+    <string name="section_tips">મદદરૂપ બિલ્ટ-ઇન સેટિંગ</string>
+    <string name="section_tools">બ્લૉકિંગ બહેતર બનાવો</string>
+    <string name="row_blocked">બ્લૉક કરેલું</string>
+    <string name="row_whole_app_blocked">આખી ઍપ બ્લૉક કરેલી</string>
+    <string name="row_nothing_blocked">કંઈ બ્લૉક કરેલું નથી</string>
+    <string name="expand">મોટું કરો</string>
+    <string name="collapse">નાનું કરો</string>
+
+    <string name="tip_youtube_history">જોવાનો ઇતિહાસ બંધ કરો (YouTubeમાં તમે → YouTubeમાં તમારો ડેટા). પછી YouTube હોમ પર વીડિયો સૂચવવાનું બંધ કરી દે છે.</string>
+    <string name="tip_youtube_autoplay">વીડિયો પ્લેયરમાં ઑટોપ્લે બંધ કરો, જેથી આગલો વીડિયો આપમેળે શરૂ ન થાય.</string>
+    <string name="tip_instagram_following">Instagram લોગો → ફૉલો કરી રહ્યાં છો પર ટૅપ કરો. આથી ફક્ત તમે ફૉલો કરો છો તે એકાઉન્ટ જ દેખાશે, કોઈ સૂચન નહીં.</string>
+    <string name="tip_netflix_autoplay">પ્રોફાઇલ → પ્લેબૅક સેટિંગ: પ્રીવ્યૂ અને આગલા એપિસોડનું ઑટોપ્લે બંધ કરો.</string>
+
+    <string name="capture_title">કંઈક બ્લૉક નથી થયું?</string>
+    <string name="capture_body">સ્ક્રીન લેઆઉટ 3 મિનિટ સુધી સાચવે છે, જેથી નિયમ ઉમેરી શકાય. નામ જેવાં નાનાં લેબલ સચવાઈ શકે છે. તમે શેર કરો પર ટૅપ ન કરો ત્યાં સુધી કંઈ પણ તમારા ફોનની બહાર જતું નથી.</string>
+    <string name="capture_running">કૅપ્ચર ચાલુ છે · %1$d:%2$02d બાકી. ઍપ અને જે સ્ક્રીન બ્લૉક થવી જોઈએ તે ખોલો.</string>
+    <string name="capture_start">3 મિનિટનું કૅપ્ચર શરૂ કરો</string>
+    <string name="capture_stop">રોકો</string>
+    <string name="capture_share">%1$d શેર કરો</string>
+    <string name="capture_delete">કૅપ્ચર ડિલીટ કરો</string>
+    <string name="capture_share_title">કૅપ્ચર શેર કરો</string>
+    <string name="capture_subject">FeedBlock સ્ક્રીન કૅપ્ચર</string>
+
+    <string name="cover_title">%1$s છુપાવ્યું</string>
+    <string name="cover_body">તમને જે જોઈએ તે શોધો.</string>
+    <string name="cover_leave">%1$sમાંથી બહાર નીકળો</string>
+    <string name="toast_blocked">%1$s બ્લૉક કર્યું</string>
+    <string name="toast_shortcut_missing">%1$s મળ્યું નહીં. ઍપનું પોતાનું બટન વાપરો.</string>
+
+    <string name="shortcut_search_in">%1$sમાં શોધો</string>
+    <string name="shortcut_search">શોધો</string>
+    <string name="shortcut_subscriptions">સબ્સ્ક્રિપ્શન</string>
+    <string name="shortcut_messages">મેસેજ</string>
+    <string name="shortcut_my_netflix">My Netflix</string>
+
+    <string name="f_whole_app">આખી ઍપ બ્લૉક કરો</string>
+    <string name="f_whole_app_sub">%1$s બિલકુલ ખોલી શકાશે નહીં</string>
+    <string name="f_tiktok_whole_sub">TikTok આખું ફીડ જ છે, તેથી તે પૂરેપૂરું બ્લૉક છે</string>
+    <string name="f_shorts">Shorts</string>
+    <string name="f_shorts_sub">ક્યારેય ન પૂરી થતી વર્ટિકલ વીડિયો ફીડ</string>
+    <string name="f_home_suggestions">હોમ પરનાં સૂચનો</string>
+    <string name="f_yt_home_sub">હોમ ફીડ છુપાવે છે. શોધ અને સબ્સ્ક્રિપ્શન ચાલુ રહે છે</string>
+    <string name="f_reels">Reels</string>
+    <string name="f_ig_reels_sub">મિત્રો DMમાં મોકલે તે Reels હજુ પણ ખૂલે છે</string>
+    <string name="f_home_feed">હોમ ફીડ</string>
+    <string name="f_ig_home_sub">સૂચવેલી પોસ્ટ છુપાવે છે. મેસેજ અને શોધ ચાલુ રહે છે</string>
+    <string name="f_explore">Explore</string>
+    <string name="f_ig_explore_sub">ગ્રિડ છુપાવે છે. શોધ ચાલુ રહે છે</string>
+    <string name="f_reels_video">Reels અને વીડિયો</string>
+    <string name="f_fb_reels_sub">નાના વીડિયો અને વીડિયો ટૅબ</string>
+    <string name="f_news_feed">News Feed</string>
+    <string name="f_fb_home_sub">ફીડ છુપાવે છે. શોધ ચાલુ રહે છે</string>
+    <string name="f_spotlight">Spotlight</string>
+    <string name="f_spotlight_sub">ચૅટ અને કૅમેરા ચાલુ રહે છે</string>
+    <string name="f_clips">Clips</string>
+    <string name="f_clips_sub">વર્ટિકલ શૉર્ટ વીડિયોનું ટૅબ</string>
+    <string name="f_nf_home_sub">હરોળો છુપાવે છે. શોધ અને My Netflix ચાલુ રહે છે</string>
+    <string name="f_sub_short_dramas_videos">નાના વીડિયો અને ડ્રામા</string>
+    <string name="f_sub_video_feed_live">વીડિયો ફીડ અને લાઇવ</string>
+    <string name="f_sub_short_drama">નાના ડ્રામાના એપિસોડ</string>
+    <string name="f_sub_live_calls">હવે મોટે ભાગે લાઇવ કૉલ અને ચૅટ</string>
+    <string name="f_sub_audio_rooms">હવે મોટે ભાગે લાઇવ ઑડિયો રૂમ</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">வங்கி அல்லது UPI ஆப்ஸ் திறக்கவில்லையா?</string>
+    <string name="guard_done">முடிந்தது</string>
+    <string name="keepalive_title">FeedBlock-ஐ இயக்கத்தில் வைத்திருங்கள்</string>
+    <string name="keepalive_battery">பின்னணியில் இயங்க அனுமதி</string>
+    <string name="keepalive_autostart">தானாகத் தொடங்க அனுமதி</string>
+</resources>

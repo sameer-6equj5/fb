@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">පසුගිය දින 7</string>
+    <plurals name="stats_total">
+        <item quantity="one">%1$d වතාවක් නැවැත්තුවා</item>
+        <item quantity="other">%1$d වතාවක් නැවැත්තුවා</item>
+    </plurals>
+    <string name="stats_top">වැඩිපුරම නැවැත්තූ</string>
+    <string name="stats_monk">තාපස ප්‍රකාරය: %1$s</string>
+    <string name="stats_empty">පසුගිය දින 7 තුළ කිසිවක් නවත්වා නැත.</string>
+    <string name="stats_private">මෙම දුරකථනයේ පමණක් තබා ගැනේ. කිසිවිටෙක කොතැනකටවත් යවන්නේ නැත.</string>
+    <string name="stats_hide">සඟවන්න</string>
+    <string name="stats_reset">යළි සකසන්න</string>
+    <string name="stats_hidden">සංඛ්‍යාලේඛන සඟවා ඇත</string>
+    <string name="stats_show">පෙන්වන්න</string>
+    <string name="stats_reset_title">සංඛ්‍යාලේඛන යළි සකසන්නද?</string>
+    <string name="stats_reset_body">මෙය ඔබේ ගණන් සහ තාපස ප්‍රකාර කාලය හිස් කරයි. ඔබේ අවහිර කිරීම් එලෙසම පවතී.</string>
+    <string name="stats_on_hidden">FeedBlock සක්‍රියයි</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_monk">තාපස ප්‍රකාරය: ඇමතුම් සහ පණිවිඩ පමණයි, අනෙක් සෑම යෙදුමක්ම වැසී පවතී</string>
+    <string name="premium_feature_stats">සතිපතා සංඛ්‍යාලේඛන, ඔබේ දුරකථනයේ පමණක් තබා ගැනේ</string>
+</resources>

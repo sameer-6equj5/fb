@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">Toshe manhajoji</string>
+    <string name="guard_body">Yana rufe manhaja gaba ɗaya ba tare da Accessibility ba, domin manhajojin banki da UPI su ci gaba da aiki. Ba zai iya ɓoye Reels ko Shorts ba.</string>
+    <string name="guard_step_usage">Ba da izinin Usage access</string>
+    <string name="guard_step_overlay">Ba da izinin Display over other apps</string>
+    <string name="guard_on">A kunne. Manhajojin da aka toshe suna rufe, ko da Accessibility yana kashe.</string>
+    <string name="guard_standby">A shirye. Yana karɓar aiki duk lokacin da Accessibility yake kashe.</string>
+    <string name="guard_disclosure_title">Usage access</string>
+    <string name="guard_disclosure_body">FeedBlock Lite yana duba wace manhaja ce a buɗe a yanzu, don rufe waɗanda kuka toshe. Ba ya adana tarihin manhajojinku, kuma babu abin da ke barin wayarku.\n\nA allo na gaba, ku nemo FeedBlock Lite ku ba shi izini.</string>
+    <string name="guard_continue">Ci gaba</string>
+    <string name="guard_blocked_title">An toshe %1$s</string>
+    <string name="guard_blocked_body">Kun zaɓi a bar wannan manhajar a rufe.</string>
+    <string name="guard_go_home">Je zuwa allon gida</string>
+    <string name="guard_channel">Toshe manhajoji</string>
+    <string name="guard_notification">Ana riƙe manhajojin da aka toshe a rufe</string>
+    <string name="guard_bank_hint">Manhajojin banki ko UPI ba sa buɗewa yayin da Accessibility ke kunne? Ku yi amfani da Toshe manhajoji a ƙasa maimakon haka: yana rufe manhaja gaba ɗaya ba tare da Accessibility ba.</string>
+    <string name="guard_need_engine">Ku fara kunna Accessibility ko Toshe manhajoji.</string>
+</resources>

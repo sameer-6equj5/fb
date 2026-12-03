@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Izberi vse</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">Blokiraj %1$d aplikacijo</item>
+        <item quantity="two">Blokiraj %1$d aplikaciji</item>
+        <item quantity="few">Blokiraj %1$d aplikacije</item>
+        <item quantity="other">Blokiraj %1$d aplikacij</item>
+    </plurals>
+    <string name="custom_block_all">Blokiraj vse aplikacije</string>
+    <string name="custom_block_all_sub">Vse se zapre, razen klicev in sporočil</string>
+    <string name="custom_block_all_title">Želiš blokirati vse aplikacije?</string>
+    <string name="custom_block_all_body">Vsaka aplikacija se zapre takoj, ko se odpre. Klici, sporočila, Nastavitve in tipkovnica delujejo naprej. To lahko tukaj kadar koli razveljaviš.</string>
+    <string name="custom_block_all_confirm">Blokiraj vse</string>
+    <string name="custom_unblock_all">Odblokiraj vse</string>
+    <string name="custom_unblock_all_title">Želiš odblokirati vse aplikacije?</string>
+    <string name="custom_unblock_all_body">Vsaka aplikacija s tega seznama se bo spet odpirala, prav tako aplikacije, ki jih je izklopila možnost Blokiraj vse aplikacije.</string>
+</resources>

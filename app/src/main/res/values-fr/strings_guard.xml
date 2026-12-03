@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">Blocage d\'applis</string>
+    <string name="guard_body">Ferme des applis entières sans l\'Accessibilité, pour que les applis bancaires et UPI continuent de fonctionner. Il ne peut pas masquer les Reels ni les Shorts.</string>
+    <string name="guard_step_usage">Autoriser l\'accès aux données d\'utilisation</string>
+    <string name="guard_step_overlay">Autoriser la superposition sur d\'autres applis</string>
+    <string name="guard_on">Activé. Les applis bloquées restent fermées, même si l\'Accessibilité est désactivée.</string>
+    <string name="guard_standby">Prêt. Prend le relais dès que l\'Accessibilité est désactivée.</string>
+    <string name="guard_disclosure_title">Accès aux données d\'utilisation</string>
+    <string name="guard_disclosure_body">FeedBlock Lite vérifie quelle appli est ouverte en ce moment, pour fermer celles que vous avez bloquées. Il ne garde pas l\'historique de vos applis, et rien ne quitte votre téléphone.\n\nSur l\'écran suivant, trouvez FeedBlock Lite et autorisez-le.</string>
+    <string name="guard_continue">Continuer</string>
+    <string name="guard_blocked_title">Bloqué : %1$s</string>
+    <string name="guard_blocked_body">Vous avez choisi de garder cette appli fermée.</string>
+    <string name="guard_go_home">Aller à l\'écran d\'accueil</string>
+    <string name="guard_channel">Blocage d\'applis</string>
+    <string name="guard_notification">Les applis bloquées restent fermées</string>
+    <string name="guard_bank_hint">Les applis bancaires ou UPI ne s\'ouvrent pas quand l\'Accessibilité est activée ? Utilisez plutôt Blocage d\'applis ci-dessous : il ferme des applis entières sans l\'Accessibilité.</string>
+    <string name="guard_need_engine">Activez d\'abord l\'Accessibilité ou Blocage d\'applis.</string>
+</resources>

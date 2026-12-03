@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">ټول وټاکئ</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">%1$d اپ بلاک کړئ</item>
+        <item quantity="other">%1$d اپونه بلاک کړئ</item>
+    </plurals>
+    <string name="custom_block_all">ټول اپونه بلاک کړئ</string>
+    <string name="custom_block_all_sub">له زنګونو او پیغامونو پرته هر څه تړل کېږي</string>
+    <string name="custom_block_all_title">ټول اپونه بلاک کړئ؟</string>
+    <string name="custom_block_all_body">هر اپ د پرانیستلو سره سم تړل کېږي. زنګونه، پیغامونه، تنظیمات او کیبورډ کار ته دوام ورکوي. تاسو هر وخت دلته دا بېرته اړولای شئ.</string>
+    <string name="custom_block_all_confirm">ټول بلاک کړئ</string>
+    <string name="custom_unblock_all">ټول له بلاک وباسئ</string>
+    <string name="custom_unblock_all_title">ټول اپونه له بلاک وباسئ؟</string>
+    <string name="custom_unblock_all_body">په دې لېست کې به هر اپ بیا پرانیستل کېږي، او همداراز هغه اپونه چې «ټول اپونه بلاک کړئ» بند کړي وو.</string>
+</resources>

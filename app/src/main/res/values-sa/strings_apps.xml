@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">सर्वं चिनोतु</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">%1$d एप् अवरुणद्धु</item>
+        <item quantity="other">%1$d एप् अवरुणद्धु</item>
+    </plurals>
+    <string name="custom_block_all">सर्वाणि एप्स् अवरुणद्धु</string>
+    <string name="custom_block_all_sub">कॉल् सन्देशान् च विहाय सर्वं पिधीयते</string>
+    <string name="custom_block_all_title">सर्वाणि एप्स् अवरुणद्धु?</string>
+    <string name="custom_block_all_body">प्रत्येकम् एप् उद्घाटनमात्रेण पिधीयते। कॉल्, सन्देशाः, समायोजनानि, कुञ्जीपटलं च कार्यं कुर्वन्ति एव। भवान् कदापि अत्र एतत् निवर्तयितुं शक्नोति।</string>
+    <string name="custom_block_all_confirm">सर्वम् अवरुणद्धु</string>
+    <string name="custom_unblock_all">सर्वम् अनवरुद्धं करोतु</string>
+    <string name="custom_unblock_all_title">सर्वाणि एप्स् अनवरुद्धानि करोतु?</string>
+    <string name="custom_unblock_all_body">अस्यां सूच्यां प्रत्येकम् एप् पुनः उद्घाट्यते, “सर्वाणि एप्स् अवरुणद्धु” इत्यनेन पिहितानि एप्स् अपि।</string>
+</resources>

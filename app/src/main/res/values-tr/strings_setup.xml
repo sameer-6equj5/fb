@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">Banka veya UPI uygulaması açılmıyor mu?</string>
+    <string name="guard_done">Bitti</string>
+    <string name="keepalive_title">FeedBlock çalışmaya devam etsin</string>
+    <string name="keepalive_battery">Arka planda çalışmaya izin ver</string>
+    <string name="keepalive_autostart">Otomatik başlatmaya izin ver</string>
+</resources>

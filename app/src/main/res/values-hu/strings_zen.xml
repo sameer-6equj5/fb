@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Szerzetes mód</string>
+    <string name="zen_sub">Csak hívások és üzenetek. Minden más alkalmazás zárva marad.</string>
+    <string name="zen_how_long">Mennyi időre?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d perc</item>
+        <item quantity="other">%1$d perc</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d óra</item>
+        <item quantity="other">%1$d óra</item>
+    </plurals>
+    <string name="zen_until_off">Amíg ki nem kapcsolom</string>
+    <string name="zen_start">Szerzetes mód indítása</string>
+    <string name="zen_left">Szerzetes mód · még %1$s</string>
+    <string name="zen_on">A szerzetes mód be van kapcsolva</string>
+    <string name="zen_end">Szerzetes mód befejezése</string>
+    <string name="zen_also_allow">Ezek is legyenek engedélyezve</string>
+    <string name="zen_also_allow_hint">Például a Térkép, egy fizetési vagy egy tanulós alkalmazás.</string>
+    <string name="zen_note">A Beállítások, a kezdőképernyő, a billentyűzet és a segélyhívások mindig működnek.</string>
+    <string name="zen_toast">Szerzetes mód: most csak hívások és üzenetek</string>
+</resources>

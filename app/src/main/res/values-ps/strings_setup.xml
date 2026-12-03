@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">د بانک یا UPI اپ نه پرانیستل کېږي؟</string>
+    <string name="guard_done">بشپړ شو</string>
+    <string name="keepalive_title">FeedBlock روان وساتئ</string>
+    <string name="keepalive_battery">په شالید کې چلېدو ته اجازه ورکړئ</string>
+    <string name="keepalive_autostart">اتومات پیل ته اجازه ورکړئ</string>
+</resources>

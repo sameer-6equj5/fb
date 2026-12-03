@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lite-only lines derived from this language's existing translations (no new translation). -->
+<resources>
+    <string name="lite_keepalive_title">FeedBlock Lite खौ सलायनो दोन</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite अन जादों</string>
+    <string name="lite_strict_confirm_body">स्ट्रिक्ट मड अन थानाय समाव, नोंथाङा ब्लकखौ अफ खालामनो एबा आनजाद मडखौ सोलायनो हाया, आरो बेखौ अफ खालामनो थाखाय 2 मिनिट नेथ्रोनांगोन।</string>
+</resources>

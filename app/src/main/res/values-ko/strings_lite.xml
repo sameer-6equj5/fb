@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">방해되는 앱은 닫아 두세요.</string>
+    <string name="lite_setup_title">시작하려면 두 단계만</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="other">오늘 닫은 앱</item>
+    </plurals>
+    <string name="lite_keepalive_title">FeedBlock Lite 계속 실행</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite 사용 중</string>
+    <string name="lite_strict_confirm_body">엄격 모드가 켜져 있는 동안에는 차단을 끄거나 시험 모드를 변경할 수 없고, 엄격 모드를 끄려면 2분을 기다려야 해요.\n\nFeedBlock Lite 안에서만 적용돼요. Android 자체 설정은 계속 직접 관리할 수 있어요.</string>
+</resources>

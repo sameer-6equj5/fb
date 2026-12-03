@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Status &amp; Updates</string>
+    <string name="f_status_sub">কন্টেক্টশিংগী Status অমসুং Channels লোৎই। চেট অমসুং কোল হৌজিকসু থবক তৌরি</string>
+    <string name="shortcut_chats">Chats</string>
+    <string name="section_custom">নহাক্কী এপশিং</string>
+    <string name="custom_intro">অতোপ্পা এপ কনাগুম্বা অমা পুম্নমক ব্লক তৌবিযু। হাংদোকপা খক্তদা মসি থিংজিল্লি।</string>
+    <string name="custom_add">এপ অমা হাপচিনবা</string>
+    <string name="custom_search">এপ থিবা</string>
+    <string name="custom_blocked_sub">পুম্নমক ব্লক তৌখ্রে</string>
+    <string name="custom_remove">লৌথোকপা</string>
+    <string name="custom_none_left">হাপচিনবা অতোপ্পা এপ লৈতে।</string>
+    <string name="custom_note">সেটিংসশিং, ফোন এপ অমসুং হোম স্ক্রিন ব্লক তৌবা ঙমদে, মরম অদুনা নহাক্না মতম পুম্বদা নহাক্কী ফোন শিজিন্নবা ঙম্মি।</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Meniški način</string>
+    <string name="zen_sub">Samo klici in sporočila. Vse druge aplikacije ostanejo zaprte.</string>
+    <string name="zen_how_long">Za koliko časa?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d minuta</item>
+        <item quantity="two">%1$d minuti</item>
+        <item quantity="few">%1$d minute</item>
+        <item quantity="other">%1$d minut</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d ura</item>
+        <item quantity="two">%1$d uri</item>
+        <item quantity="few">%1$d ure</item>
+        <item quantity="other">%1$d ur</item>
+    </plurals>
+    <string name="zen_until_off">Dokler ga ne izklopim</string>
+    <string name="zen_start">Začni meniški način</string>
+    <string name="zen_left">Meniški način · še %1$s</string>
+    <string name="zen_on">Meniški način je vklopljen</string>
+    <string name="zen_end">Končaj meniški način</string>
+    <string name="zen_also_allow">Dovoli tudi</string>
+    <string name="zen_also_allow_hint">Na primer Zemljevide, plačilno aplikacijo ali aplikacijo za učenje.</string>
+    <string name="zen_note">Nastavitve, začetni zaslon, tipkovnica in klici v sili vedno delujejo.</string>
+    <string name="zen_toast">Meniški način: trenutno samo klici in sporočila</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">وضعیت و به‌روزرسانی‌ها</string>
+    <string name="f_status_sub">وضعیت مخاطبان و کانال‌ها را پنهان می‌کند. گفتگوها و تماس‌ها همچنان کار می‌کنند</string>
+    <string name="shortcut_chats">گفتگوها</string>
+    <string name="section_custom">برنامه‌های شما</string>
+    <string name="custom_intro">هر برنامهٔ دیگری را کامل مسدود کنید. به‌محض باز شدن بسته می‌شود.</string>
+    <string name="custom_add">افزودن برنامه</string>
+    <string name="custom_search">جستجوی برنامه‌ها</string>
+    <string name="custom_blocked_sub">کامل مسدود</string>
+    <string name="custom_remove">حذف</string>
+    <string name="custom_none_left">برنامهٔ دیگری برای افزودن نیست.</string>
+    <string name="custom_note">تنظیمات، برنامهٔ تلفن و صفحهٔ اصلی مسدود نمی‌شوند، پس همیشه به تلفنتان دسترسی دارید.</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">ਸਟੇਟਸ ਅਤੇ ਅੱਪਡੇਟ</string>
+    <string name="f_status_sub">ਸੰਪਰਕਾਂ ਦੇ ਸਟੇਟਸ ਅਤੇ ਚੈਨਲ ਲੁਕਾਉਂਦਾ ਹੈ। ਚੈਟਾਂ ਅਤੇ ਕਾਲਾਂ ਚੱਲਦੀਆਂ ਰਹਿਣਗੀਆਂ</string>
+    <string name="shortcut_chats">ਚੈਟਾਂ</string>
+    <string name="section_custom">ਤੁਹਾਡੀਆਂ ਐਪਾਂ</string>
+    <string name="custom_intro">ਕੋਈ ਵੀ ਹੋਰ ਐਪ ਪੂਰੀ ਤਰ੍ਹਾਂ ਬਲਾਕ ਕਰੋ। ਖੁੱਲ੍ਹਦੇ ਹੀ ਇਹ ਬੰਦ ਹੋ ਜਾਂਦੀ ਹੈ।</string>
+    <string name="custom_add">ਐਪ ਸ਼ਾਮਲ ਕਰੋ</string>
+    <string name="custom_search">ਐਪਾਂ ਖੋਜੋ</string>
+    <string name="custom_blocked_sub">ਪੂਰੀ ਤਰ੍ਹਾਂ ਬਲਾਕ ਹੈ</string>
+    <string name="custom_remove">ਹਟਾਓ</string>
+    <string name="custom_none_left">ਸ਼ਾਮਲ ਕਰਨ ਲਈ ਹੋਰ ਕੋਈ ਐਪ ਨਹੀਂ।</string>
+    <string name="custom_note">ਸੈਟਿੰਗਾਂ, ਫ਼ੋਨ ਐਪ ਅਤੇ ਹੋਮ ਸਕ੍ਰੀਨ ਬਲਾਕ ਨਹੀਂ ਹੋ ਸਕਦੇ, ਇਸ ਲਈ ਤੁਸੀਂ ਹਮੇਸ਼ਾਂ ਆਪਣਾ ਫ਼ੋਨ ਵਰਤ ਸਕਦੇ ਹੋ।</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">Блокування додатків</string>
+    <string name="guard_body">Закриває додатки повністю без спеціальних можливостей, щоб банківські та UPI-додатки працювали далі. Приховувати Reels і Shorts не може.</string>
+    <string name="guard_step_usage">Дозволити доступ до даних про використання</string>
+    <string name="guard_step_overlay">Дозволити показ поверх інших додатків</string>
+    <string name="guard_on">Увімкнено. Заблоковані додатки залишаються закритими, навіть коли спеціальні можливості вимкнено.</string>
+    <string name="guard_standby">Напоготові. Бере блокування на себе, коли спеціальні можливості вимкнено.</string>
+    <string name="guard_disclosure_title">Доступ до даних про використання</string>
+    <string name="guard_disclosure_body">FeedBlock Lite перевіряє, який додаток відкритий зараз, щоб закривати ті, що ви заблокували. Він не зберігає історію додатків, і ніщо не залишає ваш телефон.\n\nНа наступному екрані знайдіть FeedBlock Lite і надайте дозвіл.</string>
+    <string name="guard_continue">Продовжити</string>
+    <string name="guard_blocked_title">Заблоковано: %1$s</string>
+    <string name="guard_blocked_body">Ви вирішили тримати цей додаток закритим.</string>
+    <string name="guard_go_home">На головний екран</string>
+    <string name="guard_channel">Блокування додатків</string>
+    <string name="guard_notification">Заблоковані додатки залишаються закритими</string>
+    <string name="guard_bank_hint">Банківські або UPI-додатки не відкриваються, коли спеціальні можливості ввімкнено? Скористайтеся натомість функцією «Блокування додатків» нижче: вона закриває додатки повністю без спеціальних можливостей.</string>
+    <string name="guard_need_engine">Спершу ввімкніть спеціальні можливості або функцію «Блокування додатків».</string>
+</resources>

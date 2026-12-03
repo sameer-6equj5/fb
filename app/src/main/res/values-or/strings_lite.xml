@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">ଧ୍ୟାନ ଭଙ୍ଗ କରୁଥିବା ଆପ ବନ୍ଦ ରଖନ୍ତୁ।</string>
+    <string name="lite_setup_title">ଆରମ୍ଭ କରିବାକୁ ମାତ୍ର ଦୁଇଟି ପଦକ୍ଷେପ</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="one">ଆପ ଆଜି ବନ୍ଦ ହେଲା</item>
+        <item quantity="other">ଆପ ଆଜି ବନ୍ଦ ହେଲା</item>
+    </plurals>
+    <string name="lite_keepalive_title">FeedBlock Lite ଚାଲୁ ରଖନ୍ତୁ</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite ଚାଲୁ ଅଛି</string>
+    <string name="lite_strict_confirm_body">ଷ୍ଟ୍ରିକ୍ଟ ମୋଡ ଚାଲୁ ଥିବା ବେଳେ ଆପଣ ବ୍ଲକ ବନ୍ଦ କରିପାରିବେ ନାହିଁ କିମ୍ବା ପରୀକ୍ଷା ମୋଡ ବଦଳାଇପାରିବେ ନାହିଁ, ଏବଂ ଏହାକୁ ବନ୍ଦ କରିବାକୁ 2 ମିନିଟ ଅପେକ୍ଷା କରିବାକୁ ପଡ଼ିବ।\n\nଏହା କେବଳ FeedBlock Lite ଭିତରେ କାମ କରେ: Androidର ନିଜସ୍ୱ ସେଟିଂସ ଆପଣଙ୍କ ନିୟନ୍ତ୍ରଣରେ ହିଁ ରହେ।</string>
+</resources>

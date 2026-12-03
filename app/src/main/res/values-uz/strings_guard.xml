@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">Ilovalarni bloklash</string>
+    <string name="guard_body">Ilovalarni “Maxsus imkoniyatlar”siz butunlay yopadi, shuning uchun bank va UPI ilovalari ishlayveradi. U Reels yoki Shortsni yashira olmaydi.</string>
+    <string name="guard_step_usage">Foydalanish tarixiga ruxsat berish</string>
+    <string name="guard_step_overlay">Boshqa ilovalar ustidan ochilishga ruxsat berish</string>
+    <string name="guard_on">Yoniq. “Maxsus imkoniyatlar” oʻchiq boʻlsa ham, bloklangan ilovalar yopiq turadi.</string>
+    <string name="guard_standby">Tayyor. “Maxsus imkoniyatlar” oʻchiq boʻlgan paytda ishni oʻz zimmasiga oladi.</string>
+    <string name="guard_disclosure_title">Foydalanish tarixiga ruxsat</string>
+    <string name="guard_disclosure_body">FeedBlock Lite siz bloklagan ilovalarni yopish uchun ayni paytda qaysi ilova ochiqligini tekshiradi. U ilovalaringiz tarixini saqlamaydi va telefoningizdan hech narsa chiqmaydi.\n\nKeyingi ekranda FeedBlock Lite’ni topib, unga ruxsat bering.</string>
+    <string name="guard_continue">Davom etish</string>
+    <string name="guard_blocked_title">%1$s bloklangan</string>
+    <string name="guard_blocked_body">Bu ilovani yopiq tutishni oʻzingiz tanlagansiz.</string>
+    <string name="guard_go_home">Bosh ekranga oʻtish</string>
+    <string name="guard_channel">Ilovalarni bloklash</string>
+    <string name="guard_notification">Bloklangan ilovalar yopiq tutilmoqda</string>
+    <string name="guard_bank_hint">“Maxsus imkoniyatlar” yoniq paytda bank yoki UPI ilovalari ochilmayaptimi? Buning oʻrniga pastdagi “Ilovalarni bloklash”dan foydalaning: u ilovalarni usiz ham butunlay yopadi.</string>
+    <string name="guard_need_engine">Avval “Maxsus imkoniyatlar”ni yoki “Ilovalarni bloklash”ni yoqing.</string>
+</resources>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tagline">Шукайте, а не гортайте.</string>
+    <string name="status_on">Увімк.</string>
+    <string name="status_off">Вимк.</string>
+    <plurals name="blocked_today">
+        <item quantity="one">стрічку заблоковано сьогодні</item>
+        <item quantity="few">стрічки заблоковано сьогодні</item>
+        <item quantity="many">стрічок заблоковано сьогодні</item>
+        <item quantity="other">стрічки заблоковано сьогодні</item>
+    </plurals>
+    <string name="setup_title">Один крок до початку</string>
+    <string name="setup_body">На наступному екрані знайдіть FeedBlock і ввімкніть його.</string>
+    <string name="turn_on">Увімкнути</string>
+    <string name="help_show">Перемикач неактивний?</string>
+    <string name="help_hide">Сховати підказку</string>
+    <string name="help_restricted">Android блокує це для додатків, установлених не з Google Play. Щоб дозволити:\n1. Натисніть «Відкрити дані про додаток» нижче\n2. Натисніть ⋮ (угорі праворуч) → «Дозволити обмежені налаштування»\n3. Поверніться й натисніть «Увімкнути»</string>
+    <string name="open_app_info">Відкрити дані про додаток</string>
+    <string name="disclosure_title">Як працює FeedBlock</string>
+    <string name="agree_continue">Погодитися й продовжити</string>
+    <string name="not_now">Не зараз</string>
+
+    <string name="section_social">Соцмережі та відео</string>
+    <string name="section_short_video">Додатки коротких відео й мінісеріалів</string>
+    <string name="section_streaming">Стримінг</string>
+    <string name="section_tips">Корисні налаштування в самих додатках</string>
+    <string name="section_tools">Покращити блокування</string>
+    <string name="row_blocked">Заблоковано</string>
+    <string name="row_whole_app_blocked">Додаток заблоковано повністю</string>
+    <string name="row_nothing_blocked">Нічого не заблоковано</string>
+    <string name="expand">Розгорнути</string>
+    <string name="collapse">Згорнути</string>
+
+    <string name="tip_youtube_history">Вимкніть історію переглядів (Ви → Ваші дані в YouTube). Тоді YouTube перестане пропонувати відео на головній.</string>
+    <string name="tip_youtube_autoplay">Вимкніть автовідтворення в плеєрі, щоб наступне відео не вмикалося саме.</string>
+    <string name="tip_instagram_following">Натисніть логотип Instagram → «Підписки», щоб бачити лише акаунти, на які ви підписані, без рекомендацій.</string>
+    <string name="tip_netflix_autoplay">Профіль → Налаштування відтворення: вимкніть автовідтворення трейлерів і наступної серії.</string>
+
+    <string name="capture_title">Щось не блокується?</string>
+    <string name="capture_body">Протягом 3 хвилин зберігає структуру екранів, щоб можна було додати правило. Короткі підписи, як-от імена, можуть зберегтися. Нічого не залишає телефон, доки ви не натиснете «Поділитися».</string>
+    <string name="capture_running">Триває запис · залишилося %1$d:%2$02d. Відкрийте додаток і екрани, які треба блокувати.</string>
+    <string name="capture_start">Почати запис на 3 хв</string>
+    <string name="capture_stop">Зупинити</string>
+    <string name="capture_share">Поділитися (%1$d)</string>
+    <string name="capture_delete">Видалити записи</string>
+    <string name="capture_share_title">Поділитися записами</string>
+    <string name="capture_subject">Записи екрана FeedBlock</string>
+
+    <string name="cover_title">Приховано: %1$s</string>
+    <string name="cover_body">Шукайте те, що вам потрібно.</string>
+    <string name="cover_leave">Вийти з %1$s</string>
+    <string name="toast_blocked">Заблоковано: %1$s</string>
+    <string name="toast_shortcut_missing">Не вдалося знайти «%1$s». Скористайтеся кнопкою в самому додатку.</string>
+
+    <string name="shortcut_search_in">Пошук у %1$s</string>
+    <string name="shortcut_search">Пошук</string>
+    <string name="shortcut_subscriptions">Підписки</string>
+    <string name="shortcut_messages">Повідомлення</string>
+    <string name="shortcut_my_netflix">Мій Netflix</string>
+
+    <string name="f_whole_app">Заблокувати весь додаток</string>
+    <string name="f_whole_app_sub">%1$s взагалі не відкриватиметься</string>
+    <string name="f_tiktok_whole_sub">TikTok — це суцільна стрічка, тому його заблоковано повністю</string>
+    <string name="f_shorts">Shorts</string>
+    <string name="f_shorts_sub">Нескінченна стрічка вертикальних відео</string>
+    <string name="f_home_suggestions">Рекомендації на головній</string>
+    <string name="f_yt_home_sub">Приховує стрічку на головній. Пошук і підписки працюють</string>
+    <string name="f_reels">Reels</string>
+    <string name="f_ig_reels_sub">Reels, які друзі надсилають у повідомленнях, і далі відкриваються</string>
+    <string name="f_home_feed">Головна стрічка</string>
+    <string name="f_ig_home_sub">Приховує рекомендовані дописи. Повідомлення й пошук працюють</string>
+    <string name="f_explore">Explore</string>
+    <string name="f_ig_explore_sub">Приховує сітку дописів. Пошук працює</string>
+    <string name="f_reels_video">Reels і відео</string>
+    <string name="f_fb_reels_sub">Короткі відео та вкладка «Відео»</string>
+    <string name="f_news_feed">Стрічка новин</string>
+    <string name="f_fb_home_sub">Приховує стрічку. Пошук працює</string>
+    <string name="f_spotlight">Spotlight</string>
+    <string name="f_spotlight_sub">Чати й камера працюють</string>
+    <string name="f_clips">Clips</string>
+    <string name="f_clips_sub">Вкладка з короткими вертикальними відео</string>
+    <string name="f_nf_home_sub">Приховує добірки. Пошук і «Мій Netflix» працюють</string>
+    <string name="f_sub_short_dramas_videos">Короткі відео та мінісеріали</string>
+    <string name="f_sub_video_feed_live">Відеострічка та прямі трансляції</string>
+    <string name="f_sub_short_drama">Серії мінісеріалів</string>
+    <string name="f_sub_live_calls">Тепер переважно дзвінки й чати наживо</string>
+    <string name="f_sub_audio_rooms">Тепер переважно аудіокімнати наживо</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">ஸ்டேட்டஸ் &amp; அப்டேட்கள்</string>
+    <string name="f_status_sub">தொடர்புகளின் ஸ்டேட்டஸ்களையும் சேனல்களையும் மறைக்கும். சாட்களும் அழைப்புகளும் வழக்கம்போல் செயல்படும்</string>
+    <string name="shortcut_chats">சாட்கள்</string>
+    <string name="section_custom">உங்கள் ஆப்ஸ்</string>
+    <string name="custom_intro">வேறு எந்த ஆப்ஸையும் முழுமையாகத் தடுங்கள். திறந்த உடனே அது மூடிவிடும்.</string>
+    <string name="custom_add">ஆப்ஸைச் சேர்</string>
+    <string name="custom_search">ஆப்ஸைத் தேடு</string>
+    <string name="custom_blocked_sub">முழுமையாகத் தடுக்கப்பட்டது</string>
+    <string name="custom_remove">நீக்கு</string>
+    <string name="custom_none_left">சேர்க்க வேறு ஆப்ஸ் இல்லை.</string>
+    <string name="custom_note">அமைப்புகள், ஃபோன் ஆப்ஸ், முகப்புத் திரை ஆகியவற்றைத் தடுக்க முடியாது, அதனால் உங்கள் ஃபோனை எப்போதும் பயன்படுத்தலாம்.</string>
+</resources>

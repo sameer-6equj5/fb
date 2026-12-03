@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tagline">ଖୋଜନ୍ତୁ, ସ୍କ୍ରୋଲ ନୁହେଁ।</string>
+    <string name="status_on">ଚାଲୁ</string>
+    <string name="status_off">ବନ୍ଦ</string>
+    <plurals name="blocked_today">
+        <item quantity="one">ଫିଡ ଆଜି ବ୍ଲକ ହେଲା</item>
+        <item quantity="other">ଫିଡ ଆଜି ବ୍ଲକ ହେଲା</item>
+    </plurals>
+    <string name="setup_title">ଆରମ୍ଭ କରିବାକୁ ମାତ୍ର ଗୋଟିଏ ପଦକ୍ଷେପ</string>
+    <string name="setup_body">ପରବର୍ତ୍ତୀ ସ୍କ୍ରିନରେ FeedBlock ଖୋଜି ଏହାକୁ ଚାଲୁ କରନ୍ତୁ।</string>
+    <string name="turn_on">ଚାଲୁ କରନ୍ତୁ</string>
+    <string name="help_show">ସ୍ୱିଚ ଧୂସର ହୋଇଛି କି?</string>
+    <string name="help_hide">ସାହାଯ୍ୟ ଲୁଚାନ୍ତୁ</string>
+    <string name="help_restricted">Play Store ବାହାରୁ ଇନଷ୍ଟଲ କରାଯାଇଥିବା ଆପ ପାଇଁ Android ଏହାକୁ ବ୍ଲକ କରେ। ଅନୁମତି ଦେବାକୁ:\n1. ତଳେ ଥିବା ଆପ ସୂଚନା ଖୋଲନ୍ତୁ ଉପରେ ଟାପ କରନ୍ତୁ\n2. ⋮ (ଉପର ଡାହାଣ) → ପ୍ରତିବନ୍ଧିତ ସେଟିଂସକୁ ଅନୁମତି ଦିଅନ୍ତୁ ଉପରେ ଟାପ କରନ୍ତୁ\n3. ଫେରି ଆସି ଚାଲୁ କରନ୍ତୁ ଉପରେ ଟାପ କରନ୍ତୁ</string>
+    <string name="open_app_info">ଆପ ସୂଚନା ଖୋଲନ୍ତୁ</string>
+    <string name="disclosure_title">FeedBlock କିପରି କାମ କରେ</string>
+    <string name="agree_continue">ସହମତ ହୋଇ ଜାରି ରଖନ୍ତୁ</string>
+    <string name="not_now">ବର୍ତ୍ତମାନ ନୁହେଁ</string>
+
+    <string name="section_social">ସୋସିଆଲ ଓ ଭିଡିଓ</string>
+    <string name="section_short_video">ସର୍ଟ ଭିଡିଓ ଓ ଡ୍ରାମା ଆପ</string>
+    <string name="section_streaming">ଷ୍ଟ୍ରିମିଂ</string>
+    <string name="section_tips">ସାହାଯ୍ୟ କରୁଥିବା ବିଲ୍ଟ-ଇନ ସେଟିଂସ</string>
+    <string name="section_tools">ବ୍ଲକିଂକୁ ଉନ୍ନତ କରନ୍ତୁ</string>
+    <string name="row_blocked">ବ୍ଲକ କରାଯାଇଛି</string>
+    <string name="row_whole_app_blocked">ପୂରା ଆପ ବ୍ଲକ କରାଯାଇଛି</string>
+    <string name="row_nothing_blocked">କିଛି ବି ବ୍ଲକ ହୋଇନାହିଁ</string>
+    <string name="expand">ବିସ୍ତାର କରନ୍ତୁ</string>
+    <string name="collapse">ସଙ୍କୁଚିତ କରନ୍ତୁ</string>
+
+    <string name="tip_youtube_history">ଦେଖିବା ଇତିହାସ ବନ୍ଦ କରନ୍ତୁ (YouTubeରେ ଆପଣ → YouTubeରେ ଆପଣଙ୍କ ଡାଟା)। ତା\'ପରେ YouTube ହୋମରେ ଭିଡିଓ ସୁପାରିଶ କରିବା ବନ୍ଦ କରିଦିଏ।</string>
+    <string name="tip_youtube_autoplay">ଭିଡିଓ ପ୍ଲେୟାରରେ ଅଟୋପ୍ଲେ ବନ୍ଦ କରନ୍ତୁ, ଯାହାଦ୍ୱାରା ପରବର୍ତ୍ତୀ ଭିଡିଓ ନିଜେ ଆରମ୍ଭ ହେବ ନାହିଁ।</string>
+    <string name="tip_instagram_following">Instagram ଲୋଗୋ → ଫଲୋ କରୁଛନ୍ତି ଉପରେ ଟାପ କରନ୍ତୁ। ଏହାଦ୍ୱାରା କେବଳ ଆପଣ ଫଲୋ କରୁଥିବା ଆକାଉଣ୍ଟ ଦେଖାଯିବ, କୌଣସି ସୁପାରିଶ ନାହିଁ।</string>
+    <string name="tip_netflix_autoplay">ପ୍ରୋଫାଇଲ → ପ୍ଲେବ୍ୟାକ ସେଟିଂସ: ପ୍ରିଭ୍ୟୁ ଓ ପରବର୍ତ୍ତୀ ଏପିସୋଡର ଅଟୋପ୍ଲେ ବନ୍ଦ କରନ୍ତୁ।</string>
+
+    <string name="capture_title">କିଛି ବ୍ଲକ ହୋଇନାହିଁ କି?</string>
+    <string name="capture_body">3 ମିନିଟ ପର୍ଯ୍ୟନ୍ତ ସ୍କ୍ରିନ ଲେଆଉଟ ସେଭ କରେ, ଯାହାଦ୍ୱାରା ନିୟମ ଯୋଡ଼ାଯାଇପାରିବ। ନାମ ପରି ଛୋଟ ଲେବଲ ସେଭ ହୋଇପାରେ। ଆପଣ ସେୟାର କରନ୍ତୁ ଉପରେ ଟାପ ନ କରିବା ପର୍ଯ୍ୟନ୍ତ କିଛି ବି ଆପଣଙ୍କ ଫୋନ ବାହାରକୁ ଯାଏ ନାହିଁ।</string>
+    <string name="capture_running">କ୍ୟାପଚର ଚାଲିଛି · %1$d:%2$02d ବାକି। ଆପ ଏବଂ ବ୍ଲକ ହେବା ଉଚିତ ସ୍କ୍ରିନଗୁଡ଼ିକ ଖୋଲନ୍ତୁ।</string>
+    <string name="capture_start">3 ମିନିଟର କ୍ୟାପଚର ଆରମ୍ଭ କରନ୍ତୁ</string>
+    <string name="capture_stop">ବନ୍ଦ କରନ୍ତୁ</string>
+    <string name="capture_share">%1$d ସେୟାର କରନ୍ତୁ</string>
+    <string name="capture_delete">କ୍ୟାପଚର ଡିଲିଟ କରନ୍ତୁ</string>
+    <string name="capture_share_title">କ୍ୟାପଚର ସେୟାର କରନ୍ତୁ</string>
+    <string name="capture_subject">FeedBlock ସ୍କ୍ରିନ କ୍ୟାପଚର</string>
+
+    <string name="cover_title">%1$s ଲୁଚାଯାଇଛି</string>
+    <string name="cover_body">ଆପଣଙ୍କୁ ଯାହା ଦରକାର ତାହା ଖୋଜନ୍ତୁ।</string>
+    <string name="cover_leave">%1$s ଛାଡ଼ନ୍ତୁ</string>
+    <string name="toast_blocked">%1$s ବ୍ଲକ କରାଗଲା</string>
+    <string name="toast_shortcut_missing">%1$s ମିଳିଲା ନାହିଁ। ଆପର ନିଜ ବଟନ ବ୍ୟବହାର କରନ୍ତୁ।</string>
+
+    <string name="shortcut_search_in">%1$sରେ ଖୋଜନ୍ତୁ</string>
+    <string name="shortcut_search">ଖୋଜନ୍ତୁ</string>
+    <string name="shortcut_subscriptions">ସବସ୍କ୍ରିପସନ</string>
+    <string name="shortcut_messages">ମେସେଜ</string>
+    <string name="shortcut_my_netflix">My Netflix</string>
+
+    <string name="f_whole_app">ପୂରା ଆପ ବ୍ଲକ କରନ୍ତୁ</string>
+    <string name="f_whole_app_sub">%1$s ଆଦୌ ଖୋଲିହେବ ନାହିଁ</string>
+    <string name="f_tiktok_whole_sub">TikTok ପୂରା ଫିଡ ହିଁ, ତେଣୁ ଏହା ସମ୍ପୂର୍ଣ୍ଣ ବ୍ଲକ କରାଯାଏ</string>
+    <string name="f_shorts">Shorts</string>
+    <string name="f_shorts_sub">କେବେ ଶେଷ ନହେଉଥିବା ଭର୍ଟିକାଲ ଭିଡିଓ ଫିଡ</string>
+    <string name="f_home_suggestions">ହୋମ ସୁପାରିଶ</string>
+    <string name="f_yt_home_sub">ହୋମ ଫିଡ ଲୁଚାଏ। ସର୍ଚ୍ଚ ଓ ସବସ୍କ୍ରିପସନ କାମ କରିବ</string>
+    <string name="f_reels">Reels</string>
+    <string name="f_ig_reels_sub">ସାଙ୍ଗମାନେ DMରେ ପଠାଉଥିବା Reels ଏବେ ବି ଖୋଲିବ</string>
+    <string name="f_home_feed">ହୋମ ଫିଡ</string>
+    <string name="f_ig_home_sub">ସୁପାରିଶ କରାଯାଇଥିବା ପୋଷ୍ଟ ଲୁଚାଏ। ମେସେଜ ଓ ସର୍ଚ୍ଚ କାମ କରିବ</string>
+    <string name="f_explore">Explore</string>
+    <string name="f_ig_explore_sub">ଗ୍ରିଡ ଲୁଚାଏ। ସର୍ଚ୍ଚ କାମ କରିବ</string>
+    <string name="f_reels_video">Reels ଓ ଭିଡିଓ</string>
+    <string name="f_fb_reels_sub">ଛୋଟ ଭିଡିଓ ଏବଂ ଭିଡିଓ ଟାବ</string>
+    <string name="f_news_feed">News Feed</string>
+    <string name="f_fb_home_sub">ଫିଡ ଲୁଚାଏ। ସର୍ଚ୍ଚ କାମ କରିବ</string>
+    <string name="f_spotlight">Spotlight</string>
+    <string name="f_spotlight_sub">ଚାଟ ଓ କ୍ୟାମେରା କାମ କରିବ</string>
+    <string name="f_clips">Clips</string>
+    <string name="f_clips_sub">ଭର୍ଟିକାଲ ସର୍ଟ ଭିଡିଓ ଟାବ</string>
+    <string name="f_nf_home_sub">ଧାଡ଼ିଗୁଡ଼ିକ ଲୁଚାଏ। ସର୍ଚ୍ଚ ଓ My Netflix କାମ କରିବ</string>
+    <string name="f_sub_short_dramas_videos">ଛୋଟ ଭିଡିଓ ଓ ଡ୍ରାମା</string>
+    <string name="f_sub_video_feed_live">ଭିଡିଓ ଫିଡ ଓ ଲାଇଭ</string>
+    <string name="f_sub_short_drama">ଛୋଟ ଡ୍ରାମା ଏପିସୋଡ</string>
+    <string name="f_sub_live_calls">ଏବେ ଅଧିକାଂଶ ଲାଇଭ କଲ ଓ ଚାଟ</string>
+    <string name="f_sub_audio_rooms">ଏବେ ଅଧିକାଂଶ ଲାଇଭ ଅଡିଓ ରୁମ</string>
+</resources>

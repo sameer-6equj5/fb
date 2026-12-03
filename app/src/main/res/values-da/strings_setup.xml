@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">Kan en bank- eller UPI-app ikke åbnes?</string>
+    <string name="guard_done">Færdig</string>
+    <string name="keepalive_title">Hold FeedBlock kørende</string>
+    <string name="keepalive_battery">Tillad kørsel i baggrunden</string>
+    <string name="keepalive_autostart">Tillad automatisk start</string>
+</resources>

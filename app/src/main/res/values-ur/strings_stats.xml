@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">پچھلے 7 دن</string>
+    <plurals name="stats_total">
+        <item quantity="one">%1$d بار روکا گیا</item>
+        <item quantity="other">%1$d بار روکا گیا</item>
+    </plurals>
+    <string name="stats_top">سب سے زیادہ روکا گیا</string>
+    <string name="stats_monk">مونک موڈ: %1$s</string>
+    <string name="stats_empty">پچھلے 7 دنوں میں کچھ نہیں روکا گیا۔</string>
+    <string name="stats_private">صرف اسی فون پر رہتا ہے۔ کبھی کہیں نہیں بھیجا جاتا۔</string>
+    <string name="stats_hide">چھپائیں</string>
+    <string name="stats_reset">ری سیٹ کریں</string>
+    <string name="stats_hidden">اعداد و شمار چھپے ہوئے ہیں</string>
+    <string name="stats_show">دکھائیں</string>
+    <string name="stats_reset_title">اعداد و شمار ری سیٹ کریں؟</string>
+    <string name="stats_reset_body">اس سے آپ کی گنتی اور مونک موڈ کا وقت مٹ جائے گا۔ آپ کے بلاکس جیسے ہیں ویسے ہی رہیں گے۔</string>
+    <string name="stats_on_hidden">FeedBlock آن ہے</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">ہفتہ وار اعداد و شمار، صرف آپ کے فون پر</string>
+    <string name="premium_feature_monk">مونک موڈ: صرف کالز اور پیغامات، باقی سب ایپس بند رہتی ہیں</string>
+</resources>

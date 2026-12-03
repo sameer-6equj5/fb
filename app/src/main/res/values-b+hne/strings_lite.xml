@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lite-only lines derived from this language's existing translations (no new translation). -->
+<resources>
+    <string name="lite_keepalive_title">FeedBlock Lite ला चलत रहन देवव</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite चालू हे</string>
+    <string name="lite_strict_confirm_body">जब तक सख्त मोड चालू हे, तुमन ब्लॉक बंद नइ कर सकव अउ परीक्षा मोड नइ बदल सकव, अउ येला बंद करे बर 2 मिनट अगोरे ला परही।</string>
+</resources>

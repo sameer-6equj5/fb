@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">လွန်ခဲ့သော ၇ ရက်</string>
+    <plurals name="stats_total">
+        <item quantity="other">%1$d ကြိမ် ရပ်တန့်ခဲ့သည်</item>
+    </plurals>
+    <string name="stats_top">အများဆုံး ရပ်တန့်ခဲ့သည်</string>
+    <string name="stats_monk">Monk မုဒ်: %1$s</string>
+    <string name="stats_empty">လွန်ခဲ့သော ၇ ရက်အတွင်း ဘာမျှ ရပ်တန့်ခြင်း မရှိပါ။</string>
+    <string name="stats_private">ဤဖုန်းတွင်သာ သိမ်းထားသည်။ မည်သည့်နေရာသို့မျှ ဘယ်တော့မှ မပို့ပါ။</string>
+    <string name="stats_hide">ဖျောက်ရန်</string>
+    <string name="stats_reset">ပြန်စရန်</string>
+    <string name="stats_hidden">စာရင်းအင်းများ ဖျောက်ထားသည်</string>
+    <string name="stats_show">ပြရန်</string>
+    <string name="stats_reset_title">စာရင်းအင်းများ ပြန်စမလား။</string>
+    <string name="stats_reset_body">၎င်းသည် သင့်အရေအတွက်များနှင့် Monk မုဒ် အချိန်ကို ရှင်းလင်းပါမည်။ သင့်ပိတ်ဆို့မှုများ မပြောင်းလဲဘဲ ရှိနေပါမည်။</string>
+    <string name="stats_on_hidden">FeedBlock ဖွင့်ထားသည်</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">အပတ်စဉ် စာရင်းအင်းများ၊ သင့်ဖုန်းတွင်သာ သိမ်းထားသည်</string>
+    <string name="premium_feature_monk">Monk မုဒ်: ခေါ်ဆိုမှုနှင့် မက်ဆေ့ချ်များသာ၊ အခြားအက်ပ်အားလုံး ပိတ်ထားမည်</string>
+</resources>

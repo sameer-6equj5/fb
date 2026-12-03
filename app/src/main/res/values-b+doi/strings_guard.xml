@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">ऐप्प ब्लॉकिंग</string>
+    <string name="guard_body">Accessibility दे बगैर पूरे ऐप्प बंद करदा ऐ, तां जे बैंक ते UPI ऐप्प चलदे रौह्न। एह् Reels जां Shorts नेईं छपाई सकदा।</string>
+    <string name="guard_step_usage">Usage access दी इजाजत देओ</string>
+    <string name="guard_step_overlay">Display over other apps दी इजाजत देओ</string>
+    <string name="guard_on">चालू ऐ। Accessibility बंद होने पर बी ब्लॉक कीते गेदे ऐप्प बंद रौंह्दे न।</string>
+    <string name="guard_standby">तैयार ऐ। जदूं बी Accessibility बंद होऐ, एह् कम्म संभाली लैंदा ऐ।</string>
+    <string name="guard_disclosure_title">Usage access</string>
+    <string name="guard_disclosure_body">तुंदे ब्लॉक कीते गेदे ऐप्प बंद करने आस्तै FeedBlock Lite दिखदा ऐ जे इस बेल्लै केह्ड़ा ऐप्प खुल्ला ऐ। एह् तुंदी ऐप्प हिस्ट्री नेईं रखदा, ते किश बी तुंदे फोन थमां बाह्र नेईं जंदा।\n\nअगली स्क्रीन पर FeedBlock Lite लब्भो ते उसगी इजाजत देओ।</string>
+    <string name="guard_continue">अग्गें बधो</string>
+    <string name="guard_blocked_title">%1$s ब्लॉक ऐ</string>
+    <string name="guard_blocked_body">तुसें एह् ऐप्प बंद रक्खना चुनेआ ऐ।</string>
+    <string name="guard_go_home">होम स्क्रीन पर जाओ</string>
+    <string name="guard_channel">ऐप्प ब्लॉकिंग</string>
+    <string name="guard_notification">ब्लॉक कीते गेदे ऐप्प बंद रक्खे जा करदे न</string>
+    <string name="guard_bank_hint">Accessibility चालू होने पर बैंक जां UPI ऐप्प नेईं खुलदे? इसदे बजाए थल्लै ऐप्प ब्लॉकिंग बरतो: एह् Accessibility दे बगैर पूरे ऐप्प बंद करदा ऐ।</string>
+    <string name="guard_need_engine">पैह्लें Accessibility जां ऐप्प ब्लॉकिंग चालू करो।</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">Seneste 7 dage</string>
+    <plurals name="stats_total">
+        <item quantity="one">Stoppet %1$d gang</item>
+        <item quantity="other">Stoppet %1$d gange</item>
+    </plurals>
+    <string name="stats_top">Stoppet oftest</string>
+    <string name="stats_monk">Munketilstand: %1$s</string>
+    <string name="stats_empty">Intet stoppet de seneste 7 dage.</string>
+    <string name="stats_private">Gemmes kun på denne telefon. Sendes aldrig nogen steder hen.</string>
+    <string name="stats_hide">Skjul</string>
+    <string name="stats_reset">Nulstil</string>
+    <string name="stats_hidden">Statistikken er skjult</string>
+    <string name="stats_show">Vis</string>
+    <string name="stats_reset_title">Vil du nulstille statistikken?</string>
+    <string name="stats_reset_body">Dette sletter dine tællinger og din tid i munketilstand. Dine blokeringer bliver, som de er.</string>
+    <string name="stats_on_hidden">FeedBlock er slået til</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_monk">Munketilstand: kun opkald og beskeder, alle andre apps forbliver lukket</string>
+    <string name="premium_feature_stats">Ugentlig statistik, der kun gemmes på din telefon</string>
+</resources>

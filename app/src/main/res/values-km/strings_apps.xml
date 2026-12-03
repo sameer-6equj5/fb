@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">ជ្រើសរើសទាំងអស់</string>
+    <plurals name="custom_block_n">
+        <item quantity="other">ទប់ស្កាត់កម្មវិធី %1$d</item>
+    </plurals>
+    <string name="custom_block_all">ទប់ស្កាត់កម្មវិធីទាំងអស់</string>
+    <string name="custom_block_all_sub">អ្វីៗទាំងអស់បិទ លើកលែងតែការហៅ និងសារ</string>
+    <string name="custom_block_all_title">ទប់ស្កាត់កម្មវិធីទាំងអស់?</string>
+    <string name="custom_block_all_body">កម្មវិធីនីមួយៗនឹងបិទពេលបើក។ ការហៅ សារ ការកំណត់ និងក្ដារចុច នៅតែដំណើរការ។ អ្នកអាចបិទមុខងារនេះវិញនៅទីនេះបានគ្រប់ពេល។</string>
+    <string name="custom_block_all_confirm">ទប់ស្កាត់ទាំងអស់</string>
+    <string name="custom_unblock_all">ឈប់ទប់ស្កាត់ទាំងអស់</string>
+    <string name="custom_unblock_all_title">ឈប់ទប់ស្កាត់កម្មវិធីទាំងអស់?</string>
+    <string name="custom_unblock_all_body">កម្មវិធីនីមួយៗក្នុងបញ្ជីនេះនឹងអាចបើកបានវិញ ហើយកម្មវិធីដែល “ទប់ស្កាត់កម្មវិធីទាំងអស់” បានបិទក៏អាចបើកបានវិញដែរ។</string>
+</resources>

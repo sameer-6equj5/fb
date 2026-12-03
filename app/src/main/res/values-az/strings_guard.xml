@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">Tətbiq bloklama</string>
+    <string name="guard_body">Tətbiqləri Əlçatımlılıq olmadan bütövlükdə bağlayır ki, bank və UPI tətbiqləri işləməyə davam etsin. Reels və ya Shorts-u gizlədə bilmir.</string>
+    <string name="guard_step_usage">İstifadə girişinə icazə verin</string>
+    <string name="guard_step_overlay">Digər tətbiqlər üzərindən göstərməyə icazə verin</string>
+    <string name="guard_on">Aktiv. Əlçatımlılıq söndürülmüş olsa belə, bloklanmış tətbiqlər bağlı qalır.</string>
+    <string name="guard_standby">Hazırdır. Əlçatımlılıq söndürülən kimi işi öz üzərinə götürür.</string>
+    <string name="guard_disclosure_title">İstifadə girişi</string>
+    <string name="guard_disclosure_body">FeedBlock blokladığınız tətbiqləri bağlamaq üçün hazırda hansı tətbiqin açıq olduğunu yoxlayır. Tətbiq tarixçənizi saxlamır və telefonunuzdan heç nə çıxmır.\n\nNövbəti ekranda FeedBlock-u tapın və ona icazə verin.</string>
+    <string name="guard_continue">Davam edin</string>
+    <string name="guard_blocked_title">%1$s bloklanıb</string>
+    <string name="guard_blocked_body">Bu tətbiqi bağlı saxlamağı özünüz seçmisiniz.</string>
+    <string name="guard_go_home">Əsas ekrana keçin</string>
+    <string name="guard_channel">Tətbiq bloklama</string>
+    <string name="guard_notification">Bloklanmış tətbiqlər bağlı saxlanılır</string>
+    <string name="guard_bank_hint">Əlçatımlılıq aktiv olarkən bank və ya UPI tətbiqləri açılmır? Əvəzində aşağıdakı Tətbiq bloklama funksiyasından istifadə edin: o, tətbiqləri Əlçatımlılıq olmadan bütövlükdə bağlayır.</string>
+    <string name="guard_need_engine">Əvvəlcə Əlçatımlılığı və ya Tətbiq bloklamanı aktiv edin.</string>
+</resources>

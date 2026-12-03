@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Pilih semua</string>
+    <plurals name="custom_block_n">
+        <item quantity="other">Blokir %1$d aplikasi</item>
+    </plurals>
+    <string name="custom_block_all">Blokir semua aplikasi</string>
+    <string name="custom_block_all_sub">Semua ditutup kecuali panggilan dan pesan</string>
+    <string name="custom_block_all_title">Blokir semua aplikasi?</string>
+    <string name="custom_block_all_body">Setiap aplikasi langsung tertutup saat dibuka. Panggilan, pesan, Setelan, dan keyboard tetap berfungsi. Anda bisa membatalkannya di sini kapan saja.</string>
+    <string name="custom_block_all_confirm">Blokir semua</string>
+    <string name="custom_unblock_all">Buka blokir semua</string>
+    <string name="custom_unblock_all_title">Buka blokir semua aplikasi?</string>
+    <string name="custom_unblock_all_body">Setiap aplikasi di daftar ini akan bisa dibuka lagi, begitu juga aplikasi yang dimatikan oleh “Blokir semua aplikasi”.</string>
+</resources>

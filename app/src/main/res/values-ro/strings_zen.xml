@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Mod călugăr</string>
+    <string name="zen_sub">Doar apeluri și mesaje. Toate celelalte aplicații rămân închise.</string>
+    <string name="zen_how_long">Pentru cât timp?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d minut</item>
+        <item quantity="few">%1$d minute</item>
+        <item quantity="other">%1$d de minute</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d oră</item>
+        <item quantity="few">%1$d ore</item>
+        <item quantity="other">%1$d de ore</item>
+    </plurals>
+    <string name="zen_until_off">Până îl dezactivez</string>
+    <string name="zen_start">Pornește modul călugăr</string>
+    <string name="zen_left">Mod călugăr · încă %1$s</string>
+    <string name="zen_on">Modul călugăr este activat</string>
+    <string name="zen_end">Oprește modul călugăr</string>
+    <string name="zen_also_allow">Permite și</string>
+    <string name="zen_also_allow_hint">De exemplu, Maps, o aplicație de plăți sau una pentru studiu.</string>
+    <string name="zen_note">Setările, ecranul de pornire, tastatura și apelurile de urgență funcționează mereu.</string>
+    <string name="zen_toast">Mod călugăr: acum doar apeluri și mesaje</string>
+</resources>

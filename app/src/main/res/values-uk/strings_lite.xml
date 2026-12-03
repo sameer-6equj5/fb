@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">Тримайте додатки, що відволікають, закритими.</string>
+    <string name="lite_setup_title">Два кроки до початку</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="one">додаток зупинено сьогодні</item>
+        <item quantity="few">додатки зупинено сьогодні</item>
+        <item quantity="many">додатків зупинено сьогодні</item>
+        <item quantity="other">додатка зупинено сьогодні</item>
+    </plurals>
+    <string name="lite_keepalive_title">Щоб FeedBlock Lite не зупинявся</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite увімкнено</string>
+    <string name="lite_strict_confirm_body">Поки суворий режим увімкнено, не можна вимикати блокування чи змінювати режим іспиту, а щоб вимкнути його, треба зачекати 2 хвилини.\n\nВін діє лише всередині FeedBlock Lite: налаштування Android залишаються під вашим контролем.</string>
+</resources>

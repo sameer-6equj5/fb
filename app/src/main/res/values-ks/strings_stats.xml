@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">پَتِم 7 دۄہ</string>
+    <plurals name="stats_total">
+        <item quantity="one">%1$d لٹہٕ روکنہٕ آمُت</item>
+        <item quantity="other">%1$d لٹہٕ روکنہٕ آمُت</item>
+    </plurals>
+    <string name="stats_top">سارِوٕے کھوتہٕ زیادٕ روکنہٕ آمُت</string>
+    <string name="stats_monk">مونک موڈ: %1$s</string>
+    <string name="stats_empty">پَتِمیو 7 دۄہن منٛز آو نہٕ کینٛہہ تہِ روکنہٕ۔</string>
+    <string name="stats_private">صرف یتھ فونس پیٚٹھ تھاونہٕ یِوان۔ زانٛہہ چھُنہٕ کُنہِ سوزنہٕ یِوان۔</string>
+    <string name="stats_hide">چھُپٲوِو</string>
+    <string name="stats_reset">ری سیٹ کٔرِو</string>
+    <string name="stats_hidden">اعداد و شمار چھِ چھُپاونہٕ آمٕتۍ</string>
+    <string name="stats_show">ہاوِو</string>
+    <string name="stats_reset_title">اعداد و شمار ری سیٹ کرَو؟</string>
+    <string name="stats_reset_body">یِمہِ سٟتۍ گژھن تۄہٕنٛز گنٛزرٕ تہٕ مونک موڈُک وقت صاف۔ تۄہٕنٛدۍ بلاک روزن یِتھۍ پٲٹھۍ۔</string>
+    <string name="stats_on_hidden">FeedBlock چھُ آن</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">ہفتہٕ وار اعداد و شمار، صرف تۄہٕنٛدِس فونس پیٚٹھ</string>
+    <string name="premium_feature_monk">مونک موڈ: صرف کال تہٕ میسج، باقی سارٕ ایپ روزن بند</string>
+</resources>

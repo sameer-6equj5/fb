@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">ಆ್ಯಪ್ ಬ್ಲಾಕಿಂಗ್</string>
+    <string name="guard_body">Accessibility ದಾಂತೆ ಇಡೀ ಆ್ಯಪ್‌ಲೆನ್ ಬಂದ್ ಮಲ್ಪುಂಡು, ಅಂಚಾದ್ ಬ್ಯಾಂಕ್ ಬೊಕ್ಕ UPI ಆ್ಯಪ್‌ಲು ಕೆಲಸ ಮಲ್ತೊಂದು ಉಪ್ಪುಂಡು. ಉಂದು Reels ಅತ್ತ್ಂಡ Shorts ನ್ ದೆಂಗಾಯೆರೆ ಆಪುಜಿ.</string>
+    <string name="guard_step_usage">Usage access ಗ್ ಅನುಮತಿ ಕೊರ್ಲೆ</string>
+    <string name="guard_step_overlay">Display over other apps ಗ್ ಅನುಮತಿ ಕೊರ್ಲೆ</string>
+    <string name="guard_on">ಆನ್ ಉಂಡು. Accessibility ಆಫ್ ಇತ್ತ್ಂಡಲಾ ಬ್ಲಾಕ್ ಮಲ್ತಿನ ಆ್ಯಪ್‌ಲು ಬಂದ್ ಉಪ್ಪುಂಡು.</string>
+    <string name="guard_standby">ತಯಾರ್ ಉಂಡು. Accessibility ಆಫ್ ಆನಗ ಉಂದು ಕೆಲಸ ದೆತೊನುಂಡು.</string>
+    <string name="guard_disclosure_title">Usage access</string>
+    <string name="guard_disclosure_body">ಈರ್ ಬ್ಲಾಕ್ ಮಲ್ತಿನ ಆ್ಯಪ್‌ಲೆನ್ ಬಂದ್ ಮಲ್ಪೆರೆ, ಇತ್ತೆ ಓವು ಆ್ಯಪ್ ಓಪನ್ ಉಂಡು ಪಂದ್ FeedBlock Lite ತೂಪುಂಡು. ಅವು ಈರೆನ ಆ್ಯಪ್ ಹಿಸ್ಟರಿನ್ ದೀಪುಜಿ, ಬೊಕ್ಕ ದಾಲ ಈರೆನ ಫೋನ್‌ಡ್ದ್ ಪಿದಯಿ ಪೋಪುಜಿ.\n\nನನತ ಸ್ಕ್ರೀನ್‌ಡ್ FeedBlock Lite ನ್ ನಾಡ್ದ್ ಅವೆಕ್ ಅನುಮತಿ ಕೊರ್ಲೆ.</string>
+    <string name="guard_continue">ದುಂಬು ಪೋಲೆ</string>
+    <string name="guard_blocked_title">%1$s ಬ್ಲಾಕ್ ಆತ್ಂಡ್</string>
+    <string name="guard_blocked_body">ಈ ಆ್ಯಪ್‌ನ್ ಬಂದ್ ದೀಯೆರೆ ಈರೇ ಆಯ್ಕೆ ಮಲ್ತರ್.</string>
+    <string name="guard_go_home">ಹೋಮ್ ಸ್ಕ್ರೀನ್‌ಗ್ ಪೋಲೆ</string>
+    <string name="guard_channel">ಆ್ಯಪ್ ಬ್ಲಾಕಿಂಗ್</string>
+    <string name="guard_notification">ಬ್ಲಾಕ್ ಮಲ್ತಿನ ಆ್ಯಪ್‌ಲೆನ್ ಬಂದ್ ದೀವೊಂದುಂಡು</string>
+    <string name="guard_bank_hint">Accessibility ಆನ್ ಉಪ್ಪುನಗ ಬ್ಯಾಂಕ್ ಅತ್ತ್ಂಡ UPI ಆ್ಯಪ್‌ಲು ಓಪನ್ ಆಪುಜಾ? ಅಯಿತ ಬದಲ್ ತಿರ್ತ್ ಉಪ್ಪುನ ಆ್ಯಪ್ ಬ್ಲಾಕಿಂಗ್ ಉಪಯೋಗ ಮಲ್ಪುಲೆ: ಅವು Accessibility ದಾಂತೆ ಇಡೀ ಆ್ಯಪ್‌ಲೆನ್ ಬಂದ್ ಮಲ್ಪುಂಡು.</string>
+    <string name="guard_need_engine">ಸುರುಕು Accessibility ಅತ್ತ್ಂಡ ಆ್ಯಪ್ ಬ್ಲಾಕಿಂಗ್ ಆನ್ ಮಲ್ಪುಲೆ.</string>
+</resources>

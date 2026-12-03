@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">Blokovanie aplikácií</string>
+    <string name="guard_body">Zatvára celé aplikácie bez Dostupnosti, takže bankové a UPI aplikácie fungujú ďalej. Nevie skryť Reels ani Shorts.</string>
+    <string name="guard_step_usage">Povoliť prístup k dátam o používaní</string>
+    <string name="guard_step_overlay">Povoliť zobrazenie cez iné aplikácie</string>
+    <string name="guard_on">Zapnuté. Zablokované aplikácie zostávajú zatvorené, aj keď je Dostupnosť vypnutá.</string>
+    <string name="guard_standby">Pripravené. Prevezme blokovanie vždy, keď je Dostupnosť vypnutá.</string>
+    <string name="guard_disclosure_title">Prístup k dátam o používaní</string>
+    <string name="guard_disclosure_body">FeedBlock Lite zisťuje, ktorá aplikácia je práve otvorená, aby zavrel tie, ktoré máš zablokované. Históriu tvojich aplikácií neuchováva a z telefónu nič neodchádza.\n\nNa ďalšej obrazovke nájdi FeedBlock Lite a povoľ ho.</string>
+    <string name="guard_continue">Pokračovať</string>
+    <string name="guard_blocked_title">Aplikácia %1$s je zablokovaná</string>
+    <string name="guard_blocked_body">Podľa tvojho rozhodnutia zostáva táto aplikácia zatvorená.</string>
+    <string name="guard_go_home">Prejsť na plochu</string>
+    <string name="guard_channel">Blokovanie aplikácií</string>
+    <string name="guard_notification">Zablokované aplikácie zostávajú zatvorené</string>
+    <string name="guard_bank_hint">Bankové alebo UPI aplikácie sa neotvoria, kým je Dostupnosť zapnutá? Použi namiesto nej Blokovanie aplikácií nižšie: zatvára celé aplikácie aj bez nej.</string>
+    <string name="guard_need_engine">Najprv zapni Dostupnosť alebo Blokovanie aplikácií.</string>
+</resources>

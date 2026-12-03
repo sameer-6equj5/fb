@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tagline">Sök, scrolla inte.</string>
+    <string name="status_on">På</string>
+    <string name="status_off">Av</string>
+    <plurals name="blocked_today">
+        <item quantity="one">flöde blockerat i dag</item>
+        <item quantity="other">flöden blockerade i dag</item>
+    </plurals>
+    <string name="setup_title">Ett steg för att komma igång</string>
+    <string name="setup_body">Leta upp FeedBlock på nästa skärm och aktivera den.</string>
+    <string name="turn_on">Aktivera</string>
+    <string name="help_show">Är reglaget nedtonat?</string>
+    <string name="help_hide">Dölj hjälp</string>
+    <string name="help_restricted">Android blockerar detta för appar som installerats utanför Play Store. Så här tillåter du det:\n1. Tryck på Öppna Appinfo nedan\n2. Tryck på ⋮ (uppe till höger) → Tillåt begränsade inställningar\n3. Kom tillbaka och tryck på Aktivera</string>
+    <string name="open_app_info">Öppna Appinfo</string>
+    <string name="disclosure_title">Så fungerar FeedBlock</string>
+    <string name="agree_continue">Godkänn och fortsätt</string>
+    <string name="not_now">Inte nu</string>
+
+    <string name="section_social">Socialt och video</string>
+    <string name="section_short_video">Kortvideo- och dramaappar</string>
+    <string name="section_streaming">Streaming</string>
+    <string name="section_tips">Inbyggda inställningar som hjälper</string>
+    <string name="section_tools">Förbättra blockeringen</string>
+    <string name="row_blocked">Blockerat</string>
+    <string name="row_whole_app_blocked">Hela appen blockerad</string>
+    <string name="row_nothing_blocked">Inget blockerat</string>
+    <string name="expand">Expandera</string>
+    <string name="collapse">Komprimera</string>
+
+    <string name="tip_youtube_history">Stäng av visningshistoriken (Du → Din data i YouTube). Då slutar YouTube föreslå videor på Startsida.</string>
+    <string name="tip_youtube_autoplay">Stäng av Automatisk uppspelning i videospelaren så att nästa video inte startar av sig själv.</string>
+    <string name="tip_instagram_following">Tryck på Instagram-loggan → Följer för att bara se konton du följer, utan förslag.</string>
+    <string name="tip_netflix_autoplay">Profil → Uppspelningsinställningar: stäng av automatisk uppspelning av förhandsvisningar och nästa avsnitt.</string>
+
+    <string name="capture_title">Är något inte blockerat?</string>
+    <string name="capture_body">Sparar skärmlayouter i 3 minuter, så att en regel kan läggas till. Korta etiketter som namn kan sparas. Inget lämnar telefonen om du inte trycker på Dela.</string>
+    <string name="capture_running">Spelar in · %1$d:%2$02d kvar. Öppna appen och skärmarna som borde blockeras.</string>
+    <string name="capture_start">Starta inspelning i 3 min</string>
+    <string name="capture_stop">Stoppa</string>
+    <string name="capture_share">Dela %1$d</string>
+    <string name="capture_delete">Radera inspelningar</string>
+    <string name="capture_share_title">Dela inspelningar</string>
+    <string name="capture_subject">Skärminspelningar från FeedBlock</string>
+
+    <string name="cover_title">%1$s har dolts</string>
+    <string name="cover_body">Sök efter det du behöver.</string>
+    <string name="cover_leave">Lämna %1$s</string>
+    <string name="toast_blocked">%1$s har blockerats</string>
+    <string name="toast_shortcut_missing">Hittade inte %1$s. Använd appens egen knapp.</string>
+
+    <string name="shortcut_search_in">Sök i %1$s</string>
+    <string name="shortcut_search">Sök</string>
+    <string name="shortcut_subscriptions">Prenumerationer</string>
+    <string name="shortcut_messages">Meddelanden</string>
+    <string name="shortcut_my_netflix">Mitt Netflix</string>
+
+    <string name="f_whole_app">Blockera hela appen</string>
+    <string name="f_whole_app_sub">%1$s går inte att öppna alls</string>
+    <string name="f_tiktok_whole_sub">TikTok är bara flöde, så den blockeras helt</string>
+    <string name="f_shorts">Shorts</string>
+    <string name="f_shorts_sub">Det oändliga flödet av vertikala videor</string>
+    <string name="f_home_suggestions">Förslag på Startsida</string>
+    <string name="f_yt_home_sub">Döljer flödet på Startsida. Sök och prenumerationer fungerar fortfarande</string>
+    <string name="f_reels">Reels</string>
+    <string name="f_ig_reels_sub">Reels som vänner skickar i DM går fortfarande att öppna</string>
+    <string name="f_home_feed">Hemflöde</string>
+    <string name="f_ig_home_sub">Döljer föreslagna inlägg. Meddelanden och sök fungerar fortfarande</string>
+    <string name="f_explore">Utforska</string>
+    <string name="f_ig_explore_sub">Döljer rutnätet. Sök fungerar fortfarande</string>
+    <string name="f_reels_video">Reels och Video</string>
+    <string name="f_fb_reels_sub">Korta videor och fliken Video</string>
+    <string name="f_news_feed">Nyhetsflöde</string>
+    <string name="f_fb_home_sub">Döljer flödet. Sök fungerar fortfarande</string>
+    <string name="f_spotlight">Spotlight</string>
+    <string name="f_spotlight_sub">Chattar och kameran fungerar fortfarande</string>
+    <string name="f_clips">Clips</string>
+    <string name="f_clips_sub">Fliken med korta vertikala videor</string>
+    <string name="f_nf_home_sub">Döljer raderna. Sök och Mitt Netflix fungerar fortfarande</string>
+    <string name="f_sub_short_dramas_videos">Korta videor och draman</string>
+    <string name="f_sub_video_feed_live">Videoflöde och live</string>
+    <string name="f_sub_short_drama">Korta dramaavsnitt</string>
+    <string name="f_sub_live_calls">Nu mest livesamtal och chatt</string>
+    <string name="f_sub_audio_rooms">Nu mest liveljudrum</string>
+</resources>

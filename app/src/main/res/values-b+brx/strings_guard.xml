@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">एप ब्लकिं</string>
+    <string name="guard_body">Accessibility गैयासैनो गासै एपखौ बन्द खालामो, जाहाथे बेंक आरो UPI एपफोरा हाबा मावनो थायो। बेयो Reels एबा Shorts खौ दोनखुनो हाया।</string>
+    <string name="guard_step_usage">Usage access नि गनायथि हो</string>
+    <string name="guard_step_overlay">Display over other apps नि गनायथि हो</string>
+    <string name="guard_on">अन। Accessibility अफ थाब्लाबो ब्लक खालामनाय एपफोरा बन्दनो थायो।</string>
+    <string name="guard_standby">थियारि। Accessibility अफ जाब्ला, बेयो हाबाखौ लायो।</string>
+    <string name="guard_disclosure_title">Usage access</string>
+    <string name="guard_disclosure_body">नोंथाङा ब्लक खालामनाय एपफोरखौ बन्द खालामनो थाखाय FeedBlock Lite आ दा बबे एपआ खेवजानाय दं बेखौ नायो। बेयो नोंथाङनि एपनि जारिमिनखौ दोनथि होआ, आरो जेबो नोंथाङनि फोननिफ्राय ओंखारा।\n\nउननि स्क्रीनाव FeedBlock Lite खौ नागिरना गनायथि हो।</string>
+    <string name="guard_continue">सिगाङाव थां</string>
+    <string name="guard_blocked_title">%1$s ब्लक जादों</string>
+    <string name="guard_blocked_body">नोंथाङा बे एपखौ बन्द खालामना दोननो सायखबाय।</string>
+    <string name="guard_go_home">होम स्क्रीनाव थां</string>
+    <string name="guard_channel">एप ब्लकिं</string>
+    <string name="guard_notification">ब्लक खालामनाय एपफोरखौ बन्द खालामना दोनो</string>
+    <string name="guard_bank_hint">Accessibility अन थाब्ला बेंक एबा UPI एपफोरा खेवजाया? बेनि सोलायै गाहायनि एप ब्लकिं खौ बाहाय: बेयो Accessibility गैयासैनो गासै एपखौ बन्द खालामो।</string>
+    <string name="guard_need_engine">गिबियाव Accessibility एबा एप ब्लकिं खौ अन खालाम।</string>
+</resources>

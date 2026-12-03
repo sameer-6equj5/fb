@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="try_open">Dene: %1$s uygulamasını aç</string>
+    <string name="capture_link">Engellenmeyen bir şey mi var?</string>
+</resources>

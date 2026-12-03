@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">آخري 7 ڏينهن</string>
+    <plurals name="stats_total">
+        <item quantity="one">%1$d ڀيرو روڪيو ويو</item>
+        <item quantity="other">%1$d ڀيرا روڪيو ويو</item>
+    </plurals>
+    <string name="stats_top">سڀ کان وڌيڪ روڪيل</string>
+    <string name="stats_monk">مونڪ موڊ: %1$s</string>
+    <string name="stats_empty">آخري 7 ڏينهن ۾ ڪجهه به نه روڪيو ويو.</string>
+    <string name="stats_private">رڳو هن فون تي رهي ٿو. ڪڏهن به ڪٿي نٿو موڪليو وڃي.</string>
+    <string name="stats_hide">لڪايو</string>
+    <string name="stats_reset">ري سيٽ ڪريو</string>
+    <string name="stats_hidden">انگ اکر لڪيل آهن</string>
+    <string name="stats_show">ڏيکاريو</string>
+    <string name="stats_reset_title">انگ اکر ري سيٽ ڪجن؟</string>
+    <string name="stats_reset_body">ان سان توهان جي ڳڻپ ۽ مونڪ موڊ جو وقت ختم ٿي ويندو. توهان جا بلاڪ جيئن آهن تيئن رهندا.</string>
+    <string name="stats_on_hidden">FeedBlock آن آهي</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">هفتيوار انگ اکر، رڳو توهان جي فون تي</string>
+    <string name="premium_feature_monk">مونڪ موڊ: رڳو ڪالون ۽ پيغام، ٻيون سڀ ايپس بند رهن ٿيون</string>
+</resources>

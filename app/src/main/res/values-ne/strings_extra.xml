@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Status &amp; Updates</string>
+    <string name="f_status_sub">सम्पर्कहरूका Status र Channels लुकाउँछ। च्याट र कल अझै चल्छन्</string>
+    <string name="shortcut_chats">Chats</string>
+    <string name="section_custom">तपाईंका एपहरू</string>
+    <string name="custom_intro">अरू कुनै पनि एप पूरै ब्लक गर्नुहोस्। खुल्नेबित्तिकै यो बन्द हुन्छ।</string>
+    <string name="custom_add">एप थप्नुहोस्</string>
+    <string name="custom_search">एप खोज्नुहोस्</string>
+    <string name="custom_blocked_sub">पूरै ब्लक गरिएको</string>
+    <string name="custom_remove">हटाउनुहोस्</string>
+    <string name="custom_none_left">थप्नका लागि अरू एप छैनन्।</string>
+    <string name="custom_note">सेटिङ, फोन एप र होम स्क्रिन ब्लक गर्न मिल्दैन, त्यसैले तपाईं सधैं आफ्नो फोन चलाउन सक्नुहुन्छ।</string>
+</resources>

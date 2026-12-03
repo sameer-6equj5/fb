@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lite-only lines derived from this language's existing translations (no new translation). -->
+<resources>
+    <string name="lite_keepalive_title">FeedBlock Lite চলাইরিবা থম্বিযু</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite অন ওইরি</string>
+    <string name="lite_strict_confirm_body">স্ট্রিক্ট মোড অন ওইরিঙৈদা, নহাক্না ব্লকশিং অফ তৌবা নত্রগা চাংয়েং মোড হোংদোকপা ঙমলোই, অমসুং মসি অফ তৌনবা মিনিট 2 ঙাইরগদবনি।</string>
+</resources>

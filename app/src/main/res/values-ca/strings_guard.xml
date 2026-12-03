@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">Bloqueig d\'aplicacions</string>
+    <string name="guard_body">Tanca aplicacions senceres sense Accessibilitat, perquè les aplicacions del banc i d\'UPI continuïn funcionant. No pot amagar Reels ni Shorts.</string>
+    <string name="guard_step_usage">Permet l\'accés a dades d\'ús</string>
+    <string name="guard_step_overlay">Permet mostrar sobre altres aplicacions</string>
+    <string name="guard_on">Activat. Les aplicacions bloquejades es mantenen tancades, fins i tot amb Accessibilitat desactivada.</string>
+    <string name="guard_standby">A punt. Entra en acció sempre que Accessibilitat estigui desactivada.</string>
+    <string name="guard_disclosure_title">Accés a dades d\'ús</string>
+    <string name="guard_disclosure_body">FeedBlock Lite comprova quina aplicació està oberta ara mateix, per tancar les que has bloquejat. No guarda el teu historial d\'aplicacions, i res no surt del teu telèfon.\n\nA la pantalla següent, busca FeedBlock Lite i dona-li permís.</string>
+    <string name="guard_continue">Continua</string>
+    <string name="guard_blocked_title">%1$s està bloquejat</string>
+    <string name="guard_blocked_body">Has triat mantenir tancada aquesta aplicació.</string>
+    <string name="guard_go_home">Ves a la pantalla d\'inici</string>
+    <string name="guard_channel">Bloqueig d\'aplicacions</string>
+    <string name="guard_notification">Mantenint tancades les aplicacions bloquejades</string>
+    <string name="guard_bank_hint">Les aplicacions del banc o d\'UPI no s\'obren mentre Accessibilitat està activada? Fes servir Bloqueig d\'aplicacions aquí sota: tanca aplicacions senceres sense necessitar-la.</string>
+    <string name="guard_need_engine">Primer activa Accessibilitat o Bloqueig d\'aplicacions.</string>
+</resources>

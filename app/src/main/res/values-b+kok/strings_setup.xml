@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">बँक वा UPI ॲप उगडना?</string>
+    <string name="guard_done">जालें</string>
+    <string name="keepalive_title">FeedBlock चालू दवरात</string>
+    <string name="keepalive_battery">बॅकग्राउंडांत चलपाची परवानगी दियात</string>
+    <string name="keepalive_autostart">Auto-start ची परवानगी दियात</string>
+</resources>

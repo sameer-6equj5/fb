@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">जम्मो चुनव</string>
+    <plurals name="custom_block_n">
+    <item quantity="one">%1$d ऐप ब्लॉक करव</item>
+    <item quantity="other">%1$d ऐप ब्लॉक करव</item>
+    </plurals>
+    <string name="custom_block_all">जम्मो ऐप ब्लॉक करव</string>
+    <string name="custom_block_all_sub">कॉल अउ मैसेज ला छोड़ के सब्बो कुछ बंद हो जाथे</string>
+    <string name="custom_block_all_title">जम्मो ऐप ब्लॉक करव?</string>
+    <string name="custom_block_all_body">हर ऐप खुलतेच बंद हो जाथे। कॉल, मैसेज, सेटिंग अउ कीबोर्ड काम करत रइही। तुमन इहां ले कभू घलो एला पहिली जइसे कर सकथव।</string>
+    <string name="custom_block_all_confirm">जम्मो ब्लॉक करव</string>
+    <string name="custom_unblock_all">जम्मो अनब्लॉक करव</string>
+    <string name="custom_unblock_all_title">जम्मो ऐप अनब्लॉक करव?</string>
+    <string name="custom_unblock_all_body">ये लिस्ट के हर ऐप फेर ले खुलही, अउ वो ऐप मन घलो खुलही जेला “जम्मो ऐप ब्लॉक करव” बंद करे रहिस।</string>
+</resources>

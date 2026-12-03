@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">ಸ್ಟೇಟಸ್ &amp; ಅಪ್‌ಡೇಟ್‌ಗಳು</string>
+    <string name="f_status_sub">ಸಂಪರ್ಕಗಳ ಸ್ಟೇಟಸ್‌ಗಳು ಮತ್ತು ಚಾನಲ್‌ಗಳನ್ನು ಮರೆಮಾಡುತ್ತದೆ. ಚಾಟ್‌ಗಳು ಮತ್ತು ಕರೆಗಳು ಕೆಲಸ ಮಾಡುತ್ತವೆ</string>
+    <string name="shortcut_chats">ಚಾಟ್‌ಗಳು</string>
+    <string name="section_custom">ನಿಮ್ಮ ಆ್ಯಪ್‌ಗಳು</string>
+    <string name="custom_intro">ಬೇರೆ ಯಾವುದೇ ಆ್ಯಪ್ ಅನ್ನು ಪೂರ್ತಿಯಾಗಿ ಬ್ಲಾಕ್ ಮಾಡಿ. ತೆರೆದ ತಕ್ಷಣ ಅದು ಮುಚ್ಚಿಕೊಳ್ಳುತ್ತದೆ.</string>
+    <string name="custom_add">ಆ್ಯಪ್ ಸೇರಿಸಿ</string>
+    <string name="custom_search">ಆ್ಯಪ್‌ಗಳನ್ನು ಹುಡುಕಿ</string>
+    <string name="custom_blocked_sub">ಪೂರ್ತಿಯಾಗಿ ಬ್ಲಾಕ್ ಮಾಡಲಾಗಿದೆ</string>
+    <string name="custom_remove">ತೆಗೆದುಹಾಕಿ</string>
+    <string name="custom_none_left">ಸೇರಿಸಲು ಬೇರೆ ಆ್ಯಪ್‌ಗಳಿಲ್ಲ.</string>
+    <string name="custom_note">ಸೆಟ್ಟಿಂಗ್‌ಗಳು, ಫೋನ್ ಆ್ಯಪ್ ಮತ್ತು ಹೋಮ್ ಸ್ಕ್ರೀನ್ ಅನ್ನು ಬ್ಲಾಕ್ ಮಾಡಲಾಗುವುದಿಲ್ಲ, ಹಾಗಾಗಿ ನೀವು ಯಾವಾಗಲೂ ನಿಮ್ಮ ಫೋನ್ ಬಳಸಬಹುದು.</string>
+</resources>

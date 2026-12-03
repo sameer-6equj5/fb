@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">ᱢᱚᱝᱠ ᱢᱳᱰ</string>
+    <string name="zen_sub">ᱥᱩᱢᱩᱝ ᱠᱚᱞ ᱟᱨ ᱢᱮᱥᱮᱡᱽ ᱠᱚ᱾ ᱮᱴᱟᱜ ᱡᱚᱛᱚ ᱮᱯ ᱠᱚ ᱵᱚᱸᱫᱚ ᱜᱮ ᱛᱟᱦᱮᱸᱱᱟ᱾</string>
+    <string name="zen_how_long">ᱛᱤᱱᱟᱹᱜ ᱚᱠᱛᱚ ᱞᱟᱹᱜᱤᱫ?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d ᱢᱤᱱᱤᱴ</item>
+        <item quantity="two">%1$d ᱢᱤᱱᱤᱴ</item>
+        <item quantity="other">%1$d ᱢᱤᱱᱤᱴ</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d ᱜᱷᱚᱱᱴᱟ</item>
+        <item quantity="two">%1$d ᱜᱷᱚᱱᱴᱟ</item>
+        <item quantity="other">%1$d ᱜᱷᱚᱱᱴᱟ</item>
+    </plurals>
+    <string name="zen_until_off">ᱤᱧ ᱵᱚᱸᱫᱚ ᱠᱟᱹᱫᱤᱧ ᱦᱟᱹᱵᱤᱡ</string>
+    <string name="zen_start">ᱢᱚᱝᱠ ᱢᱳᱰ ᱮᱛᱚᱦᱚᱵ ᱢᱮ</string>
+    <string name="zen_left">ᱢᱚᱝᱠ ᱢᱳᱰ · %1$s ᱵᱟᱠᱤ</string>
+    <string name="zen_on">ᱢᱚᱝᱠ ᱢᱳᱰ ᱪᱟᱹᱞᱩ ᱢᱮᱱᱟᱜᱼᱟ</string>
+    <string name="zen_end">ᱢᱚᱝᱠ ᱢᱳᱰ ᱵᱚᱸᱫᱚ ᱢᱮ</string>
+    <string name="zen_also_allow">ᱱᱚᱶᱟ ᱠᱚ ᱦᱚᱸ ᱦᱩᱠᱩᱢ ᱮᱢ ᱢᱮ</string>
+    <string name="zen_also_allow_hint">ᱡᱮᱞᱮᱠᱟ Maps, ᱯᱮᱢᱮᱱᱴ ᱮᱯ ᱟᱨᱵᱟᱝ ᱯᱟᱲᱦᱟᱣ ᱮᱯ᱾</string>
+    <string name="zen_note">ᱥᱮᱴᱤᱝ ᱠᱚ, ᱦᱚᱢ ᱥᱠᱨᱤᱱ, ᱠᱤᱵᱚᱨᱰ ᱟᱨ ᱤᱢᱟᱨᱡᱮᱱᱥᱤ ᱠᱚᱞ ᱡᱚᱛᱚ ᱚᱠᱛᱚ ᱠᱟᱹᱢᱤᱭᱟ᱾</string>
+    <string name="zen_toast">ᱢᱚᱝᱠ ᱢᱳᱰ: ᱱᱤᱛᱚᱜ ᱥᱩᱢᱩᱝ ᱠᱚᱞ ᱟᱨ ᱢᱮᱥᱮᱡᱽ ᱠᱚ</string>
+</resources>

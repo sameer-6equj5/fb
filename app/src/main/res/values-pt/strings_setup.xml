@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">O app de banco ou UPI não abre?</string>
+    <string name="guard_done">Concluído</string>
+    <string name="keepalive_title">Manter o FeedBlock ativo</string>
+    <string name="keepalive_battery">Permitir execução em segundo plano</string>
+    <string name="keepalive_autostart">Permitir inicialização automática</string>
+</resources>

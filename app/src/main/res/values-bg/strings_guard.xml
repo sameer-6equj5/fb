@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">Блокиране на приложения</string>
+    <string name="guard_body">Затваря цели приложения без „Достъпност“, така че банковите и UPI приложенията продължават да работят. Не може да скрива Reels или Shorts.</string>
+    <string name="guard_step_usage">Разреши достъпа до данните за ползването</string>
+    <string name="guard_step_overlay">Разреши показването върху други приложения</string>
+    <string name="guard_on">Включено. Блокираните приложения остават затворени дори при изключена „Достъпност“.</string>
+    <string name="guard_standby">В готовност. Поема блокирането винаги когато „Достъпност“ е изключена.</string>
+    <string name="guard_disclosure_title">Достъп до данните за ползването</string>
+    <string name="guard_disclosure_body">FeedBlock Lite проверява кое приложение е отворено в момента, за да затваря блокираните от теб. Не пази историята на приложенията ти и нищо не напуска телефона ти.\n\nНа следващия екран намери FeedBlock Lite и му дай разрешение.</string>
+    <string name="guard_continue">Напред</string>
+    <string name="guard_blocked_title">Приложението %1$s е блокирано</string>
+    <string name="guard_blocked_body">Ти избра това приложение да остане затворено.</string>
+    <string name="guard_go_home">Към началния екран</string>
+    <string name="guard_channel">Блокиране на приложения</string>
+    <string name="guard_notification">Блокираните приложения се държат затворени</string>
+    <string name="guard_bank_hint">Банкови или UPI приложения не се отварят, докато „Достъпност“ е включена? Използвай вместо това „Блокиране на приложения“ по-долу: то затваря цели приложения и без нея.</string>
+    <string name="guard_need_engine">Първо включи „Достъпност“ или „Блокиране на приложения“.</string>
+</resources>

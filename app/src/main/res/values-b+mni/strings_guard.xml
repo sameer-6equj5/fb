@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">এপ ব্লকিং</string>
+    <string name="guard_body">Accessibility য়াওদনা এপ পুম্নমক থিংজিল্লি, মরম অদুনা বেংক অমসুং UPI এপশিংনা থবক তৌবা লেপ্তে। মসিনা Reels নত্রগা Shorts লোৎপা ঙমদে।</string>
+    <string name="guard_step_usage">Usage access য়াবা পীবিযু</string>
+    <string name="guard_step_overlay">Display over other apps য়াবা পীবিযু</string>
+    <string name="guard_on">অন ওইরি। Accessibility অফ ওইরবসু ব্লক তৌখিবা এপশিং থিংজিনদুনা লৈগনি।</string>
+    <string name="guard_standby">শেম ওইরে। Accessibility অফ ওইবা মতম খুদিংদা মসিনা থবক অসি লৌগনি।</string>
+    <string name="guard_disclosure_title">Usage access</string>
+    <string name="guard_disclosure_body">নহাক্না ব্লক তৌখিবা এপশিং থিংজিন্নবা FeedBlock Lite-না হৌজিক করি এপ হাংদোক্লিবগে হায়বা য়েংই। মসিনা নহাক্কী এপ হিস্ট্রি থমদে, অমসুং করিসু নহাক্কী ফোনদগী মপান্দা চৎতে।\n\nমথংগী স্ক্রিনদা FeedBlock Lite থিবিদুনা য়াবা পীবিযু।</string>
+    <string name="guard_continue">মখা চত্থবা</string>
+    <string name="guard_blocked_title">%1$s ব্লক তৌখ্রে</string>
+    <string name="guard_blocked_body">নহাক্না এপ অসি থিংজিনদুনা থম্বা খনখ্রে।</string>
+    <string name="guard_go_home">হোম স্ক্রিনদা চৎপা</string>
+    <string name="guard_channel">এপ ব্লকিং</string>
+    <string name="guard_notification">ব্লক তৌখিবা এপশিং থিংজিনদুনা থম্লি</string>
+    <string name="guard_bank_hint">Accessibility অন ওইরিঙৈদা বেংক নত্রগা UPI এপশিং হাংদোকপা ঙমদ্রবরা? মদুগী মহুত্তা মখাদা লৈবা এপ ব্লকিং শিজিন্নবিযু: মসিনা Accessibility য়াওদনা এপ পুম্নমক থিংজিল্লি।</string>
+    <string name="guard_need_engine">অহানবদা Accessibility নত্রগা এপ ব্লকিং অন তৌবিযু।</string>
+</resources>

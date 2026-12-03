@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Статус и актуализации</string>
+    <string name="f_status_sub">Скрива статусите на контактите и каналите. Чатовете и обажданията продължават да работят</string>
+    <string name="shortcut_chats">Чатове</string>
+    <string name="section_custom">Твоите приложения</string>
+    <string name="custom_intro">Блокирай изцяло което и да е друго приложение. То се затваря в момента, в който се отвори.</string>
+    <string name="custom_add">Добави приложение</string>
+    <string name="custom_search">Търси приложения</string>
+    <string name="custom_blocked_sub">Блокирано изцяло</string>
+    <string name="custom_remove">Премахни</string>
+    <string name="custom_none_left">Няма други приложения за добавяне.</string>
+    <string name="custom_note">Настройките, приложението за телефон и началният екран не могат да се блокират, така че достъпът до телефона ти винаги остава.</string>
+</resources>

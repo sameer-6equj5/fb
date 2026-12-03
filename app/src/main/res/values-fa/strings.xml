@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tagline">جستجو کنید، اسکرول نکنید.</string>
+    <string name="status_on">روشن</string>
+    <string name="status_off">خاموش</string>
+    <plurals name="blocked_today">
+        <item quantity="one">فید امروز مسدود شد</item>
+        <item quantity="other">فید امروز مسدود شد</item>
+    </plurals>
+    <string name="setup_title">یک قدم تا شروع</string>
+    <string name="setup_body">در صفحهٔ بعد، FeedBlock را پیدا کنید و روشن کنید.</string>
+    <string name="turn_on">روشن کردن</string>
+    <string name="help_show">کلید خاکستری است؟</string>
+    <string name="help_hide">پنهان کردن راهنما</string>
+    <string name="help_restricted">Android این را برای برنامه‌هایی که خارج از Play Store نصب شده‌اند مسدود می‌کند. برای مجاز کردن:\n۱. روی «باز کردن اطلاعات برنامه» در پایین ضربه بزنید\n۲. روی ⋮ (بالا سمت چپ) → «مجاز کردن تنظیمات محدودشده» ضربه بزنید\n۳. برگردید و روی «روشن کردن» ضربه بزنید</string>
+    <string name="open_app_info">باز کردن اطلاعات برنامه</string>
+    <string name="disclosure_title">FeedBlock چطور کار می‌کند</string>
+    <string name="agree_continue">موافقم، ادامه</string>
+    <string name="not_now">الان نه</string>
+
+    <string name="section_social">شبکه‌های اجتماعی و ویدیو</string>
+    <string name="section_short_video">برنامه‌های ویدیوی کوتاه و سریال</string>
+    <string name="section_streaming">پخش آنلاین</string>
+    <string name="section_tips">تنظیمات داخلی مفید</string>
+    <string name="section_tools">بهبود مسدودسازی</string>
+    <string name="row_blocked">مسدود</string>
+    <string name="row_whole_app_blocked">کل برنامه مسدود</string>
+    <string name="row_nothing_blocked">چیزی مسدود نیست</string>
+    <string name="expand">باز کردن</string>
+    <string name="collapse">بستن</string>
+
+    <string name="tip_youtube_history">سابقه تماشا را خاموش کنید (شما → داده‌های شما در YouTube). بعد از آن YouTube دیگر در صفحه اصلی ویدیو پیشنهاد نمی‌دهد.</string>
+    <string name="tip_youtube_autoplay">پخش خودکار را در پخش‌کننده ویدیو خاموش کنید تا ویدیوی بعدی خودبه‌خود شروع نشود.</string>
+    <string name="tip_instagram_following">روی لوگوی Instagram ضربه بزنید → «Following» تا فقط حساب‌هایی را ببینید که دنبال می‌کنید، بدون پیشنهاد.</string>
+    <string name="tip_netflix_autoplay">نمایه → تنظیمات پخش: پخش خودکار پیش‌نمایش‌ها و قسمت بعدی را خاموش کنید.</string>
+
+    <string name="capture_title">چیزی مسدود نشده؟</string>
+    <string name="capture_body">به مدت ۳ دقیقه چیدمان صفحه‌ها را ذخیره می‌کند تا بتوان قانونی اضافه کرد. برچسب‌های کوتاه مثل نام‌ها ممکن است ذخیره شوند. تا روی «هم‌رسانی» ضربه نزنید، چیزی از تلفنتان خارج نمی‌شود.</string>
+    <string name="capture_running">در حال ضبط · %1$d:%2$02d مانده. برنامه و صفحه‌هایی را که باید مسدود شوند باز کنید.</string>
+    <string name="capture_start">شروع ضبط ۳ دقیقه‌ای</string>
+    <string name="capture_stop">توقف</string>
+    <string name="capture_share">هم‌رسانی %1$d</string>
+    <string name="capture_delete">حذف ضبط‌ها</string>
+    <string name="capture_share_title">هم‌رسانی ضبط‌ها</string>
+    <string name="capture_subject">ضبط‌های صفحه FeedBlock</string>
+
+    <string name="cover_title">%1$s پنهان شد</string>
+    <string name="cover_body">چیزی را که لازم دارید جستجو کنید.</string>
+    <string name="cover_leave">خروج از %1$s</string>
+    <string name="toast_blocked">%1$s مسدود شد</string>
+    <string name="toast_shortcut_missing">%1$s پیدا نشد. از دکمه خود برنامه استفاده کنید.</string>
+
+    <string name="shortcut_search_in">جستجو در %1$s</string>
+    <string name="shortcut_search">جستجو</string>
+    <string name="shortcut_subscriptions">اشتراک‌ها</string>
+    <string name="shortcut_messages">پیام‌ها</string>
+    <string name="shortcut_my_netflix">My Netflix</string>
+
+    <string name="f_whole_app">مسدود کردن کل برنامه</string>
+    <string name="f_whole_app_sub">%1$s اصلاً باز نمی‌شود</string>
+    <string name="f_tiktok_whole_sub">TikTok سراسر فید است، پس کامل مسدود می‌شود</string>
+    <string name="f_shorts">Shorts</string>
+    <string name="f_shorts_sub">فید بی‌پایان ویدیوهای عمودی</string>
+    <string name="f_home_suggestions">پیشنهادهای صفحه اصلی</string>
+    <string name="f_yt_home_sub">فید صفحه اصلی را پنهان می‌کند. جستجو و اشتراک‌ها همچنان کار می‌کنند</string>
+    <string name="f_reels">Reels</string>
+    <string name="f_ig_reels_sub">Reels‌هایی که دوستان در پیام می‌فرستند همچنان باز می‌شوند</string>
+    <string name="f_home_feed">فید اصلی</string>
+    <string name="f_ig_home_sub">پست‌های پیشنهادی را پنهان می‌کند. پیام‌ها و جستجو همچنان کار می‌کنند</string>
+    <string name="f_explore">Explore</string>
+    <string name="f_ig_explore_sub">شبکه تصاویر را پنهان می‌کند. جستجو همچنان کار می‌کند</string>
+    <string name="f_reels_video">Reels و ویدیو</string>
+    <string name="f_fb_reels_sub">ویدیوهای کوتاه و برگه ویدیو</string>
+    <string name="f_news_feed">News Feed</string>
+    <string name="f_fb_home_sub">فید را پنهان می‌کند. جستجو همچنان کار می‌کند</string>
+    <string name="f_spotlight">Spotlight</string>
+    <string name="f_spotlight_sub">گفتگوها و دوربین همچنان کار می‌کنند</string>
+    <string name="f_clips">Clips</string>
+    <string name="f_clips_sub">برگه ویدیوهای کوتاه عمودی</string>
+    <string name="f_nf_home_sub">ردیف‌ها را پنهان می‌کند. جستجو و My Netflix همچنان کار می‌کنند</string>
+    <string name="f_sub_short_dramas_videos">ویدیوهای کوتاه و سریال‌ها</string>
+    <string name="f_sub_video_feed_live">فید ویدیو و پخش زنده</string>
+    <string name="f_sub_short_drama">قسمت‌های سریال کوتاه</string>
+    <string name="f_sub_live_calls">حالا بیشتر تماس زنده و گفتگو</string>
+    <string name="f_sub_audio_rooms">حالا بیشتر اتاق‌های صوتی زنده</string>
+</resources>

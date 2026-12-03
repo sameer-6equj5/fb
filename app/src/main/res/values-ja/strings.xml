@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tagline">スクロールより、検索を。</string>
+    <string name="status_on">オン</string>
+    <string name="status_off">オフ</string>
+    <plurals name="blocked_today">
+        <item quantity="other">今日ブロックしたフィード</item>
+    </plurals>
+    <string name="setup_title">始めるのに必要なのは 1 ステップだけ</string>
+    <string name="setup_body">次の画面で FeedBlock を探して、オンにしてください。</string>
+    <string name="turn_on">オンにする</string>
+    <string name="help_show">スイッチがグレー表示？</string>
+    <string name="help_hide">ヘルプを閉じる</string>
+    <string name="help_restricted">Play Store 以外からインストールしたアプリでは、Android がこの設定をブロックします。許可するには:\n1. 下の [アプリ情報を開く] をタップ\n2. ⋮（右上）→ [制限付き設定を許可] をタップ\n3. 戻って [オンにする] をタップ</string>
+    <string name="open_app_info">アプリ情報を開く</string>
+    <string name="disclosure_title">FeedBlock の仕組み</string>
+    <string name="agree_continue">同意して続行</string>
+    <string name="not_now">後で</string>
+
+    <string name="section_social">SNS と動画</string>
+    <string name="section_short_video">ショート動画・ドラマアプリ</string>
+    <string name="section_streaming">ストリーミング</string>
+    <string name="section_tips">役立つ標準設定</string>
+    <string name="section_tools">ブロックを改善</string>
+    <string name="row_blocked">ブロック中</string>
+    <string name="row_whole_app_blocked">アプリ全体をブロック中</string>
+    <string name="row_nothing_blocked">ブロックなし</string>
+    <string name="expand">展開</string>
+    <string name="collapse">折りたたむ</string>
+
+    <string name="tip_youtube_history">再生履歴をオフにします（マイページ → YouTube でのデータ）。すると YouTube はホームで動画をおすすめしなくなります。</string>
+    <string name="tip_youtube_autoplay">プレーヤーで自動再生をオフにすると、次の動画が勝手に始まらなくなります。</string>
+    <string name="tip_instagram_following">Instagram のロゴ → [フォロー中] をタップすると、フォローしているアカウントだけがおすすめなしで表示されます。</string>
+    <string name="tip_netflix_autoplay">プロフィール → 再生設定: 予告編と次のエピソードの自動再生をオフにします。</string>
+
+    <string name="capture_title">ブロックされない画面がある？</string>
+    <string name="capture_body">ルールを追加できるように、画面のレイアウトを 3 分間保存します。名前などの短いラベルが保存されることがあります。[共有] をタップしない限り、何もスマートフォンの外に出ません。</string>
+    <string name="capture_running">キャプチャ中 · 残り %1$d:%2$02d。アプリを開き、ブロックすべき画面を表示してください。</string>
+    <string name="capture_start">3 分間のキャプチャを開始</string>
+    <string name="capture_stop">停止</string>
+    <string name="capture_share">共有（%1$d）</string>
+    <string name="capture_delete">キャプチャを削除</string>
+    <string name="capture_share_title">キャプチャを共有</string>
+    <string name="capture_subject">FeedBlock の画面キャプチャ</string>
+
+    <string name="cover_title">%1$s を非表示にしました</string>
+    <string name="cover_body">必要なものを検索しましょう。</string>
+    <string name="cover_leave">%1$s を終了</string>
+    <string name="toast_blocked">%1$s をブロックしました</string>
+    <string name="toast_shortcut_missing">%1$s が見つかりません。アプリ内のボタンを使ってください。</string>
+
+    <string name="shortcut_search_in">%1$s で検索</string>
+    <string name="shortcut_search">検索</string>
+    <string name="shortcut_subscriptions">登録チャンネル</string>
+    <string name="shortcut_messages">メッセージ</string>
+    <string name="shortcut_my_netflix">マイNetflix</string>
+
+    <string name="f_whole_app">アプリ全体をブロック</string>
+    <string name="f_whole_app_sub">%1$s をまったく開けなくなります</string>
+    <string name="f_tiktok_whole_sub">TikTok はすべてがフィードなので、完全にブロックされます</string>
+    <string name="f_shorts">ショート</string>
+    <string name="f_shorts_sub">終わりのない縦型動画フィード</string>
+    <string name="f_home_suggestions">ホームのおすすめ</string>
+    <string name="f_yt_home_sub">ホームのフィードを非表示にします。検索と登録チャンネルは使えます</string>
+    <string name="f_reels">リール</string>
+    <string name="f_ig_reels_sub">友達から DM で届いたリールは開けます</string>
+    <string name="f_home_feed">ホームフィード</string>
+    <string name="f_ig_home_sub">おすすめ投稿を非表示にします。メッセージと検索は使えます</string>
+    <string name="f_explore">発見</string>
+    <string name="f_ig_explore_sub">グリッドを非表示にします。検索は使えます</string>
+    <string name="f_reels_video">リールと動画</string>
+    <string name="f_fb_reels_sub">ショート動画と動画タブ</string>
+    <string name="f_news_feed">ニュースフィード</string>
+    <string name="f_fb_home_sub">フィードを非表示にします。検索は使えます</string>
+    <string name="f_spotlight">Spotlight</string>
+    <string name="f_spotlight_sub">チャットとカメラは使えます</string>
+    <string name="f_clips">Clips</string>
+    <string name="f_clips_sub">縦型ショート動画のタブ</string>
+    <string name="f_nf_home_sub">作品の列を非表示にします。検索とマイNetflixは使えます</string>
+    <string name="f_sub_short_dramas_videos">ショート動画とドラマ</string>
+    <string name="f_sub_video_feed_live">動画フィードとライブ</string>
+    <string name="f_sub_short_drama">ショートドラマのエピソード</string>
+    <string name="f_sub_live_calls">現在は主にライブ通話とチャット</string>
+    <string name="f_sub_audio_rooms">現在は主にライブ音声ルーム</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">Gaat je bank- of UPI-app niet open?</string>
+    <string name="guard_done">Klaar</string>
+    <string name="keepalive_title">FeedBlock actief houden</string>
+    <string name="keepalive_battery">Uitvoeren op de achtergrond toestaan</string>
+    <string name="keepalive_autostart">Autostart toestaan</string>
+</resources>

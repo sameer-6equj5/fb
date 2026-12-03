@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">ဘဏ် သို့မဟုတ် UPI အက်ပ် မပွင့်ဘူးလား။</string>
+    <string name="guard_done">ပြီးပြီ</string>
+    <string name="keepalive_title">FeedBlock ကို ဆက်ဖွင့်ထားရန်</string>
+    <string name="keepalive_battery">နောက်ခံတွင် ဆက်လုပ်ဆောင်ခွင့် ပေးရန်</string>
+    <string name="keepalive_autostart">အလိုအလျောက် စတင်ခွင့် ပေးရန်</string>
+</resources>

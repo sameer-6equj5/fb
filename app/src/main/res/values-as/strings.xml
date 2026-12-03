@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tagline">সন্ধান কৰক, স্ক্ৰল নকৰিব।</string>
+    <string name="status_on">অন</string>
+    <string name="status_off">অফ</string>
+    <plurals name="blocked_today">
+        <item quantity="one">ফিড আজি ব্লক কৰা হ\'ল</item>
+        <item quantity="other">ফিড আজি ব্লক কৰা হ\'ল</item>
+    </plurals>
+    <string name="setup_title">আৰম্ভ কৰিবলৈ মাত্ৰ এটা পদক্ষেপ</string>
+    <string name="setup_body">পিছৰ স্ক্ৰীনত FeedBlock বিচাৰি উলিয়াই অন কৰক।</string>
+    <string name="turn_on">অন কৰক</string>
+    <string name="help_show">ছুইচটো ধূসৰ হৈ আছে?</string>
+    <string name="help_hide">সহায় লুকুৱাওক</string>
+    <string name="help_restricted">Play Store-ৰ বাহিৰৰ পৰা ইনষ্টল কৰা এপৰ বাবে Android-এ এইটো বন্ধ কৰি ৰাখে। অনুমতি দিবলৈ:\n1. তলত থকা “এপৰ তথ্য খোলক”-ত টিপক\n2. ⋮ (ওপৰৰ সোঁফালে) → “Allow restricted settings”-ত টিপক\n3. উভতি আহি “অন কৰক”-ত টিপক</string>
+    <string name="open_app_info">এপৰ তথ্য খোলক</string>
+    <string name="disclosure_title">FeedBlock-এ কেনেকৈ কাম কৰে</string>
+    <string name="agree_continue">সন্মতি দি আগবাঢ়ক</string>
+    <string name="not_now">এতিয়া নহয়</string>
+
+    <string name="section_social">ছ\'চিয়েল আৰু ভিডিঅ\'</string>
+    <string name="section_short_video">চুটি ভিডিঅ\' আৰু ড্ৰামা এপ</string>
+    <string name="section_streaming">ষ্ট্ৰীমিং</string>
+    <string name="section_tips">এপৰ নিজৰ সহায়ক ছেটিং</string>
+    <string name="section_tools">ব্লকিং উন্নত কৰক</string>
+    <string name="row_blocked">ব্লক কৰা হৈছে</string>
+    <string name="row_whole_app_blocked">গোটেই এপটো ব্লক কৰা হৈছে</string>
+    <string name="row_nothing_blocked">একো ব্লক কৰা হোৱা নাই</string>
+    <string name="expand">বহলাওক</string>
+    <string name="collapse">সংকুচিত কৰক</string>
+
+    <string name="tip_youtube_history">চোৱাৰ ইতিহাস বন্ধ কৰক (YouTube-ত You → Your data)। তাৰ পিছত YouTube-এ Home-ত ভিডিঅ\' পৰামৰ্শ দিয়া বন্ধ কৰে।</string>
+    <string name="tip_youtube_autoplay">ভিডিঅ\' প্লেয়াৰত Autoplay বন্ধ কৰক, যাতে পিছৰ ভিডিঅ\'টো নিজে নিজে আৰম্ভ নহয়।</string>
+    <string name="tip_instagram_following">Instagram লোগো → Following-ত টিপক, তেতিয়া কোনো পৰামৰ্শ নোহোৱাকৈ কেৱল আপুনি ফলো কৰা একাউণ্টবোৰহে দেখিব।</string>
+    <string name="tip_netflix_autoplay">Profile → Playback settings: প্ৰিভিউ আৰু পিছৰ এপিছ\'ডৰ অট\'প্লে বন্ধ কৰক।</string>
+
+    <string name="capture_title">কিবা ব্লক হোৱা নাই নেকি?</string>
+    <string name="capture_body">3 মিনিটলৈ স্ক্ৰীনৰ লেআউট সংৰক্ষণ কৰে, যাতে নিয়ম যোগ কৰিব পাৰি। নামৰ দৰে চুটি লেবেল সংৰক্ষিত হ\'ব পাৰে। আপুনি “শ্বেয়াৰ কৰক”-ত নিটিপালৈকে একো ফোনৰ বাহিৰলৈ নাযায়।</string>
+    <string name="capture_running">কেপচাৰ চলি আছে · %1$d:%2$02d বাকী। এপটো আৰু ব্লক হ\'বলগীয়া স্ক্ৰীনবোৰ খোলক।</string>
+    <string name="capture_start">3 মিনিটৰ কেপচাৰ আৰম্ভ কৰক</string>
+    <string name="capture_stop">বন্ধ কৰক</string>
+    <string name="capture_share">%1$dটা শ্বেয়াৰ কৰক</string>
+    <string name="capture_delete">কেপচাৰ মচক</string>
+    <string name="capture_share_title">কেপচাৰ শ্বেয়াৰ কৰক</string>
+    <string name="capture_subject">FeedBlock স্ক্ৰীন কেপচাৰ</string>
+
+    <string name="cover_title">%1$s লুকুওৱা হৈছে</string>
+    <string name="cover_body">আপোনাক যি লাগে সেয়া সন্ধান কৰক।</string>
+    <string name="cover_leave">%1$s এৰক</string>
+    <string name="toast_blocked">%1$s ব্লক কৰা হ\'ল</string>
+    <string name="toast_shortcut_missing">%1$s বিচাৰি পোৱা নগ\'ল। এপটোৰ নিজৰ বুটাম ব্যৱহাৰ কৰক।</string>
+
+    <string name="shortcut_search_in">%1$s-ত সন্ধান কৰক</string>
+    <string name="shortcut_search">সন্ধান</string>
+    <string name="shortcut_subscriptions">Subscriptions</string>
+    <string name="shortcut_messages">বাৰ্তা</string>
+    <string name="shortcut_my_netflix">My Netflix</string>
+
+    <string name="f_whole_app">গোটেই এপটো ব্লক কৰক</string>
+    <string name="f_whole_app_sub">%1$s একেবাৰে খুলিব নোৱাৰি</string>
+    <string name="f_tiktok_whole_sub">TikTok গোটেইটোৱেই ফিড, সেয়েহে ইয়াক সম্পূৰ্ণকৈ ব্লক কৰা হয়</string>
+    <string name="f_shorts">Shorts</string>
+    <string name="f_shorts_sub">শেষ নোহোৱা উলম্ব ভিডিঅ\' ফিড</string>
+    <string name="f_home_suggestions">Home-ৰ পৰামৰ্শ</string>
+    <string name="f_yt_home_sub">Home ফিড লুকুৱায়। সন্ধান আৰু Subscriptions এতিয়াও চলে</string>
+    <string name="f_reels">Reels</string>
+    <string name="f_ig_reels_sub">বন্ধুৱে DM-ত পঠোৱা Reels এতিয়াও খোল খায়</string>
+    <string name="f_home_feed">Home ফিড</string>
+    <string name="f_ig_home_sub">পৰামৰ্শ দিয়া পোষ্ট লুকুৱায়। বাৰ্তা আৰু সন্ধান এতিয়াও চলে</string>
+    <string name="f_explore">Explore</string>
+    <string name="f_ig_explore_sub">গ্ৰিড লুকুৱায়। সন্ধান এতিয়াও চলে</string>
+    <string name="f_reels_video">Reels আৰু ভিডিঅ\'</string>
+    <string name="f_fb_reels_sub">চুটি ভিডিঅ\' আৰু ভিডিঅ\' টেব</string>
+    <string name="f_news_feed">News Feed</string>
+    <string name="f_fb_home_sub">ফিড লুকুৱায়। সন্ধান এতিয়াও চলে</string>
+    <string name="f_spotlight">Spotlight</string>
+    <string name="f_spotlight_sub">চেট আৰু কেমেৰা এতিয়াও চলে</string>
+    <string name="f_clips">Clips</string>
+    <string name="f_clips_sub">উলম্ব চুটি ভিডিঅ\' টেব</string>
+    <string name="f_nf_home_sub">শাৰীবোৰ লুকুৱায়। সন্ধান আৰু My Netflix এতিয়াও চলে</string>
+    <string name="f_sub_short_dramas_videos">চুটি ভিডিঅ\' আৰু ড্ৰামা</string>
+    <string name="f_sub_video_feed_live">ভিডিঅ\' ফিড আৰু লাইভ</string>
+    <string name="f_sub_short_drama">চুটি ড্ৰামাৰ এপিছ\'ড</string>
+    <string name="f_sub_live_calls">এতিয়া বেছিভাগেই লাইভ কল আৰু চেট</string>
+    <string name="f_sub_audio_rooms">এতিয়া বেছিভাগেই লাইভ অডিঅ\' ৰুম</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Status &amp; Updates</string>
+    <string name="f_status_sub">कन्टेक्टफोरनि Status आरो Channels खौ दोनखुयो। चेट आरो कल दाबो हाबा मावो</string>
+    <string name="shortcut_chats">Chats</string>
+    <string name="section_custom">नोंथाङनि एपफोर</string>
+    <string name="custom_intro">जायखिजाया गुबुन एपखौ गासैबो ब्लक खालाम। बेयो खेवजानायजों लोगोसे बन्द जायो।</string>
+    <string name="custom_add">मोनसे एप दाजाब</string>
+    <string name="custom_search">एप नागिर</string>
+    <string name="custom_blocked_sub">गासैबो ब्लक खालामनाय</string>
+    <string name="custom_remove">बोखार</string>
+    <string name="custom_none_left">दाजाबनो थाखाय गुबुन एप गैया।</string>
+    <string name="custom_note">सेटिं, फोन एप आरो होम स्क्रीन ब्लक खालामनो हाया, बेनिखायनो नोंथाङा मोनफ्रोमबो नोंथाङनि फोनखौ बाहायनो हागोन।</string>
+</resources>

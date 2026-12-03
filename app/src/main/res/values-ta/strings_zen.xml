@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">மாங்க் மோடு</string>
+    <string name="zen_sub">அழைப்புகளும் மெசேஜ்களும் மட்டும். மற்ற எல்லா ஆப்ஸும் மூடியே இருக்கும்.</string>
+    <string name="zen_how_long">எவ்வளவு நேரம்?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d நிமிடம்</item>
+        <item quantity="other">%1$d நிமிடங்கள்</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d மணிநேரம்</item>
+        <item quantity="other">%1$d மணிநேரம்</item>
+    </plurals>
+    <string name="zen_until_off">நான் ஆஃப் செய்யும் வரை</string>
+    <string name="zen_start">மாங்க் மோடைத் தொடங்கு</string>
+    <string name="zen_left">மாங்க் மோடு · %1$s மீதம்</string>
+    <string name="zen_on">மாங்க் மோடு ஆனில் உள்ளது</string>
+    <string name="zen_end">மாங்க் மோடை முடி</string>
+    <string name="zen_also_allow">இவற்றையும் அனுமதி</string>
+    <string name="zen_also_allow_hint">எடுத்துக்காட்டாக Maps, பேமெண்ட் ஆப்ஸ் அல்லது படிப்பு ஆப்ஸ்.</string>
+    <string name="zen_note">அமைப்புகள், முகப்புத் திரை, கீபோர்டு, அவசர அழைப்புகள் எப்போதும் செயல்படும்.</string>
+    <string name="zen_toast">மாங்க் மோடு: இப்போது அழைப்புகளும் மெசேஜ்களும் மட்டும்</string>
+</resources>

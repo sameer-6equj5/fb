@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Rahib rejimi</string>
+    <string name="zen_sub">Yalnız zənglər və mesajlar. Qalan bütün tətbiqlər bağlı qalır.</string>
+    <string name="zen_how_long">Nə qədər müddətə?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d dəqiqə</item>
+        <item quantity="other">%1$d dəqiqə</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d saat</item>
+        <item quantity="other">%1$d saat</item>
+    </plurals>
+    <string name="zen_until_off">Mən söndürənə qədər</string>
+    <string name="zen_start">Rahib rejiminə başlayın</string>
+    <string name="zen_left">Rahib rejimi · %1$s qalıb</string>
+    <string name="zen_on">Rahib rejimi aktivdir</string>
+    <string name="zen_end">Rahib rejimini bitirin</string>
+    <string name="zen_also_allow">Bunlara da icazə verin</string>
+    <string name="zen_also_allow_hint">Məsələn, Xəritələr, ödəniş tətbiqi və ya dərs tətbiqi.</string>
+    <string name="zen_note">Ayarlar, əsas ekran, klaviatura və təcili zənglər həmişə işləyir.</string>
+    <string name="zen_toast">Rahib rejimi: hazırda yalnız zənglər və mesajlar</string>
+</resources>

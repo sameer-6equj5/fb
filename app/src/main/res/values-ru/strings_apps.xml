@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Выбрать все</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">Заблокировать %1$d приложение</item>
+        <item quantity="few">Заблокировать %1$d приложения</item>
+        <item quantity="many">Заблокировать %1$d приложений</item>
+        <item quantity="other">Заблокировать %1$d приложения</item>
+    </plurals>
+    <string name="custom_block_all">Заблокировать все приложения</string>
+    <string name="custom_block_all_sub">Закрывается всё, кроме звонков и сообщений</string>
+    <string name="custom_block_all_title">Заблокировать все приложения?</string>
+    <string name="custom_block_all_body">Любое приложение будет закрываться при открытии. Звонки, сообщения, настройки и клавиатура продолжат работать. Отменить это можно здесь в любой момент.</string>
+    <string name="custom_block_all_confirm">Заблокировать все</string>
+    <string name="custom_unblock_all">Разблокировать все</string>
+    <string name="custom_unblock_all_title">Разблокировать все приложения?</string>
+    <string name="custom_unblock_all_body">Все приложения из этого списка снова будут открываться, как и приложения, отключённые кнопкой «Заблокировать все приложения».</string>
+</resources>

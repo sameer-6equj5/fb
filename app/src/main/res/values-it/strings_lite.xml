@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">Tieni chiuse le app che distraggono.</string>
+    <string name="lite_setup_title">Due passaggi per iniziare</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="one">app fermata oggi</item>
+        <item quantity="many">app fermate oggi</item>
+        <item quantity="other">app fermate oggi</item>
+    </plurals>
+    <string name="lite_keepalive_title">Mantieni attivo FeedBlock Lite</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite è attivo</string>
+    <string name="lite_strict_confirm_body">Con la modalità rigorosa attiva non puoi disattivare i blocchi né modificare la modalità esame, e per disattivarla devi aspettare 2 minuti.\n\nFunziona solo dentro FeedBlock Lite: le impostazioni di Android restano sotto il tuo controllo.</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">Son 7 gün</string>
+    <plurals name="stats_total">
+        <item quantity="one">%1$d dəfə dayandırıldı</item>
+        <item quantity="other">%1$d dəfə dayandırıldı</item>
+    </plurals>
+    <string name="stats_top">Ən çox dayandırılanlar</string>
+    <string name="stats_monk">Rahib rejimi: %1$s</string>
+    <string name="stats_empty">Son 7 gündə heç nə dayandırılmayıb.</string>
+    <string name="stats_private">Yalnız bu telefonda saxlanılır. Heç vaxt heç yerə göndərilmir.</string>
+    <string name="stats_hide">Gizlədin</string>
+    <string name="stats_reset">Sıfırlayın</string>
+    <string name="stats_hidden">Statistika gizlədilib</string>
+    <string name="stats_show">Göstərin</string>
+    <string name="stats_reset_title">Statistika sıfırlansın?</string>
+    <string name="stats_reset_body">Bu, saylarınızı və Rahib rejimi vaxtını silir. Bloklamalarınız olduğu kimi qalır.</string>
+    <string name="stats_on_hidden">FeedBlock aktivdir</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_monk">Rahib rejimi: yalnız zənglər və mesajlar, qalan bütün tətbiqlər bağlı qalır</string>
+    <string name="premium_feature_stats">Yalnız telefonunuzda saxlanılan həftəlik statistika</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Status at Mga Update</string>
+    <string name="f_status_sub">Itinatago ang mga status ng contact at mga channel. Gumagana pa rin ang mga chat at tawag</string>
+    <string name="shortcut_chats">Mga Chat</string>
+    <string name="section_custom">Mga app mo</string>
+    <string name="custom_intro">I-block nang buo ang kahit anong ibang app. Agad itong nagsasara pagkabukas.</string>
+    <string name="custom_add">Magdagdag ng app</string>
+    <string name="custom_search">Maghanap ng app</string>
+    <string name="custom_blocked_sub">Buong naka-block</string>
+    <string name="custom_remove">Alisin</string>
+    <string name="custom_none_left">Wala nang ibang app na maidadagdag.</string>
+    <string name="custom_note">Hindi puwedeng i-block ang Settings, ang Phone app at ang home screen, kaya magagamit mo palagi ang phone mo.</string>
+</resources>

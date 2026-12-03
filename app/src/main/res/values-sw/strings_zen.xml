@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Hali ya mtawa</string>
+    <string name="zen_sub">Simu na ujumbe pekee. Kila programu nyingine hubaki imefungwa.</string>
+    <string name="zen_how_long">Kwa muda gani?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">Dakika %1$d</item>
+        <item quantity="other">Dakika %1$d</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">Saa %1$d</item>
+        <item quantity="other">Saa %1$d</item>
+    </plurals>
+    <string name="zen_until_off">Hadi nitakapoizima</string>
+    <string name="zen_start">Anza Hali ya mtawa</string>
+    <string name="zen_left">Hali ya mtawa · imebaki %1$s</string>
+    <string name="zen_on">Hali ya mtawa imewashwa</string>
+    <string name="zen_end">Maliza Hali ya mtawa</string>
+    <string name="zen_also_allow">Ruhusu pia</string>
+    <string name="zen_also_allow_hint">Kwa mfano Ramani, programu ya malipo au programu ya kusoma.</string>
+    <string name="zen_note">Mipangilio, skrini ya kwanza, kibodi na simu za dharura hufanya kazi kila wakati.</string>
+    <string name="zen_toast">Hali ya mtawa: simu na ujumbe pekee kwa sasa</string>
+</resources>

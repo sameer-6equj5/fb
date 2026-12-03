@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Monaški režim</string>
+    <string name="zen_sub">Samo pozivi i poruke. Sve ostale aplikacije ostaju zatvorene.</string>
+    <string name="zen_how_long">Koliko dugo?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d minut</item>
+        <item quantity="few">%1$d minuta</item>
+        <item quantity="other">%1$d minuta</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d sat</item>
+        <item quantity="few">%1$d sata</item>
+        <item quantity="other">%1$d sati</item>
+    </plurals>
+    <string name="zen_until_off">Dok ga ne isključim</string>
+    <string name="zen_start">Pokreni monaški režim</string>
+    <string name="zen_left">Monaški režim · još %1$s</string>
+    <string name="zen_on">Monaški režim je uključen</string>
+    <string name="zen_end">Završi monaški režim</string>
+    <string name="zen_also_allow">Dozvoli i</string>
+    <string name="zen_also_allow_hint">Na primer Mape, aplikaciju za plaćanje ili aplikaciju za učenje.</string>
+    <string name="zen_note">Podešavanja, početni ekran, tastatura i hitni pozivi uvek rade.</string>
+    <string name="zen_toast">Monaški režim: trenutno samo pozivi i poruke</string>
+</resources>

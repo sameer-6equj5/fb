@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Stanje in posodobitve</string>
+    <string name="f_status_sub">Skrije stanja stikov in kanale. Klepeti in klici še vedno delujejo</string>
+    <string name="shortcut_chats">Klepeti</string>
+    <string name="section_custom">Tvoje aplikacije</string>
+    <string name="custom_intro">Popolnoma blokiraj katero koli drugo aplikacijo. Zapre se takoj, ko se odpre.</string>
+    <string name="custom_add">Dodaj aplikacijo</string>
+    <string name="custom_search">Išči aplikacije</string>
+    <string name="custom_blocked_sub">Popolnoma blokirano</string>
+    <string name="custom_remove">Odstrani</string>
+    <string name="custom_none_left">Ni drugih aplikacij za dodajanje.</string>
+    <string name="custom_note">Nastavitev, aplikacije Telefon in začetnega zaslona ni mogoče blokirati, zato ti telefon vedno ostane dostopen.</string>
+</resources>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tagline">Cherchez, ne scrollez pas.</string>
+    <string name="status_on">Activé</string>
+    <string name="status_off">Désactivé</string>
+    <plurals name="blocked_today">
+        <item quantity="one">fil bloqué aujourd\'hui</item>
+        <item quantity="many">fils bloqués aujourd\'hui</item>
+        <item quantity="other">fils bloqués aujourd\'hui</item>
+    </plurals>
+    <string name="setup_title">Une étape pour commencer</string>
+    <string name="setup_body">Sur l\'écran suivant, trouvez FeedBlock et activez-le.</string>
+    <string name="turn_on">Activer</string>
+    <string name="help_show">Bouton grisé ?</string>
+    <string name="help_hide">Masquer l\'aide</string>
+    <string name="help_restricted">Android bloque cette option pour les applis installées hors du Play Store. Pour l\'autoriser :\n1. Appuyez sur Ouvrir les infos de l\'appli ci-dessous\n2. Appuyez sur ⋮ (en haut à droite) → Autoriser les paramètres restreints\n3. Revenez et appuyez sur Activer</string>
+    <string name="open_app_info">Ouvrir les infos de l\'appli</string>
+    <string name="disclosure_title">Comment fonctionne FeedBlock</string>
+    <string name="agree_continue">Accepter et continuer</string>
+    <string name="not_now">Plus tard</string>
+
+    <string name="section_social">Réseaux sociaux et vidéo</string>
+    <string name="section_short_video">Applis de vidéos courtes et mini-séries</string>
+    <string name="section_streaming">Streaming</string>
+    <string name="section_tips">Réglages intégrés utiles</string>
+    <string name="section_tools">Améliorer le blocage</string>
+    <string name="row_blocked">Bloqué</string>
+    <string name="row_whole_app_blocked">Appli entière bloquée</string>
+    <string name="row_nothing_blocked">Rien n\'est bloqué</string>
+    <string name="expand">Développer</string>
+    <string name="collapse">Réduire</string>
+
+    <string name="tip_youtube_history">Désactivez l\'historique des vidéos regardées (Vous → Vos données dans YouTube). YouTube ne suggère alors plus de vidéos dans Accueil.</string>
+    <string name="tip_youtube_autoplay">Désactivez la lecture automatique dans le lecteur vidéo, pour que la vidéo suivante ne démarre pas toute seule.</string>
+    <string name="tip_instagram_following">Appuyez sur le logo Instagram → Abonnements pour ne voir que les comptes que vous suivez, sans suggestions.</string>
+    <string name="tip_netflix_autoplay">Profil → Paramètres de lecture : désactivez la lecture automatique des aperçus et de l\'épisode suivant.</string>
+
+    <string name="capture_title">Quelque chose n\'est pas bloqué ?</string>
+    <string name="capture_body">Enregistre la structure des écrans pendant 3 minutes, pour qu\'une règle puisse être ajoutée. De courts libellés comme des noms peuvent être enregistrés. Rien ne quitte votre téléphone sauf si vous appuyez sur Partager.</string>
+    <string name="capture_running">Capture en cours · encore %1$d:%2$02d. Ouvrez l\'appli et les écrans à bloquer.</string>
+    <string name="capture_start">Lancer une capture de 3 min</string>
+    <string name="capture_stop">Arrêter</string>
+    <string name="capture_share">Partager %1$d</string>
+    <string name="capture_delete">Supprimer les captures</string>
+    <string name="capture_share_title">Partager les captures</string>
+    <string name="capture_subject">Captures d\'écran FeedBlock</string>
+
+    <string name="cover_title">Masqué : %1$s</string>
+    <string name="cover_body">Cherchez ce dont vous avez besoin.</string>
+    <string name="cover_leave">Quitter %1$s</string>
+    <string name="toast_blocked">Bloqué : %1$s</string>
+    <string name="toast_shortcut_missing">Impossible de trouver « %1$s ». Utilisez le bouton de l\'appli.</string>
+
+    <string name="shortcut_search_in">Rechercher sur %1$s</string>
+    <string name="shortcut_search">Rechercher</string>
+    <string name="shortcut_subscriptions">Abonnements</string>
+    <string name="shortcut_messages">Messages</string>
+    <string name="shortcut_my_netflix">Mon Netflix</string>
+
+    <string name="f_whole_app">Bloquer toute l\'appli</string>
+    <string name="f_whole_app_sub">Impossible d\'ouvrir %1$s</string>
+    <string name="f_tiktok_whole_sub">TikTok n\'est qu\'un fil, donc il est bloqué entièrement</string>
+    <string name="f_shorts">Shorts</string>
+    <string name="f_shorts_sub">Le fil sans fin de vidéos verticales</string>
+    <string name="f_home_suggestions">Suggestions de l\'accueil</string>
+    <string name="f_yt_home_sub">Masque le fil Accueil. La recherche et les abonnements restent accessibles</string>
+    <string name="f_reels">Reels</string>
+    <string name="f_ig_reels_sub">Les Reels envoyés par vos amis en message s\'ouvrent toujours</string>
+    <string name="f_home_feed">Fil d\'accueil</string>
+    <string name="f_ig_home_sub">Masque les publications suggérées. Les messages et la recherche restent accessibles</string>
+    <string name="f_explore">Explorer</string>
+    <string name="f_ig_explore_sub">Masque la grille. La recherche reste accessible</string>
+    <string name="f_reels_video">Reels et vidéo</string>
+    <string name="f_fb_reels_sub">Les vidéos courtes et l\'onglet Vidéo</string>
+    <string name="f_news_feed">Fil d\'actualité</string>
+    <string name="f_fb_home_sub">Masque le fil. La recherche reste accessible</string>
+    <string name="f_spotlight">Spotlight</string>
+    <string name="f_spotlight_sub">Le chat et la caméra restent accessibles</string>
+    <string name="f_clips">Clips</string>
+    <string name="f_clips_sub">L\'onglet de vidéos courtes verticales</string>
+    <string name="f_nf_home_sub">Masque les rangées. La recherche et Mon Netflix restent accessibles</string>
+    <string name="f_sub_short_dramas_videos">Vidéos courtes et mini-séries</string>
+    <string name="f_sub_video_feed_live">Fil vidéo et live</string>
+    <string name="f_sub_short_drama">Épisodes de mini-séries</string>
+    <string name="f_sub_live_calls">Surtout des appels et chats en direct désormais</string>
+    <string name="f_sub_audio_rooms">Surtout des salons audio en direct désormais</string>
+</resources>

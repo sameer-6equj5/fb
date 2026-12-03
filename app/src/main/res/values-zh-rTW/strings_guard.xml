@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">應用程式封鎖</string>
+    <string name="guard_body">不需要無障礙設定也能關閉整個應用程式，銀行和 UPI 應用程式都能正常使用。它無法隱藏 Reels 或 Shorts。</string>
+    <string name="guard_step_usage">允許使用狀況存取權</string>
+    <string name="guard_step_overlay">允許顯示在其他應用程式上層</string>
+    <string name="guard_on">已開啟。即使無障礙設定已關閉，已封鎖的應用程式仍會保持關閉。</string>
+    <string name="guard_standby">已就緒。無障礙設定關閉時會自動接手。</string>
+    <string name="guard_disclosure_title">使用狀況存取權</string>
+    <string name="guard_disclosure_body">FeedBlock Lite 會查看目前開啟的是哪個應用程式，以便關閉你封鎖的應用程式。它不會保存你的應用程式記錄，任何資料都不會離開你的手機。\n\n在下一個畫面中找到 FeedBlock Lite 並允許。</string>
+    <string name="guard_continue">繼續</string>
+    <string name="guard_blocked_title">已封鎖 %1$s</string>
+    <string name="guard_blocked_body">你選擇讓這個應用程式保持關閉。</string>
+    <string name="guard_go_home">前往主畫面</string>
+    <string name="guard_channel">應用程式封鎖</string>
+    <string name="guard_notification">正在讓已封鎖的應用程式保持關閉</string>
+    <string name="guard_bank_hint">開啟無障礙設定後，銀行或 UPI 應用程式無法開啟？請改用下方的「應用程式封鎖」：不需要無障礙設定就能關閉整個應用程式。</string>
+    <string name="guard_need_engine">請先開啟無障礙設定或「應用程式封鎖」。</string>
+</resources>

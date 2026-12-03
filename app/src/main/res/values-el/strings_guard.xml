@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">Αποκλεισμός εφαρμογών</string>
+    <string name="guard_body">Κλείνει ολόκληρες εφαρμογές χωρίς την Προσβασιμότητα, ώστε οι εφαρμογές τραπεζών και UPI να συνεχίζουν να λειτουργούν. Δεν μπορεί να κρύψει Reels ή Shorts.</string>
+    <string name="guard_step_usage">Επιτρέψτε την πρόσβαση χρήσης</string>
+    <string name="guard_step_overlay">Επιτρέψτε την προβολή πάνω από άλλες εφαρμογές</string>
+    <string name="guard_on">Ενεργός. Οι αποκλεισμένες εφαρμογές μένουν κλειστές, ακόμη και με την Προσβασιμότητα απενεργοποιημένη.</string>
+    <string name="guard_standby">Έτοιμος. Αναλαμβάνει όποτε η Προσβασιμότητα είναι απενεργοποιημένη.</string>
+    <string name="guard_disclosure_title">Πρόσβαση χρήσης</string>
+    <string name="guard_disclosure_body">Το FeedBlock Lite ελέγχει ποια εφαρμογή είναι ανοιχτή αυτή τη στιγμή, για να κλείνει όσες έχετε αποκλείσει. Δεν κρατά ιστορικό εφαρμογών και τίποτα δεν φεύγει από το τηλέφωνό σας.\n\nΣτην επόμενη οθόνη, βρείτε το FeedBlock Lite και επιτρέψτε την πρόσβαση.</string>
+    <string name="guard_continue">Συνέχεια</string>
+    <string name="guard_blocked_title">Η εφαρμογή %1$s είναι αποκλεισμένη</string>
+    <string name="guard_blocked_body">Επιλέξατε να μένει κλειστή αυτή η εφαρμογή.</string>
+    <string name="guard_go_home">Μετάβαση στην αρχική οθόνη</string>
+    <string name="guard_channel">Αποκλεισμός εφαρμογών</string>
+    <string name="guard_notification">Οι αποκλεισμένες εφαρμογές μένουν κλειστές</string>
+    <string name="guard_bank_hint">Οι εφαρμογές τραπεζών ή UPI δεν ανοίγουν όσο η Προσβασιμότητα είναι ενεργή; Χρησιμοποιήστε παρακάτω τη λειτουργία Αποκλεισμός εφαρμογών: κλείνει ολόκληρες εφαρμογές χωρίς την Προσβασιμότητα.</string>
+    <string name="guard_need_engine">Ενεργοποιήστε πρώτα την Προσβασιμότητα ή τη λειτουργία Αποκλεισμός εφαρμογών.</string>
+</resources>

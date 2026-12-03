@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Stare și noutăți</string>
+    <string name="f_status_sub">Ascunde stările contactelor și canalele. Conversațiile și apelurile funcționează în continuare</string>
+    <string name="shortcut_chats">Conversații</string>
+    <string name="section_custom">Aplicațiile tale</string>
+    <string name="custom_intro">Blochează complet orice altă aplicație. Se închide imediat ce se deschide.</string>
+    <string name="custom_add">Adaugă o aplicație</string>
+    <string name="custom_search">Caută aplicații</string>
+    <string name="custom_blocked_sub">Blocată complet</string>
+    <string name="custom_remove">Elimină</string>
+    <string name="custom_none_left">Nu mai sunt alte aplicații de adăugat.</string>
+    <string name="custom_note">Setările, aplicația Telefon și ecranul de pornire nu pot fi blocate, așa că nu rămâi niciodată fără acces la telefon.</string>
+</resources>

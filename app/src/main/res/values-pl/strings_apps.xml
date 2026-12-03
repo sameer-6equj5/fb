@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Zaznacz wszystko</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">Zablokuj %1$d aplikację</item>
+        <item quantity="few">Zablokuj %1$d aplikacje</item>
+        <item quantity="many">Zablokuj %1$d aplikacji</item>
+        <item quantity="other">Zablokuj %1$d aplikacji</item>
+    </plurals>
+    <string name="custom_block_all">Zablokuj wszystkie aplikacje</string>
+    <string name="custom_block_all_sub">Zamyka się wszystko oprócz połączeń i wiadomości</string>
+    <string name="custom_block_all_title">Zablokować wszystkie aplikacje?</string>
+    <string name="custom_block_all_body">Każda aplikacja zamknie się, gdy tylko się otworzy. Połączenia, wiadomości, Ustawienia i klawiatura nadal działają. Możesz to tu cofnąć w każdej chwili.</string>
+    <string name="custom_block_all_confirm">Zablokuj wszystkie</string>
+    <string name="custom_unblock_all">Odblokuj wszystkie</string>
+    <string name="custom_unblock_all_title">Odblokować wszystkie aplikacje?</string>
+    <string name="custom_unblock_all_body">Każda aplikacja z tej listy znowu się otworzy, podobnie jak aplikacje wyłączone przez „Zablokuj wszystkie aplikacje”.</string>
+</resources>

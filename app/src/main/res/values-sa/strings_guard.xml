@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">एप्-अवरोधनम्</string>
+    <string name="guard_body">Accessibility विना सम्पूर्णानि एप्स् पिदधाति, येन बैंक्-UPI-एप्स् कार्यं कुर्वन्ति एव। एतत् Reels वा Shorts वा गोपयितुं न शक्नोति।</string>
+    <string name="guard_step_usage">Usage access-अनुमतिं ददातु</string>
+    <string name="guard_step_overlay">Display over other apps-अनुमतिं ददातु</string>
+    <string name="guard_on">सक्रियम्। Accessibility निष्क्रिये सति अपि अवरुद्धानि एप्स् पिहितानि एव तिष्ठन्ति।</string>
+    <string name="guard_standby">सज्जम्। यदा यदा Accessibility निष्क्रियं भवति, तदा एतत् कार्यं स्वीकरोति।</string>
+    <string name="guard_disclosure_title">Usage access</string>
+    <string name="guard_disclosure_body">भवता अवरुद्धानि एप्स् पिधातुं FeedBlock Lite इदानीं किम् एप् उद्घाटितम् इति पश्यति। एतत् भवतः एप्-इतिहासं न रक्षति, किमपि भवतः दूरवाणीतः बहिः न गच्छति।\n\nअग्रिमे पटले FeedBlock Lite अन्विष्य अनुमतिं ददातु।</string>
+    <string name="guard_continue">अग्रे गच्छतु</string>
+    <string name="guard_blocked_title">%1$s अवरुद्धम् अस्ति</string>
+    <string name="guard_blocked_body">एतत् एप् पिहितं रक्षितुं भवता एव चितम्।</string>
+    <string name="guard_go_home">गृहपटलं गच्छतु</string>
+    <string name="guard_channel">एप्-अवरोधनम्</string>
+    <string name="guard_notification">अवरुद्धानि एप्स् पिहितानि रक्ष्यन्ते</string>
+    <string name="guard_bank_hint">Accessibility सक्रिये सति बैंक्-UPI-एप्स् न उद्घाट्यन्ते वा? तर्हि अधः स्थितम् एप्-अवरोधनम् उपयुङ्क्ताम् – एतत् Accessibility विना सम्पूर्णानि एप्स् पिदधाति।</string>
+    <string name="guard_need_engine">प्रथमं Accessibility एप्-अवरोधनम् वा सक्रियं करोतु।</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">सगळीं वेंचात</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">%1$d ॲप ब्लॉक करात</item>
+        <item quantity="other">%1$d ॲपां ब्लॉक करात</item>
+    </plurals>
+    <string name="custom_block_all">सगळीं ॲपां ब्लॉक करात</string>
+    <string name="custom_block_all_sub">कॉल आनी संदेश सोडून सगळें बंद जाता</string>
+    <string name="custom_block_all_title">सगळीं ॲपां ब्लॉक करचीं?</string>
+    <string name="custom_block_all_body">दरेक ॲप उगडटकच बंद जाता. कॉल, संदेश, सेटिंग्स आनी कीबोर्ड अजून चलतात. तुमी केन्नाय हांगा हें परत बदलूंक शकतात.</string>
+    <string name="custom_block_all_confirm">सगळीं ब्लॉक करात</string>
+    <string name="custom_unblock_all">सगळीं अनब्लॉक करात</string>
+    <string name="custom_unblock_all_title">सगळीं ॲपां अनब्लॉक करचीं?</string>
+    <string name="custom_unblock_all_body">ह्या वळेरींतलें दरेक ॲप परत उगडटलें, आनी “सगळीं ॲपां ब्लॉक करात” हाणें बंद केल्लीं ॲपांय उगडटलीं.</string>
+</resources>

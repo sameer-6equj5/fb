@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tagline">ژھانڈِو، سکرول مہٕ کٔرِو۔</string>
+    <string name="status_on">آن</string>
+    <string name="status_off">آف</string>
+    <plurals name="blocked_today">
+        <item quantity="one">فیڈ اَز بلاک</item>
+        <item quantity="other">فیڈ اَز بلاک</item>
+    </plurals>
+    <string name="setup_title">شروع کرنہٕ خٲطرٕ اکھ قدم</string>
+    <string name="setup_body">اگلہِ سکرینہِ پیٚٹھ FeedBlock ژھٲنڈِتھ آن کٔرِو۔</string>
+    <string name="turn_on">آن کٔرِو</string>
+    <string name="help_show">سوئچ چھا گرے گومُت؟</string>
+    <string name="help_hide">مدد بند کٔرِو</string>
+    <string name="help_restricted">Play Store نیبرٕ انسٹال کرنہٕ آمٕتیٚن ایپن خٲطرٕ چھُ Android یہِ بلاک کران۔ اجازت دِنہٕ خٲطرٕ:\n1. بۄنہٕ “ایپ انفو مُژرِو” پیٚٹھ ٹیپ کٔرِو\n2. ⋮ (پیٚٹھ دٔچھنہِ طرف) → “Allow restricted settings” پیٚٹھ ٹیپ کٔرِو\n3. واپس یِتھ “آن کٔرِو” پیٚٹھ ٹیپ کٔرِو</string>
+    <string name="open_app_info">ایپ انفو مُژرِو</string>
+    <string name="disclosure_title">FeedBlock کِتھ پٲٹھۍ چھُ کٲم کران</string>
+    <string name="agree_continue">منظوٗر تہٕ جٲری تھٲوِو</string>
+    <string name="not_now">وۄنۍ نہٕ</string>
+
+    <string name="section_social">سوشل تہٕ ویڈیو</string>
+    <string name="section_short_video">شارٹ ویڈیو تہٕ ڈرامہ ایپ</string>
+    <string name="section_streaming">سٹریمنگ</string>
+    <string name="section_tips">ایپن ہٕنزٕ پنٕنۍ مددگار سیٹنگز</string>
+    <string name="section_tools">بلاکنگ بہتر بنٲوِو</string>
+    <string name="row_blocked">بلاک</string>
+    <string name="row_whole_app_blocked">پوٗرٕ ایپ بلاک</string>
+    <string name="row_nothing_blocked">کینٛہہ تہِ چھُنہٕ بلاک</string>
+    <string name="expand">زیادٕ ہاوِو</string>
+    <string name="collapse">کم ہاوِو</string>
+
+    <string name="tip_youtube_history">وُچھنٕچ ہسٹری بند کٔرِو (YouTube منٛز You → Your data)۔ پتہٕ چھُ YouTube Home پیٚٹھ ویڈیو تجویز کرُن بند کران۔</string>
+    <string name="tip_youtube_autoplay">ویڈیو پلیئرس منٛز Autoplay بند کٔرِو، یُتھ نہٕ اگلی ویڈیو پانہٕ پانس شروع گژھِ۔</string>
+    <string name="tip_instagram_following">Instagram لوگو → Following پیٚٹھ ٹیپ کٔرِو، یُتھ تۄہۍ بغیر کُنہِ تجویزِ صرف تِم اکاؤنٹ وُچھِو یِمن تۄہۍ فالو چھِو کران۔</string>
+    <string name="tip_netflix_autoplay">Profile → Playback settings: پریویو تہٕ اگلہِ قسطُک آٹوپلے بند کٔرِو۔</string>
+
+    <string name="capture_title">کینٛہہ چھا بلاک نہٕ گومُت؟</string>
+    <string name="capture_body">3 منٹن تام چھُ یہِ سکرین لےآؤٹ محفوظ کران، یُتھ اصول ہیٚکہِ جوڑنہٕ یِتھ۔ ناوَن ہیٚوۍ لۄکٕٹۍ لیبل ہیٚکن محفوظ گٔژھِتھ۔ ییلہِ تام نہٕ تۄہۍ “شیئر” پیٚٹھ ٹیپ کٔرِو، کینٛہہ تہِ گژھِ نہٕ تۄہٕنٛدِ فونہٕ نیبر۔</string>
+    <string name="capture_running">کیپچر جٲری · %1$d:%2$02d باقی۔ ایپ تہٕ تِم سکرین مُژرِو یِم بلاک گژھن گژھن۔</string>
+    <string name="capture_start">3 منٹُک کیپچر شروع کٔرِو</string>
+    <string name="capture_stop">روکِو</string>
+    <string name="capture_share">%1$d شیئر کٔرِو</string>
+    <string name="capture_delete">کیپچر ڈیلیٹ کٔرِو</string>
+    <string name="capture_share_title">کیپچر شیئر کٔرِو</string>
+    <string name="capture_subject">FeedBlock سکرین کیپچر</string>
+
+    <string name="cover_title">%1$s چھُپاونہٕ آمُت</string>
+    <string name="cover_body">ژھانڈِو سُہ یُس تۄہیہِ ضروٗرت چھُ۔</string>
+    <string name="cover_leave">%1$s ترٲوِو</string>
+    <string name="toast_blocked">%1$s بلاک کرنہٕ آو</string>
+    <string name="toast_shortcut_missing">%1$s لَبنہٕ آو نہٕ۔ ایپہِ ہُنٛد پنُن بٹن استعمال کٔرِو۔</string>
+
+    <string name="shortcut_search_in">%1$s منٛز ژھانڈِو</string>
+    <string name="shortcut_search">ژھانڈِو</string>
+    <string name="shortcut_subscriptions">Subscriptions</string>
+    <string name="shortcut_messages">میسج</string>
+    <string name="shortcut_my_netflix">My Netflix</string>
+
+    <string name="f_whole_app">پوٗرٕ ایپ بلاک کٔرِو</string>
+    <string name="f_whole_app_sub">%1$s ہیٚکہِ نہٕ بِلکُل مُژرِتھ</string>
+    <string name="f_tiktok_whole_sub">TikTok چھُ پوٗرٕ فیڈے، اَمہِ کِنۍ چھُ یہِ پوٗرٕ پٲٹھۍ بلاک</string>
+    <string name="f_shorts">Shorts</string>
+    <string name="f_shorts_sub">کُنہِ نہٕ مُکلَن وول عمودی ویڈیو فیڈ</string>
+    <string name="f_home_suggestions">Home تجویز</string>
+    <string name="f_yt_home_sub">Home فیڈ چھُ چھُپاوان۔ ژھانڈُن تہٕ Subscriptions چھِ وۄنۍ تہِ کٲم کران</string>
+    <string name="f_reels">Reels</string>
+    <string name="f_ig_reels_sub">دوستو DMs منٛز سوزمٕتۍ Reels چھِ وۄنۍ تہِ مُژران</string>
+    <string name="f_home_feed">Home فیڈ</string>
+    <string name="f_ig_home_sub">تجویز کرنہٕ آمٕتۍ پوسٹ چھُ چھُپاوان۔ میسج تہٕ ژھانڈُن چھِ وۄنۍ تہِ کٲم کران</string>
+    <string name="f_explore">Explore</string>
+    <string name="f_ig_explore_sub">گرِڈ چھُ چھُپاوان۔ ژھانڈُن چھُ وۄنۍ تہِ کٲم کران</string>
+    <string name="f_reels_video">Reels تہٕ ویڈیو</string>
+    <string name="f_fb_reels_sub">شارٹ ویڈیو تہٕ ویڈیو ٹیب</string>
+    <string name="f_news_feed">News Feed</string>
+    <string name="f_fb_home_sub">فیڈ چھُ چھُپاوان۔ ژھانڈُن چھُ وۄنۍ تہِ کٲم کران</string>
+    <string name="f_spotlight">Spotlight</string>
+    <string name="f_spotlight_sub">چیٹ تہٕ کیمرہ چھِ وۄنۍ تہِ کٲم کران</string>
+    <string name="f_clips">Clips</string>
+    <string name="f_clips_sub">عمودی شارٹ ویڈیو ٹیب</string>
+    <string name="f_nf_home_sub">قطارہٕ چھُ چھُپاوان۔ ژھانڈُن تہٕ My Netflix چھِ وۄنۍ تہِ کٲم کران</string>
+    <string name="f_sub_short_dramas_videos">شارٹ ویڈیو تہٕ ڈرامہ</string>
+    <string name="f_sub_video_feed_live">ویڈیو فیڈ تہٕ لائیو</string>
+    <string name="f_sub_short_drama">شارٹ ڈرامہ قسطہٕ</string>
+    <string name="f_sub_live_calls">وۄنۍ زیادٕ تر لائیو کال تہٕ چیٹ</string>
+    <string name="f_sub_audio_rooms">وۄنۍ زیادٕ تر لائیو آڈیو روم</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Status &amp; Updates</string>
+    <string name="f_status_sub">संपर्कें दे Status ते Channels छपांदा ऐ। चैट ते कॉल हून बी चलदे न</string>
+    <string name="shortcut_chats">Chats</string>
+    <string name="section_custom">तुंदे ऐप्प</string>
+    <string name="custom_intro">कोई बी होर ऐप्प पूरा ब्लॉक करो। एह् खुलदे गै बंद होई जंदा ऐ।</string>
+    <string name="custom_add">ऐप्प जोड़ो</string>
+    <string name="custom_search">ऐप्प तुप्पो</string>
+    <string name="custom_blocked_sub">पूरा ब्लॉक ऐ</string>
+    <string name="custom_remove">हटाओ</string>
+    <string name="custom_none_left">जोड़ने लेई होर कोई ऐप्प नेईं।</string>
+    <string name="custom_note">सेटिंगां, फोन ऐप्प ते होम स्क्रीन ब्लॉक नेईं होई सकदे, इस करी तुस हमेशां अपना फोन बरती सकदे ओ।</string>
+</resources>

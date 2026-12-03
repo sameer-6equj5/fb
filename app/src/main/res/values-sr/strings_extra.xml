@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Статус и ажурирања</string>
+    <string name="f_status_sub">Сакрива статусе контаката и канале. Ћаскања и позиви и даље раде</string>
+    <string name="shortcut_chats">Ћаскања</string>
+    <string name="section_custom">Твоје апликације</string>
+    <string name="custom_intro">Блокирај било коју другу апликацију у потпуности. Затвара се чим се отвори.</string>
+    <string name="custom_add">Додај апликацију</string>
+    <string name="custom_search">Претражи апликације</string>
+    <string name="custom_blocked_sub">Блокирано у потпуности</string>
+    <string name="custom_remove">Уклони</string>
+    <string name="custom_none_left">Нема других апликација за додавање.</string>
+    <string name="custom_note">Подешавања, апликација Телефон и почетни екран не могу да се блокирају, тако да увек можеш да користиш телефон.</string>
+</resources>

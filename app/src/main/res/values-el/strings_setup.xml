@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">Δεν ανοίγει η εφαρμογή τράπεζας ή UPI;</string>
+    <string name="guard_done">Τέλος</string>
+    <string name="keepalive_title">Διατήρηση του FeedBlock σε λειτουργία</string>
+    <string name="keepalive_battery">Επιτρέψτε την εκτέλεση στο παρασκήνιο</string>
+    <string name="keepalive_autostart">Επιτρέψτε την αυτόματη εκκίνηση</string>
+</resources>

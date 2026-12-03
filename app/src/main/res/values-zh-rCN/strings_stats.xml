@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">最近 7 天</string>
+    <plurals name="stats_total">
+        <item quantity="other">已拦截 %1$d 次</item>
+    </plurals>
+    <string name="stats_top">拦截最多</string>
+    <string name="stats_monk">僧侣模式：%1$s</string>
+    <string name="stats_empty">最近 7 天没有拦截任何内容。</string>
+    <string name="stats_private">仅保存在这部手机上，绝不会发送到任何地方。</string>
+    <string name="stats_hide">隐藏</string>
+    <string name="stats_reset">重置</string>
+    <string name="stats_hidden">统计已隐藏</string>
+    <string name="stats_show">显示</string>
+    <string name="stats_reset_title">重置统计？</string>
+    <string name="stats_reset_body">这会清除你的计数和僧侣模式时长。你的拦截设置保持不变。</string>
+    <string name="stats_on_hidden">FeedBlock 已开启</string>
+    <string name="stats_bar_desc">%1$s：%2$d</string>
+    <string name="premium_feature_stats">每周统计，仅保存在你的手机上</string>
+    <string name="premium_feature_monk">僧侣模式：只能使用通话和消息，其他应用都会保持关闭</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">Appblokering</string>
+    <string name="guard_body">Lukker hele apps uden Hjælpefunktioner, så bank- og UPI-apps bliver ved med at virke. Den kan ikke skjule Reels eller Shorts.</string>
+    <string name="guard_step_usage">Tillad adgang til brugsdata</string>
+    <string name="guard_step_overlay">Tillad visning oven på andre apps</string>
+    <string name="guard_on">Til. Blokerede apps forbliver lukket, også når Hjælpefunktioner er slået fra.</string>
+    <string name="guard_standby">Klar. Tager over, når Hjælpefunktioner er slået fra.</string>
+    <string name="guard_disclosure_title">Adgang til brugsdata</string>
+    <string name="guard_disclosure_body">FeedBlock Lite tjekker, hvilken app der er åben lige nu, for at lukke dem, du har blokeret. Den gemmer ikke din apphistorik, og intet forlader din telefon.\n\nFind FeedBlock Lite på den næste skærm, og giv den tilladelse.</string>
+    <string name="guard_continue">Fortsæt</string>
+    <string name="guard_blocked_title">%1$s er blokeret</string>
+    <string name="guard_blocked_body">Du har valgt at holde denne app lukket.</string>
+    <string name="guard_go_home">Gå til startskærmen</string>
+    <string name="guard_channel">Appblokering</string>
+    <string name="guard_notification">Holder blokerede apps lukket</string>
+    <string name="guard_bank_hint">Kan bank- eller UPI-apps ikke åbnes, mens Hjælpefunktioner er slået til? Brug Appblokering nedenfor i stedet: den lukker hele apps uden.</string>
+    <string name="guard_need_engine">Slå Hjælpefunktioner eller Appblokering til først.</string>
+</resources>

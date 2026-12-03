@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zen_title">Monk mode</string>
+    <string name="zen_sub">Mga tawag at mensahe lang. Nakasara ang lahat ng ibang app.</string>
+    <string name="zen_how_long">Gaano katagal?</string>
+    <plurals name="zen_minutes">
+        <item quantity="one">%1$d minuto</item>
+        <item quantity="other">%1$d minuto</item>
+    </plurals>
+    <plurals name="zen_hours">
+        <item quantity="one">%1$d oras</item>
+        <item quantity="other">%1$d oras</item>
+    </plurals>
+    <string name="zen_until_off">Hanggang i-off ko</string>
+    <string name="zen_start">Simulan ang Monk mode</string>
+    <string name="zen_left">Monk mode · %1$s na lang</string>
+    <string name="zen_on">Naka-on ang Monk mode</string>
+    <string name="zen_end">Tapusin ang Monk mode</string>
+    <string name="zen_also_allow">Payagan din ang</string>
+    <string name="zen_also_allow_hint">Halimbawa, Maps, isang payment app o isang app para sa pag-aaral.</string>
+    <string name="zen_note">Laging gumagana ang Settings, home screen, keyboard at mga emergency call.</string>
+    <string name="zen_toast">Monk mode: mga tawag at mensahe lang muna</string>
+</resources>

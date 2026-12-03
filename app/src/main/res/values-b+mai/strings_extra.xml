@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Status &amp; Updates</string>
+    <string name="f_status_sub">संपर्कक Status आ Channels नुकबैत अछि। चैट आ कॉल एखनो चलैत अछि</string>
+    <string name="shortcut_chats">Chats</string>
+    <string name="section_custom">अहाँक एप</string>
+    <string name="custom_intro">कोनो आन एप पूरा ब्लॉक करू। ई खुजिते बन्द भऽ जाइत अछि।</string>
+    <string name="custom_add">एप जोड़ू</string>
+    <string name="custom_search">एप खोजू</string>
+    <string name="custom_blocked_sub">पूरा ब्लॉक अछि</string>
+    <string name="custom_remove">हटाउ</string>
+    <string name="custom_none_left">जोड़बाक लेल आन कोनो एप नहि अछि।</string>
+    <string name="custom_note">सेटिंग्स, फोन एप आ होम स्क्रीन ब्लॉक नहि भऽ सकैत अछि, तेँ अहाँ सदिखन अपन फोन चला सकैत छी।</string>
+</resources>

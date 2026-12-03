@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="tagline">Arayın, kaydırmayın.</string>
+    <string name="status_on">Açık</string>
+    <string name="status_off">Kapalı</string>
+    <plurals name="blocked_today">
+        <item quantity="one">akış bugün engellendi</item>
+        <item quantity="other">akış bugün engellendi</item>
+    </plurals>
+    <string name="setup_title">Başlamak için tek adım</string>
+    <string name="setup_body">Sonraki ekranda FeedBlock\'u bulun ve açın.</string>
+    <string name="turn_on">Aç</string>
+    <string name="help_show">Anahtar gri mi görünüyor?</string>
+    <string name="help_hide">Yardımı gizle</string>
+    <string name="help_restricted">Android, Play Store dışından yüklenen uygulamalar için bunu engeller. İzin vermek için:\n1. Aşağıdaki Uygulama bilgilerini aç\'a dokunun\n2. ⋮ (sağ üst) → Kısıtlanmış ayarlara izin ver\'e dokunun\n3. Geri gelip Aç\'a dokunun</string>
+    <string name="open_app_info">Uygulama bilgilerini aç</string>
+    <string name="disclosure_title">FeedBlock nasıl çalışır?</string>
+    <string name="agree_continue">Kabul et ve devam et</string>
+    <string name="not_now">Şimdi değil</string>
+
+    <string name="section_social">Sosyal medya ve video</string>
+    <string name="section_short_video">Kısa video ve dizi uygulamaları</string>
+    <string name="section_streaming">Yayın platformları</string>
+    <string name="section_tips">İşe yarayan uygulama ayarları</string>
+    <string name="section_tools">Engellemeyi iyileştir</string>
+    <string name="row_blocked">Engellendi</string>
+    <string name="row_whole_app_blocked">Tüm uygulama engellendi</string>
+    <string name="row_nothing_blocked">Hiçbir şey engellenmedi</string>
+    <string name="expand">Genişlet</string>
+    <string name="collapse">Daralt</string>
+
+    <string name="tip_youtube_history">İzleme geçmişini kapatın (Siz → YouTube\'daki verileriniz). YouTube artık Ana Sayfa\'da video önermez.</string>
+    <string name="tip_youtube_autoplay">Bir sonraki videonun kendiliğinden başlamaması için video oynatıcıda otomatik oynatmayı kapatın.</string>
+    <string name="tip_instagram_following">Yalnızca takip ettiğiniz hesapları önerisiz görmek için Instagram logosu → Takip Edilenler\'e dokunun.</string>
+    <string name="tip_netflix_autoplay">Profil → Oynatma ayarları: fragmanların ve sonraki bölümün otomatik oynatılmasını kapatın.</string>
+
+    <string name="capture_title">Engellenmeyen bir şey mi var?</string>
+    <string name="capture_body">Kural eklenebilmesi için 3 dakika boyunca ekran düzenlerini kaydeder. İsimler gibi kısa etiketler kaydedilebilir. Paylaş\'a dokunmadığınız sürece hiçbir şey telefonunuzdan çıkmaz.</string>
+    <string name="capture_running">Kaydediliyor · %1$d:%2$02d kaldı. Uygulamayı ve engellenmesi gereken ekranları açın.</string>
+    <string name="capture_start">3 dk\'lık kaydı başlat</string>
+    <string name="capture_stop">Durdur</string>
+    <string name="capture_share">Paylaş (%1$d)</string>
+    <string name="capture_delete">Kayıtları sil</string>
+    <string name="capture_share_title">Kayıtları paylaş</string>
+    <string name="capture_subject">FeedBlock ekran kayıtları</string>
+
+    <string name="cover_title">%1$s gizlendi</string>
+    <string name="cover_body">İhtiyacınız olanı arayın.</string>
+    <string name="cover_leave">%1$s uygulamasından çık</string>
+    <string name="toast_blocked">%1$s engellendi</string>
+    <string name="toast_shortcut_missing">“%1$s” bulunamadı. Uygulamanın kendi düğmesini kullanın.</string>
+
+    <string name="shortcut_search_in">%1$s içinde ara</string>
+    <string name="shortcut_search">Ara</string>
+    <string name="shortcut_subscriptions">Abonelikler</string>
+    <string name="shortcut_messages">Mesajlar</string>
+    <string name="shortcut_my_netflix">Benim Netflix\'im</string>
+
+    <string name="f_whole_app">Tüm uygulamayı engelle</string>
+    <string name="f_whole_app_sub">%1$s hiç açılamaz</string>
+    <string name="f_tiktok_whole_sub">TikTok baştan sona akış, bu yüzden tamamen engellenir</string>
+    <string name="f_shorts">Shorts</string>
+    <string name="f_shorts_sub">Sonsuz dikey video akışı</string>
+    <string name="f_home_suggestions">Ana Sayfa önerileri</string>
+    <string name="f_yt_home_sub">Ana Sayfa akışını gizler. Arama ve abonelikler çalışmaya devam eder</string>
+    <string name="f_reels">Reels</string>
+    <string name="f_ig_reels_sub">Arkadaşlarınızın mesajla gönderdiği Reels videoları yine açılır</string>
+    <string name="f_home_feed">Ana akış</string>
+    <string name="f_ig_home_sub">Önerilen gönderileri gizler. Mesajlar ve arama çalışmaya devam eder</string>
+    <string name="f_explore">Keşfet</string>
+    <string name="f_ig_explore_sub">Izgarayı gizler. Arama çalışmaya devam eder</string>
+    <string name="f_reels_video">Reels ve Video</string>
+    <string name="f_fb_reels_sub">Kısa videolar ve Video sekmesi</string>
+    <string name="f_news_feed">Haber Kaynağı</string>
+    <string name="f_fb_home_sub">Akışı gizler. Arama çalışmaya devam eder</string>
+    <string name="f_spotlight">Spotlight</string>
+    <string name="f_spotlight_sub">Sohbetler ve kamera çalışmaya devam eder</string>
+    <string name="f_clips">Clips</string>
+    <string name="f_clips_sub">Dikey kısa video sekmesi</string>
+    <string name="f_nf_home_sub">Satırları gizler. Arama ve Benim Netflix\'im çalışmaya devam eder</string>
+    <string name="f_sub_short_dramas_videos">Kısa videolar ve diziler</string>
+    <string name="f_sub_video_feed_live">Video akışı ve canlı yayınlar</string>
+    <string name="f_sub_short_drama">Kısa dizi bölümleri</string>
+    <string name="f_sub_live_calls">Artık çoğunlukla canlı görüşme ve sohbet</string>
+    <string name="f_sub_audio_rooms">Artık çoğunlukla canlı sesli odalar</string>
+</resources>

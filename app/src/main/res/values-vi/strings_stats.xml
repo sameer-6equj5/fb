@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">7 ngày qua</string>
+    <plurals name="stats_total">
+        <item quantity="other">Đã dừng %1$d lần</item>
+    </plurals>
+    <string name="stats_top">Dừng nhiều nhất</string>
+    <string name="stats_monk">Chế độ Monk: %1$s</string>
+    <string name="stats_empty">Không có gì bị dừng trong 7 ngày qua.</string>
+    <string name="stats_private">Chỉ lưu trên điện thoại này. Không bao giờ gửi đi đâu.</string>
+    <string name="stats_hide">Ẩn</string>
+    <string name="stats_reset">Đặt lại</string>
+    <string name="stats_hidden">Thống kê đang ẩn</string>
+    <string name="stats_show">Hiện</string>
+    <string name="stats_reset_title">Đặt lại thống kê?</string>
+    <string name="stats_reset_body">Thao tác này xóa số lần đếm và thời gian ở chế độ Monk. Các mục chặn của bạn vẫn giữ nguyên.</string>
+    <string name="stats_on_hidden">FeedBlock đang bật</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">Thống kê hằng tuần, chỉ lưu trên điện thoại của bạn</string>
+    <string name="premium_feature_monk">Chế độ Monk: chỉ cuộc gọi và tin nhắn, mọi ứng dụng khác đều đóng</string>
+</resources>

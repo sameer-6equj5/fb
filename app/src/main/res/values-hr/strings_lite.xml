@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">Drži zatvorene aplikacije koje ometaju.</string>
+    <string name="lite_setup_title">Dva koraka do početka</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="one">aplikacija zaustavljena danas</item>
+        <item quantity="few">aplikacije zaustavljene danas</item>
+        <item quantity="other">aplikacija zaustavljeno danas</item>
+    </plurals>
+    <string name="lite_keepalive_title">Neka FeedBlock Lite ostane pokrenut</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite je uključen</string>
+    <string name="lite_strict_confirm_body">Dok je strogi način uključen, ne možeš isključivati blokade ni mijenjati ispitni način, a za njegovo isključivanje treba pričekati 2 minute.\n\nRadi samo unutar aplikacije FeedBlock Lite: Androidove postavke ostaju pod tvojom kontrolom.</string>
+</resources>

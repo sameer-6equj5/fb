@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">انتخاب همه</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">مسدود کردن %1$d برنامه</item>
+        <item quantity="other">مسدود کردن %1$d برنامه</item>
+    </plurals>
+    <string name="custom_block_all">مسدود کردن همهٔ برنامه‌ها</string>
+    <string name="custom_block_all_sub">همه‌چیز بسته می‌شود جز تماس‌ها و پیام‌ها</string>
+    <string name="custom_block_all_title">همهٔ برنامه‌ها مسدود شوند؟</string>
+    <string name="custom_block_all_body">هر برنامه به محض باز شدن بسته می‌شود. تماس‌ها، پیام‌ها، تنظیمات و صفحه‌کلید همچنان کار می‌کنند. هر وقت بخواهید می‌توانید از همین‌جا این کار را لغو کنید.</string>
+    <string name="custom_block_all_confirm">مسدود کردن همه</string>
+    <string name="custom_unblock_all">رفع مسدودیت همه</string>
+    <string name="custom_unblock_all_title">مسدودیت همهٔ برنامه‌ها برداشته شود؟</string>
+    <string name="custom_unblock_all_body">همهٔ برنامه‌های این فهرست دوباره باز می‌شوند، و برنامه‌هایی هم که «مسدود کردن همهٔ برنامه‌ها» خاموش کرده بود.</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">Son 7 gün</string>
+    <plurals name="stats_total">
+        <item quantity="one">%1$d kez durduruldu</item>
+        <item quantity="other">%1$d kez durduruldu</item>
+    </plurals>
+    <string name="stats_top">En çok durdurulanlar</string>
+    <string name="stats_monk">Keşiş modu: %1$s</string>
+    <string name="stats_empty">Son 7 günde hiçbir şey durdurulmadı.</string>
+    <string name="stats_private">Yalnızca bu telefonda saklanır. Asla hiçbir yere gönderilmez.</string>
+    <string name="stats_hide">Gizle</string>
+    <string name="stats_reset">Sıfırla</string>
+    <string name="stats_hidden">İstatistikler gizli</string>
+    <string name="stats_show">Göster</string>
+    <string name="stats_reset_title">İstatistikler sıfırlansın mı?</string>
+    <string name="stats_reset_body">Bu işlem sayılarınızı ve keşiş modunda geçen süreyi siler. Engelleriniz olduğu gibi kalır.</string>
+    <string name="stats_on_hidden">FeedBlock açık</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">Haftalık istatistikler, yalnızca telefonunuzda saklanır</string>
+    <string name="premium_feature_monk">Keşiş modu: yalnızca aramalar ve mesajlar, diğer tüm uygulamalar kapalı kalır</string>
+</resources>

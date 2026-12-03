@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">Diqqət yayındıran tətbiqləri bağlı saxlayın.</string>
+    <string name="lite_setup_title">Başlamaq üçün iki addım</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="one">tətbiq bu gün bağlandı</item>
+        <item quantity="other">tətbiq bu gün bağlandı</item>
+    </plurals>
+    <string name="lite_keepalive_title">FeedBlock Lite işləməyə davam etsin</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite aktivdir</string>
+    <string name="lite_strict_confirm_body">Sərt rejim aktiv olarkən bloklamaları söndürə və imtahan rejimini dəyişə bilmirsiniz, onu söndürmək üçün isə 2 dəqiqə gözləmək lazımdır.\n\nBu yalnız FeedBlock Lite daxilində işləyir: Android-in öz ayarları sizin nəzarətinizdə qalır.</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Status &amp; Pembaruan</string>
+    <string name="f_status_sub">Menyembunyikan status kontak dan saluran. Chat dan panggilan tetap berfungsi</string>
+    <string name="shortcut_chats">Chat</string>
+    <string name="section_custom">Aplikasi Anda</string>
+    <string name="custom_intro">Blokir sepenuhnya aplikasi lain apa pun. Aplikasi langsung tertutup begitu dibuka.</string>
+    <string name="custom_add">Tambahkan aplikasi</string>
+    <string name="custom_search">Cari aplikasi</string>
+    <string name="custom_blocked_sub">Diblokir sepenuhnya</string>
+    <string name="custom_remove">Hapus</string>
+    <string name="custom_none_left">Tidak ada aplikasi lain untuk ditambahkan.</string>
+    <string name="custom_note">Setelan, aplikasi Telepon, dan layar utama tidak bisa diblokir, jadi Anda selalu bisa memakai ponsel.</string>
+</resources>

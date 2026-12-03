@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">स्टेटस अउ अपडेट</string>
+    <string name="f_status_sub">कॉन्टैक्ट मन के स्टेटस अउ चैनल ला लुकाथे। चैट अउ कॉल काम करत रइही</string>
+    <string name="shortcut_chats">चैट</string>
+    <string name="section_custom">तुंहर ऐप</string>
+    <string name="custom_intro">कोनो घलो दूसर ऐप ला पूरा ब्लॉक करव। खुलतेच वो बंद हो जाथे।</string>
+    <string name="custom_add">ऐप जोड़व</string>
+    <string name="custom_search">ऐप खोजव</string>
+    <string name="custom_blocked_sub">पूरा ब्लॉक हे</string>
+    <string name="custom_remove">हटावव</string>
+    <string name="custom_none_left">जोड़े बर अउ कोनो ऐप नइ हे।</string>
+    <string name="custom_note">सेटिंग, फोन ऐप अउ होम स्क्रीन ब्लॉक नइ हो सकय, एकर सेती तुंहर फोन तुंहर बर कभू बंद नइ होवय।</string>
+</resources>

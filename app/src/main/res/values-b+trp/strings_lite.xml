@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lite-only lines derived from this language's existing translations (no new translation). -->
+<resources>
+    <string name="lite_keepalive_title">FeedBlock Lite-no chalai tongthokdi</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite on tongo</string>
+    <string name="lite_strict_confirm_body">Strict mode on tongphuru nwng block-no off khwlaina manya tei Exam mode-no change khwlaina manya, tei abono off khwlaina bagwi 2 minit naitongna nangnai.</string>
+</resources>

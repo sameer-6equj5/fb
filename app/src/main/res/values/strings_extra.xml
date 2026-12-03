@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- English source for strings added after the premium translation pass. Translations: values-xx/strings_extra.xml. -->
+<resources>
+    <string name="f_status">Status &amp; Updates</string>
+    <string name="f_status_sub">Hides contacts\' statuses and channels. Chats and calls still work</string>
+    <string name="shortcut_chats">Chats</string>
+
+    <string name="section_custom">Your apps</string>
+    <string name="custom_intro">Block any other app completely. It closes the moment it opens.</string>
+    <string name="custom_add">Add an app</string>
+    <string name="custom_search">Search apps</string>
+    <string name="custom_blocked_sub">Blocked completely</string>
+    <string name="custom_remove">Remove</string>
+    <string name="custom_none_left">No other apps to add.</string>
+    <string name="custom_note">Settings, the phone app and the home screen can\'t be blocked, so you\'re never locked out.</string>
+</resources>

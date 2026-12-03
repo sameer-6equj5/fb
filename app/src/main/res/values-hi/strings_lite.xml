@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">ध्यान भटकाने वाले ऐप बंद रखें।</string>
+    <string name="lite_setup_title">शुरू करने के लिए बस दो कदम</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="one">ऐप आज रोका गया</item>
+        <item quantity="other">ऐप आज रोके गए</item>
+    </plurals>
+    <string name="lite_keepalive_title">FeedBlock Lite चालू रखें</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite चालू है</string>
+    <string name="lite_strict_confirm_body">सख़्त मोड चालू रहने पर आप ब्लॉक बंद नहीं कर सकते और न ही परीक्षा मोड बदल सकते हैं। इसे बंद करने के लिए 2 मिनट इंतज़ार करना होगा।\n\nयह सिर्फ़ FeedBlock Lite के अंदर काम करता है: Android की अपनी सेटिंग आपके नियंत्रण में ही रहती हैं।</string>
+</resources>

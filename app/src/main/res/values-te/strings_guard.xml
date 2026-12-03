@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_title">యాప్ బ్లాకింగ్</string>
+    <string name="guard_body">యాక్సెసిబిలిటీ లేకుండానే మొత్తం యాప్‌లను మూసివేస్తుంది, కాబట్టి బ్యాంక్, UPI యాప్‌లు పని చేస్తూనే ఉంటాయి. ఇది Reels లేదా Shortsను దాచలేదు.</string>
+    <string name="guard_step_usage">వినియోగ యాక్సెస్‌ను అనుమతించండి</string>
+    <string name="guard_step_overlay">ఇతర యాప్‌ల ఎగువున కనిపించడానికి అనుమతించండి</string>
+    <string name="guard_on">ఆన్‌లో ఉంది. యాక్సెసిబిలిటీ ఆఫ్‌లో ఉన్నా బ్లాక్ చేసిన యాప్‌లు మూసే ఉంటాయి.</string>
+    <string name="guard_standby">సిద్ధంగా ఉంది. యాక్సెసిబిలిటీ ఆఫ్ అయినప్పుడల్లా ఇది బాధ్యత తీసుకుంటుంది.</string>
+    <string name="guard_disclosure_title">వినియోగ యాక్సెస్</string>
+    <string name="guard_disclosure_body">మీరు బ్లాక్ చేసిన యాప్‌లను మూసివేయడానికి, ఇప్పుడు ఏ యాప్ తెరిచి ఉందో FeedBlock Lite చూస్తుంది. ఇది మీ యాప్ హిస్టరీని ఉంచదు, ఏదీ మీ ఫోన్ బయటకు వెళ్లదు.\n\nతర్వాతి స్క్రీన్‌లో FeedBlock Liteను కనుగొని, అనుమతించండి.</string>
+    <string name="guard_continue">కొనసాగించండి</string>
+    <string name="guard_blocked_title">%1$s బ్లాక్ చేయబడింది</string>
+    <string name="guard_blocked_body">ఈ యాప్‌ను మూసి ఉంచాలని మీరు ఎంచుకున్నారు.</string>
+    <string name="guard_go_home">హోమ్ స్క్రీన్‌కు వెళ్లండి</string>
+    <string name="guard_channel">యాప్ బ్లాకింగ్</string>
+    <string name="guard_notification">బ్లాక్ చేసిన యాప్‌లను మూసి ఉంచుతోంది</string>
+    <string name="guard_bank_hint">యాక్సెసిబిలిటీ ఆన్‌లో ఉన్నప్పుడు బ్యాంక్ లేదా UPI యాప్‌లు తెరుచుకోవడం లేదా? బదులుగా కింద ఉన్న యాప్ బ్లాకింగ్‌ను ఉపయోగించండి: ఇది యాక్సెసిబిలిటీ లేకుండా మొత్తం యాప్‌లను మూసివేస్తుంది.</string>
+    <string name="guard_need_engine">ముందుగా యాక్సెసిబిలిటీ లేదా యాప్ బ్లాకింగ్‌ను ఆన్ చేయండి.</string>
+</resources>

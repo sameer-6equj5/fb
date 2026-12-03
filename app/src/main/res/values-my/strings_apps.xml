@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">အားလုံး ရွေးရန်</string>
+    <plurals name="custom_block_n">
+        <item quantity="other">အက်ပ် %1$d ခု ပိတ်ရန်</item>
+    </plurals>
+    <string name="custom_block_all">အက်ပ်အားလုံး ပိတ်ရန်</string>
+    <string name="custom_block_all_sub">ခေါ်ဆိုမှုနှင့် မက်ဆေ့ချ်များမှလွဲ၍ အားလုံး ပိတ်သွားမည်</string>
+    <string name="custom_block_all_title">အက်ပ်အားလုံး ပိတ်မလား။</string>
+    <string name="custom_block_all_body">အက်ပ်တိုင်း ဖွင့်လိုက်သည်နှင့် ပိတ်သွားမည်။ ခေါ်ဆိုမှု၊ မက်ဆေ့ချ်၊ ဆက်တင်များနှင့် ကီးဘုတ်တို့ ဆက်အလုပ်လုပ်မည်။ ဤအရာကို ဤနေရာတွင် အချိန်မရွေး ပြန်ပြောင်းနိုင်သည်။</string>
+    <string name="custom_block_all_confirm">အားလုံး ပိတ်ရန်</string>
+    <string name="custom_unblock_all">အားလုံး ပြန်ဖွင့်ရန်</string>
+    <string name="custom_unblock_all_title">အက်ပ်အားလုံး ပြန်ဖွင့်မလား။</string>
+    <string name="custom_unblock_all_body">ဤစာရင်းရှိ အက်ပ်တိုင်း ပြန်ဖွင့်နိုင်မည်ဖြစ်ပြီး “အက်ပ်အားလုံး ပိတ်ရန်” က ပိတ်ထားသော အက်ပ်များလည်း ပြန်ဖွင့်နိုင်မည်။</string>
+</resources>

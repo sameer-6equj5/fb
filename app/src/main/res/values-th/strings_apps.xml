@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">เลือกทั้งหมด</string>
+    <plurals name="custom_block_n">
+        <item quantity="other">บล็อก %1$d แอป</item>
+    </plurals>
+    <string name="custom_block_all">บล็อกทุกแอป</string>
+    <string name="custom_block_all_sub">ปิดทุกอย่าง ยกเว้นการโทรและข้อความ</string>
+    <string name="custom_block_all_title">บล็อกทุกแอปไหม</string>
+    <string name="custom_block_all_body">ทุกแอปจะปิดทันทีที่เปิดขึ้น การโทร ข้อความ การตั้งค่า และแป้นพิมพ์ยังใช้ได้ตามปกติ คุณยกเลิกได้ที่นี่ทุกเมื่อ</string>
+    <string name="custom_block_all_confirm">บล็อกทั้งหมด</string>
+    <string name="custom_unblock_all">เลิกบล็อกทั้งหมด</string>
+    <string name="custom_unblock_all_title">เลิกบล็อกทุกแอปไหม</string>
+    <string name="custom_unblock_all_body">ทุกแอปในรายการนี้จะเปิดได้อีกครั้ง รวมถึงแอปที่ถูกปิดโดย “บล็อกทุกแอป”</string>
+</resources>

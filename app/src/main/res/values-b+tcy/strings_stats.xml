@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">ಕರಿನ 7 ದಿನ</string>
+    <plurals name="stats_total">
+    <item quantity="one">%1$d ಸರ್ತಿ ತಡೆತ್ಂಡ್</item>
+    <item quantity="other">%1$d ಸರ್ತಿ ತಡೆತ್ಂಡ್</item>
+    </plurals>
+    <string name="stats_top">ಎಚ್ಚ ಸರ್ತಿ ತಡೆತಿನವು</string>
+    <string name="stats_monk">ಮಾಂಕ್ ಮೋಡ್: %1$s</string>
+    <string name="stats_empty">ಕರಿನ 7 ದಿನೊಡು ದಾಲ ತಡೆತ್‌ಜಿ.</string>
+    <string name="stats_private">ಈ ಫೋನ್‌ಡ್ ಮಾತ್ರ ಉಪ್ಪುಂಡು. ಏಪಲಾ ಓಲುಗುಲಾ ಕಡಪುಡುಜಿ.</string>
+    <string name="stats_hide">ದೆಂಗಾಲೆ</string>
+    <string name="stats_reset">ರೀಸೆಟ್ ಮಲ್ಪುಲೆ</string>
+    <string name="stats_hidden">ಅಂಕಿ-ಅಂಶೊಲು ದೆಂಗ್‌ದ್ ಉಂಡು</string>
+    <string name="stats_show">ತೋಜಾಲೆ</string>
+    <string name="stats_reset_title">ಅಂಕಿ-ಅಂಶೊಲೆನ್ ರೀಸೆಟ್ ಮಲ್ಪೊಡಾ?</string>
+    <string name="stats_reset_body">ಉಂದು ಈರೆನ ಲೆಕ್ಕೊಲೆನ್ ಬೊಕ್ಕ ಮಾಂಕ್ ಮೋಡ್ ಸಮಯೊನು ಮಾಜಾವುಂಡು. ಈರೆನ ಬ್ಲಾಕ್‌ಲು ಇತ್ತಿಲೆಕ್ಕನೇ ಉಪ್ಪುಂಡು.</string>
+    <string name="stats_on_hidden">FeedBlock ಆನ್ ಉಂಡು</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_monk">ಮಾಂಕ್ ಮೋಡ್: ಕಾಲ್ ಬೊಕ್ಕ ಮೆಸೇಜ್ ಮಾತ್ರ, ಬೇತೆ ಮಾತ ಆ್ಯಪ್‌ಲು ಬಂದ್ ಉಪ್ಪುಂಡು</string>
+    <string name="premium_feature_stats">ವಾರದ ಅಂಕಿ-ಅಂಶೊಲು, ಈರೆನ ಫೋನ್‌ಡ್ ಮಾತ್ರ</string>
+</resources>

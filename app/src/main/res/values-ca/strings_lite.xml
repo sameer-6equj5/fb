@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">Mantén tancades les aplicacions que et distreuen.</string>
+    <string name="lite_setup_title">Dos passos per començar</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="one">aplicació aturada avui</item>
+        <item quantity="many">aplicacions aturades avui</item>
+        <item quantity="other">aplicacions aturades avui</item>
+    </plurals>
+    <string name="lite_keepalive_title">Mantén FeedBlock Lite en marxa</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite està activat</string>
+    <string name="lite_strict_confirm_body">Mentre el mode estricte està activat, no pots desactivar bloquejos ni canviar el mode examen, i per desactivar-lo cal esperar 2 minuts.\n\nNomés funciona dins de FeedBlock Lite: la configuració d\'Android continua sota el teu control.</string>
+</resources>

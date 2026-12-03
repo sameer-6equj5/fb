@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_description_v2">FeedBlock अहाँक चुनल एप सभ मे स्क्रीनक लेआउट पढ़ैत अछि, जाहि सँ सुझाओल फीड नुका सकए आ Shorts आ Reels बन्द कऽ सकए, आ अहाँ स्क्रॉल करबाक बदला ओ खोजी जे अहाँकेँ चाही। ई जे किछु पढ़ैत अछि से ने कहियो सेव होइत अछि आ ने कतहु पठाओल जाइत अछि।</string>
+    <string name="disclosure_body_v2">FeedBlock एतय देल एप सभ मे स्क्रीनक लेआउट पढ़बाक लेल, जेना कोन टैब खुजल अछि, Android क Accessibility सेवाक प्रयोग करैत अछि, जाहि सँ फीड नुका सकए आ Shorts आ Reels बन्द कऽ सकए।\n\nअहाँक स्क्रीन पर ई जे किछु पढ़ैत अछि से ने कहियो सेव होइत अछि आ ने कतहु पठाओल जाइत अछि। फ्री संस्करण मे विज्ञापन देखाओल जाइत अछि, जे इंटरनेट आ अहाँक डिवाइसक विज्ञापन ID क प्रयोग करैत अछि। Premium मे कोनो विज्ञापन नहि अछि। स्क्रीन कैप्चर तखने सेव होइत अछि जखन अहाँ स्वयं शुरू करैत छी, आ अहाँक फोन सँ बाहर तखने जाइत अछि जखन अहाँ ओकरा शेयर करैत छी।</string>
+    <string name="footer_v2">अहाँक स्क्रीन पर FeedBlock जे देखैत अछि से कहियो अहाँक फोन सँ बाहर नहि जाइत अछि।</string>
+    <string name="ad_privacy">विज्ञापन गोपनीयता विकल्प</string>
+
+    <string name="section_premium">Premium</string>
+    <string name="section_games">गेम</string>
+    <string name="section_shopping">शॉपिंग आ भोजन</string>
+    <string name="f_shop_home_sub">सुझाओल सामान नुकबैत अछि। सर्च, कार्ट आ ऑर्डर एखनो चलैत अछि</string>
+    <string name="f_food_home_sub">सुझाओल व्यंजन आ ऑफर नुकबैत अछि। सर्च आ ऑर्डर एखनो चलैत अछि</string>
+    <string name="premium_title">FeedBlock Premium</string>
+    <string name="premium_pitch">कमजोर दिन मे सेहो ध्यान बनौने राखू।</string>
+    <string name="premium_feature_strict">सख्त मोड: कमजोर क्षण मे सेहो ब्लॉक बन्द नहि कएल जा सकैत अछि</string>
+    <string name="premium_feature_exam">परीक्षा मोड: पढ़ाइक समय मे गेम आ स्ट्रीमिंग लॉक, संग मे परीक्षाक काउंटडाउन</string>
+    <string name="premium_feature_no_ads">कोनो विज्ञापन नहि</string>
+    <string name="premium_go">Premium लिअ</string>
+    <string name="premium_active">Premium चालू अछि</string>
+    <string name="premium_unavailable">FeedBlock Google Play सँ इंस्टॉल भेलाक बादे खरीदारी भऽ सकैत अछि।</string>
+    <string name="premium_yearly">सालाना</string>
+    <string name="premium_monthly">मासिक</string>
+    <string name="premium_lifetime">आजीवन</string>
+    <string name="premium_tester">टेस्टर बिल्ड: Premium अनलॉक करू</string>
+    <string name="premium_needed">Premium क हिस्सा</string>
+    <string name="cancel">रद्द करू</string>
+    <string name="ok">ठीक अछि</string>
+
+    <string name="strict_title">सख्त मोड</string>
+    <string name="strict_sub">ब्लॉक जोड़ल जा सकैत अछि, मुदा हटाओल नहि</string>
+    <string name="strict_confirm_title">सख्त मोड चालू करू?</string>
+    <string name="strict_confirm_body">जाबत सख्त मोड चालू अछि, अहाँ ने ब्लॉक बन्द कऽ सकैत छी आ ने परीक्षा मोड बदलि सकैत छी, आ एकरा बन्द करबा मे 2 मिनटक इंतजार करए पड़त।\n\nई केवल FeedBlock क भीतरे काज करैत अछि: Android क अपन Accessibility सेटिंग्स अहाँक नियंत्रण मे रहैत अछि।</string>
+    <string name="strict_turn_on">चालू करू</string>
+    <string name="strict_request_off">सख्त मोड बन्द करू</string>
+    <string name="strict_waiting">एकटा गहींर साँस लिअ। अहाँ एकरा %1$d:%2$02d बाद बन्द कऽ सकब।</string>
+    <string name="strict_ready">सख्त मोड बन्द करबाक लेल टाइप करू: %1$s</string>
+    <string name="strict_phrase">हमर ध्यान भटकत</string>
+    <string name="strict_confirm_off">बन्द करू</string>
+    <string name="strict_keep">चालू रहए दिअ</string>
+    <string name="strict_locked">सख्त मोड सँ लॉक अछि</string>
+
+    <string name="exam_title">परीक्षा मोड</string>
+    <string name="exam_sub">पढ़ाइक समय, ध्यान भटकाबए बला चीज लॉक</string>
+    <string name="exam_name_hint">परीक्षाक नाम, जेना SSC CGL</string>
+    <string name="exam_date">परीक्षाक तिथि</string>
+    <string name="exam_date_pick">तिथि चुनू</string>
+    <string name="exam_hours">पढ़ाइक समय</string>
+    <string name="exam_days">दिन</string>
+    <string name="exam_block_also">पढ़ाइक समय मे इहो ब्लॉक करू</string>
+    <string name="exam_group_social">सोशल एप</string>
+    <string name="exam_group_short_video">शॉर्ट वीडियो आ ड्रामा एप</string>
+    <string name="exam_group_streaming">स्ट्रीमिंग एप</string>
+    <string name="exam_group_games">गेम</string>
+    <string name="exam_note">पढ़ाइक समय मे सभ फीड ब्लॉक रहैत अछि। लेक्चरक लेल YouTube खुजल रहैत अछि।</string>
+    <string name="exam_study_now">%1$s धरि पढ़ाइक समय</string>
+    <string name="exam_day">आइ परीक्षाक दिन अछि। अहाँ कऽ लेब!</string>
+    <plurals name="exam_countdown">
+        <item quantity="one">%2$s मे %1$d दिन बाँकी</item>
+        <item quantity="other">%2$s मे %1$d दिन बाँकी</item>
+    </plurals>
+    <string name="exam_your_exam">अहाँक परीक्षा</string>
+</resources>

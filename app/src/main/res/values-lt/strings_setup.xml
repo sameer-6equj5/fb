@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">Neatsidaro banko ar UPI programėlė?</string>
+    <string name="guard_done">Atlikta</string>
+    <string name="keepalive_title">Kad FeedBlock veiktų nuolat</string>
+    <string name="keepalive_battery">Leisti veikti fone</string>
+    <string name="keepalive_autostart">Leisti automatinį paleidimą</string>
+</resources>

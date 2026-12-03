@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">ಮಾತ ಆಯ್ಕೆ ಮಲ್ಪುಲೆ</string>
+    <plurals name="custom_block_n">
+    <item quantity="one">%1$d ಆ್ಯಪ್ ಬ್ಲಾಕ್ ಮಲ್ಪುಲೆ</item>
+    <item quantity="other">%1$d ಆ್ಯಪ್ ಬ್ಲಾಕ್ ಮಲ್ಪುಲೆ</item>
+    </plurals>
+    <string name="custom_block_all">ಮಾತ ಆ್ಯಪ್‌ಲೆನ್ ಬ್ಲಾಕ್ ಮಲ್ಪುಲೆ</string>
+    <string name="custom_block_all_sub">ಕಾಲ್ ಬೊಕ್ಕ ಮೆಸೇಜ್ ಬುಡ್ದು ಮಾತ ಬಂದ್ ಆಪುಂಡು</string>
+    <string name="custom_block_all_title">ಮಾತ ಆ್ಯಪ್‌ಲೆನ್ ಬ್ಲಾಕ್ ಮಲ್ಪೊಡಾ?</string>
+    <string name="custom_block_all_body">ಮಾತ ಆ್ಯಪ್‌ಲು ಓಪನ್ ಆಯಿನ ಕೂಡ್ಲೆ ಬಂದ್ ಆಪುಂಡು. ಕಾಲ್, ಮೆಸೇಜ್, ಸೆಟ್ಟಿಂಗ್ಸ್ ಬೊಕ್ಕ ಕೀಬೋರ್ಡ್ ನನಲಾ ಕೆಲಸ ಮಲ್ಪುಂಡು. ಈರ್ ಏಪ ಬೋಡಾಂಡಲಾ ಮುಲ್ಪ ಉಂದೆನ್ ಪಿರ ಬದಲ್ ಮಲ್ಪೊಲಿ.</string>
+    <string name="custom_block_all_confirm">ಮಾತ ಬ್ಲಾಕ್ ಮಲ್ಪುಲೆ</string>
+    <string name="custom_unblock_all">ಮಾತ ಅನ್‌ಬ್ಲಾಕ್ ಮಲ್ಪುಲೆ</string>
+    <string name="custom_unblock_all_title">ಮಾತ ಆ್ಯಪ್‌ಲೆನ್ ಅನ್‌ಬ್ಲಾಕ್ ಮಲ್ಪೊಡಾ?</string>
+    <string name="custom_unblock_all_body">ಈ ಪಟ್ಟಿದ ಮಾತ ಆ್ಯಪ್‌ಲು ಕುಡ ಓಪನ್ ಆಪುಂಡು; “ಮಾತ ಆ್ಯಪ್‌ಲೆನ್ ಬ್ಲಾಕ್ ಮಲ್ಪುಲೆ” ಆಫ್ ಮಲ್ತಿನ ಆ್ಯಪ್‌ಲುಲಾ ಓಪನ್ ಆಪುಂಡು.</string>
+</resources>

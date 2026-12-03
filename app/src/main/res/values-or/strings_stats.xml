@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">ଗତ 7 ଦିନ</string>
+    <plurals name="stats_total">
+        <item quantity="one">%1$d ଥର ରୋକାଗଲା</item>
+        <item quantity="other">%1$d ଥର ରୋକାଗଲା</item>
+    </plurals>
+    <string name="stats_top">ସବୁଠୁ ଅଧିକ ରୋକାଯାଇଛି</string>
+    <string name="stats_monk">ମଙ୍କ ମୋଡ: %1$s</string>
+    <string name="stats_empty">ଗତ 7 ଦିନରେ କିଛି ବି ରୋକାଯାଇନାହିଁ।</string>
+    <string name="stats_private">କେବଳ ଏହି ଫୋନରେ ରହେ। କେଉଁଠିକୁ ପଠାଯାଏ ନାହିଁ।</string>
+    <string name="stats_hide">ଲୁଚାନ୍ତୁ</string>
+    <string name="stats_reset">ରିସେଟ କରନ୍ତୁ</string>
+    <string name="stats_hidden">ପରିସଂଖ୍ୟାନ ଲୁଚାଯାଇଛି</string>
+    <string name="stats_show">ଦେଖାନ୍ତୁ</string>
+    <string name="stats_reset_title">ପରିସଂଖ୍ୟାନ ରିସେଟ କରିବେ?</string>
+    <string name="stats_reset_body">ଏହା ଆପଣଙ୍କ ଗଣନା ଏବଂ ମଙ୍କ ମୋଡ ସମୟ ଲିଭାଇଦେବ। ଆପଣଙ୍କ ବ୍ଲକ ଯେମିତି ଅଛି ସେମିତି ରହିବ।</string>
+    <string name="stats_on_hidden">FeedBlock ଚାଲୁ ଅଛି</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">ସାପ୍ତାହିକ ପରିସଂଖ୍ୟାନ, କେବଳ ଆପଣଙ୍କ ଫୋନରେ</string>
+    <string name="premium_feature_monk">ମଙ୍କ ମୋଡ: କେବଳ କଲ ଓ ମେସେଜ, ଅନ୍ୟ ସବୁ ଆପ ବନ୍ଦ ରହିବ</string>
+</resources>

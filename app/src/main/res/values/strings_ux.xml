@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- English source for small UX additions. Translations: values-xx/strings_ux.xml. -->
+<resources>
+    <!-- A button on the main card right after setup, until the first block: opens e.g. YouTube so the user sees FeedBlock work. %1$s is an app name. -->
+    <string name="try_open">Try it: open %1$s</string>
+    <!-- A small link at the bottom of the app; opens the screen-capture tool used to report something that wasn't blocked. -->
+    <string name="capture_link">Something not blocked?</string>
+</resources>

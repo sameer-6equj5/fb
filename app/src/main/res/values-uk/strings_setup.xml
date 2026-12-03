@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">Не відкривається банківський або UPI-додаток?</string>
+    <string name="guard_done">Готово</string>
+    <string name="keepalive_title">Щоб FeedBlock не зупинявся</string>
+    <string name="keepalive_battery">Дозволити роботу у фоні</string>
+    <string name="keepalive_autostart">Дозволити автозапуск</string>
+</resources>

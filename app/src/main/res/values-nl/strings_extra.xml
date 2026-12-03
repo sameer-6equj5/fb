@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Status &amp; updates</string>
+    <string name="f_status_sub">Verbergt statussen van contacten en kanalen. Chats en gesprekken werken nog</string>
+    <string name="shortcut_chats">Chats</string>
+    <string name="section_custom">Jouw apps</string>
+    <string name="custom_intro">Blokkeer elke andere app helemaal. Die sluit zodra je hem opent.</string>
+    <string name="custom_add">App toevoegen</string>
+    <string name="custom_search">Apps zoeken</string>
+    <string name="custom_blocked_sub">Helemaal geblokkeerd</string>
+    <string name="custom_remove">Verwijderen</string>
+    <string name="custom_none_left">Geen andere apps om toe te voegen.</string>
+    <string name="custom_note">Instellingen, de Telefoon-app en het startscherm kun je niet blokkeren, zodat je jezelf nooit buitensluit.</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">اسٹیٹس اور اپ ڈیٹس</string>
+    <string name="f_status_sub">رابطوں کے اسٹیٹس اور چینلز چھپاتا ہے۔ چیٹس اور کالز اب بھی کام کرتی ہیں</string>
+    <string name="shortcut_chats">چیٹس</string>
+    <string name="section_custom">آپ کی ایپس</string>
+    <string name="custom_intro">کوئی بھی دوسری ایپ مکمل طور پر بلاک کریں۔ کھلتے ہی یہ بند ہو جاتی ہے۔</string>
+    <string name="custom_add">ایپ شامل کریں</string>
+    <string name="custom_search">ایپس تلاش کریں</string>
+    <string name="custom_blocked_sub">مکمل طور پر بلاک ہے</string>
+    <string name="custom_remove">ہٹائیں</string>
+    <string name="custom_none_left">شامل کرنے کے لیے کوئی اور ایپ نہیں۔</string>
+    <string name="custom_note">سیٹنگز، فون ایپ اور ہوم اسکرین بلاک نہیں ہو سکتیں، اس لیے آپ ہمیشہ اپنا فون استعمال کر سکتے ہیں۔</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="guard_bank_link">Programu ya benki au UPI haifunguki?</string>
+    <string name="guard_done">Nimemaliza</string>
+    <string name="keepalive_title">Hakikisha FeedBlock inaendelea kufanya kazi</string>
+    <string name="keepalive_battery">Ruhusu kufanya kazi chinichini</string>
+    <string name="keepalive_autostart">Ruhusu kujianzisha kiotomatiki</string>
+</resources>

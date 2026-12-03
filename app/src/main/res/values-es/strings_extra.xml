@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">Estados y novedades</string>
+    <string name="f_status_sub">Oculta los estados de tus contactos y los canales. Los chats y las llamadas siguen funcionando</string>
+    <string name="shortcut_chats">Chats</string>
+    <string name="section_custom">Tus apps</string>
+    <string name="custom_intro">Bloquea por completo cualquier otra app. Se cierra en cuanto se abre.</string>
+    <string name="custom_add">Añadir una app</string>
+    <string name="custom_search">Buscar apps</string>
+    <string name="custom_blocked_sub">Bloqueada por completo</string>
+    <string name="custom_remove">Quitar</string>
+    <string name="custom_none_left">No hay más apps para añadir.</string>
+    <string name="custom_note">Ajustes, la app Teléfono y la pantalla de inicio no se pueden bloquear, así que nunca te quedarás sin acceso al teléfono.</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">গত 7 দিন</string>
+    <plurals name="stats_total">
+        <item quantity="one">%1$d বার থামানো হয়েছে</item>
+        <item quantity="other">%1$d বার থামানো হয়েছে</item>
+    </plurals>
+    <string name="stats_top">সবচেয়ে বেশি থামানো</string>
+    <string name="stats_monk">মংক মোড: %1$s</string>
+    <string name="stats_empty">গত 7 দিনে কিছুই থামানো হয়নি।</string>
+    <string name="stats_private">শুধু এই ফোনেই থাকে। কোথাও পাঠানো হয় না।</string>
+    <string name="stats_hide">লুকান</string>
+    <string name="stats_reset">রিসেট করুন</string>
+    <string name="stats_hidden">পরিসংখ্যান লুকানো আছে</string>
+    <string name="stats_show">দেখান</string>
+    <string name="stats_reset_title">পরিসংখ্যান রিসেট করবেন?</string>
+    <string name="stats_reset_body">এতে আপনার গণনা আর মংক মোড-এর সময় মুছে যাবে। আপনার ব্লকগুলো যেমন আছে তেমনই থাকবে।</string>
+    <string name="stats_on_hidden">FeedBlock চালু আছে</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">সাপ্তাহিক পরিসংখ্যান, শুধু আপনার ফোনেই থাকে</string>
+    <string name="premium_feature_monk">মংক মোড: শুধু কল আর মেসেজ, বাকি সব অ্যাপ বন্ধ থাকবে</string>
+</resources>

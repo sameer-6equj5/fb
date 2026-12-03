@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">Letzte 7 Tage</string>
+    <plurals name="stats_total">
+        <item quantity="one">%1$d-mal gestoppt</item>
+        <item quantity="other">%1$d-mal gestoppt</item>
+    </plurals>
+    <string name="stats_top">Am häufigsten gestoppt</string>
+    <string name="stats_monk">Mönchsmodus: %1$s</string>
+    <string name="stats_empty">In den letzten 7 Tagen wurde nichts gestoppt.</string>
+    <string name="stats_private">Nur auf diesem Smartphone gespeichert. Wird nie irgendwohin gesendet.</string>
+    <string name="stats_hide">Ausblenden</string>
+    <string name="stats_reset">Zurücksetzen</string>
+    <string name="stats_hidden">Statistik ist ausgeblendet</string>
+    <string name="stats_show">Einblenden</string>
+    <string name="stats_reset_title">Statistik zurücksetzen?</string>
+    <string name="stats_reset_body">Dadurch werden deine Zähler und die Zeit im Mönchsmodus gelöscht. Deine Sperren bleiben, wie sie sind.</string>
+    <string name="stats_on_hidden">FeedBlock ist an</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_stats">Wochenstatistik, nur auf deinem Smartphone gespeichert</string>
+    <string name="premium_feature_monk">Mönchsmodus: nur Anrufe und Nachrichten, alle anderen Apps bleiben geschlossen</string>
+</resources>

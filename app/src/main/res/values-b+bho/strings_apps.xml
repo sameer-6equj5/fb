@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">सभ चुनीं</string>
+    <plurals name="custom_block_n">
+    <item quantity="one">%1$d ऐप ब्लॉक करीं</item>
+    <item quantity="other">%1$d ऐप ब्लॉक करीं</item>
+    </plurals>
+    <string name="custom_block_all">सभ ऐप ब्लॉक करीं</string>
+    <string name="custom_block_all_sub">कॉल आ मैसेज छोड़ के सभ कुछ बंद हो जाला</string>
+    <string name="custom_block_all_title">सभ ऐप ब्लॉक करीं?</string>
+    <string name="custom_block_all_body">हर ऐप खुलते बंद हो जाला। कॉल, मैसेज, सेटिंग आ कीबोर्ड काम करत रही। रउआ इहाँ से कबो एकरा के पहिले जइसन कर सकीले।</string>
+    <string name="custom_block_all_confirm">सभ ब्लॉक करीं</string>
+    <string name="custom_unblock_all">सभ अनब्लॉक करीं</string>
+    <string name="custom_unblock_all_title">सभ ऐप अनब्लॉक करीं?</string>
+    <string name="custom_unblock_all_body">एह लिस्ट के हर ऐप फेर से खुली, आ ऊ ऐपो खुली जेकरा के “सभ ऐप ब्लॉक करीं” बंद कइले रहे।</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="f_status">اسٽيٽس ۽ اپڊيٽس</string>
+    <string name="f_status_sub">رابطن جا اسٽيٽس ۽ چينل لڪائي ٿو. چيٽس ۽ ڪالون اڃا به ڪم ڪن ٿيون</string>
+    <string name="shortcut_chats">چيٽس</string>
+    <string name="section_custom">توهان جون ايپس</string>
+    <string name="custom_intro">ڪا به ٻي ايپ مڪمل طور بلاڪ ڪريو. اها کلندي ئي بند ٿي وڃي ٿي.</string>
+    <string name="custom_add">ايپ شامل ڪريو</string>
+    <string name="custom_search">ايپس ڳوليو</string>
+    <string name="custom_blocked_sub">مڪمل طور بلاڪ ٿيل</string>
+    <string name="custom_remove">هٽايو</string>
+    <string name="custom_none_left">شامل ڪرڻ لاءِ ٻي ڪا ايپ ناهي.</string>
+    <string name="custom_note">سيٽنگون، فون ايپ ۽ هوم اسڪرين بلاڪ نٿا ٿي سگهن، تنهنڪري توهان هميشه پنهنجو فون استعمال ڪري سگهو ٿا.</string>
+</resources>

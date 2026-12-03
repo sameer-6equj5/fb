@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lite_tagline">Turi traucējošās lietotnes aizvērtas.</string>
+    <string name="lite_setup_title">Divi soļi līdz sākumam</string>
+    <plurals name="lite_blocked_today">
+        <item quantity="zero">lietotņu šodien apturēts</item>
+        <item quantity="one">lietotne šodien apturēta</item>
+        <item quantity="other">lietotnes šodien apturētas</item>
+    </plurals>
+    <string name="lite_keepalive_title">Lai FeedBlock Lite turpinātu darboties</string>
+    <string name="lite_stats_on_hidden">FeedBlock Lite ir ieslēgts</string>
+    <string name="lite_strict_confirm_body">Kamēr stingrais režīms ir ieslēgts, tu nevari izslēgt bloķējumus vai mainīt eksāmenu režīmu, un pirms tā izslēgšanas jāgaida 2 minūtes.\n\nTas darbojas tikai FeedBlock Lite iekšienē: Android iestatījumi paliek tavā ziņā.</string>
+</resources>

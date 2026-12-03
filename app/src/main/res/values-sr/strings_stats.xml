@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="stats_title">Последњих 7 дана</string>
+    <plurals name="stats_total">
+        <item quantity="one">Заустављено %1$d пут</item>
+        <item quantity="few">Заустављено %1$d пута</item>
+        <item quantity="other">Заустављено %1$d пута</item>
+    </plurals>
+    <string name="stats_top">Најчешће заустављено</string>
+    <string name="stats_monk">Монашки режим: %1$s</string>
+    <string name="stats_empty">Ништа није заустављено у последњих 7 дана.</string>
+    <string name="stats_private">Чува се само на овом телефону. Никада се никуда не шаље.</string>
+    <string name="stats_hide">Сакриј</string>
+    <string name="stats_reset">Ресетуј</string>
+    <string name="stats_hidden">Статистика је сакривена</string>
+    <string name="stats_show">Прикажи</string>
+    <string name="stats_reset_title">Ресетовати статистику?</string>
+    <string name="stats_reset_body">Ово брише твоје бројаче и време у монашком режиму. Твоје блокаде остају какве јесу.</string>
+    <string name="stats_on_hidden">FeedBlock је укључен</string>
+    <string name="stats_bar_desc">%1$s: %2$d</string>
+    <string name="premium_feature_monk">Монашки режим: само позиви и поруке, све остале апликације остају затворене</string>
+    <string name="premium_feature_stats">Недељна статистика, чува се само на твом телефону</string>
+</resources>

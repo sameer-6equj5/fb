@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Összes kijelölése</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">%1$d alkalmazás letiltása</item>
+        <item quantity="other">%1$d alkalmazás letiltása</item>
+    </plurals>
+    <string name="custom_block_all">Minden alkalmazás letiltása</string>
+    <string name="custom_block_all_sub">Minden bezárul, kivéve a hívásokat és az üzeneteket</string>
+    <string name="custom_block_all_title">Letiltod az összes alkalmazást?</string>
+    <string name="custom_block_all_body">Minden alkalmazás bezárul, amint megnyílik. A hívások, az üzenetek, a Beállítások és a billentyűzet továbbra is működik. Ezt itt bármikor visszavonhatod.</string>
+    <string name="custom_block_all_confirm">Összes letiltása</string>
+    <string name="custom_unblock_all">Összes feloldása</string>
+    <string name="custom_unblock_all_title">Feloldod az összes alkalmazást?</string>
+    <string name="custom_unblock_all_body">A lista minden alkalmazása újra megnyílik, és azok is, amelyeket a „Minden alkalmazás letiltása” kikapcsolt.</string>
+</resources>

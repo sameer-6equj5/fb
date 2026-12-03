@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">Pilih semua</string>
+    <plurals name="custom_block_n">
+        <item quantity="other">Sekat %1$d apl</item>
+    </plurals>
+    <string name="custom_block_all">Sekat semua apl</string>
+    <string name="custom_block_all_sub">Semua ditutup kecuali panggilan dan mesej</string>
+    <string name="custom_block_all_title">Sekat semua apl?</string>
+    <string name="custom_block_all_body">Setiap apl akan ditutup apabila dibuka. Panggilan, mesej, Tetapan dan papan kekunci terus berfungsi. Anda boleh membatalkannya di sini pada bila-bila masa.</string>
+    <string name="custom_block_all_confirm">Sekat semua</string>
+    <string name="custom_unblock_all">Nyahsekat semua</string>
+    <string name="custom_unblock_all_title">Nyahsekat semua apl?</string>
+    <string name="custom_unblock_all_body">Setiap apl dalam senarai ini boleh dibuka semula, begitu juga apl yang dimatikan oleh “Sekat semua apl”.</string>
+</resources>

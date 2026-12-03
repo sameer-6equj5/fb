@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_select_all">എല്ലാം തിരഞ്ഞെടുക്കുക</string>
+    <plurals name="custom_block_n">
+        <item quantity="one">%1$d ആപ്പ് ബ്ലോക്ക് ചെയ്യുക</item>
+        <item quantity="other">%1$d ആപ്പുകൾ ബ്ലോക്ക് ചെയ്യുക</item>
+    </plurals>
+    <string name="custom_block_all">എല്ലാ ആപ്പുകളും ബ്ലോക്ക് ചെയ്യുക</string>
+    <string name="custom_block_all_sub">കോളുകളും സന്ദേശങ്ങളും ഒഴികെ എല്ലാം അടയും</string>
+    <string name="custom_block_all_title">എല്ലാ ആപ്പുകളും ബ്ലോക്ക് ചെയ്യണോ?</string>
+    <string name="custom_block_all_body">ഓരോ ആപ്പും തുറക്കുന്ന ഉടൻ അടയും. കോളുകൾ, സന്ദേശങ്ങൾ, ക്രമീകരണം, കീബോർഡ് എന്നിവ പ്രവർത്തിക്കും. എപ്പോൾ വേണമെങ്കിലും ഇവിടെ നിന്ന് ഇത് പഴയപടിയാക്കാം.</string>
+    <string name="custom_block_all_confirm">എല്ലാം ബ്ലോക്ക് ചെയ്യുക</string>
+    <string name="custom_unblock_all">എല്ലാം അൺബ്ലോക്ക് ചെയ്യുക</string>
+    <string name="custom_unblock_all_title">എല്ലാ ആപ്പുകളും അൺബ്ലോക്ക് ചെയ്യണോ?</string>
+    <string name="custom_unblock_all_body">ഈ ലിസ്റ്റിലെ ഓരോ ആപ്പും വീണ്ടും തുറക്കും, “എല്ലാ ആപ്പുകളും ബ്ലോക്ക് ചെയ്യുക” ഓഫാക്കിയ ആപ്പുകളും.</string>
+</resources>
